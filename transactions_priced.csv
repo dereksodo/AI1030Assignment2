@@ -1,0 +1,2821 @@
+transaction_id,items,basket_size,basket_total
+1,"['citrus_fruit', 'semi-finished_bread', 'margarine', 'ready_soups']",4,36.739443631232405
+2,"['tropical_fruit', 'yogurt', 'coffee']",3,24.50190254230623
+4,"['pip_fruit', 'yogurt', 'cream_cheese', 'meat_spreads']",4,25.140732217662013
+5,"['other_vegetables', 'whole_milk', 'condensed_milk', 'long_life_bakery_product']",4,23.24818182530108
+8,"['whole_milk', 'cereals']",2,18.44919054672303
+10,"['frankfurter', 'rolls/buns', 'soda']",3,16.815592131878542
+11,"['chicken', 'tropical_fruit']",2,20.039735129884047
+12,"['butter', 'sugar', 'fruit/vegetable_juice', 'newspapers']",4,12.206550928449287
+18,"['butter_milk', 'pastry']",2,19.96290011670372
+22,"['yogurt', 'beverages', 'bottled_water', 'specialty_bar']",4,22.724581936634515
+23,"['beef', 'grapes', 'detergent']",3,27.019513087900975
+24,"['pastry', 'soda']",2,14.994228327633662
+26,"['root_vegetables', 'other_vegetables', 'whole_milk', 'dessert']",4,17.186436761257593
+27,"['citrus_fruit', 'zwieback', 'newspapers']",3,16.987032882842982
+28,"['berries', 'yogurt']",2,18.902121994185947
+30,"['pastry', 'bottled_water']",2,8.38245545219441
+33,"['whole_milk', 'curd', 'yogurt', 'pastry']",4,29.489020116677132
+34,"['rolls/buns', 'pastry', 'sugar']",3,13.44590846893865
+35,"['rolls/buns', 'pastry', 'soda']",3,19.44173097438847
+37,"['curd_cheese', 'coffee']",2,5.984532341701586
+38,"['whole_milk', 'meat_spreads', 'soda']",3,27.892023643434875
+40,"['other_vegetables', 'whole_milk', 'rolls/buns', 'sugar']",4,18.91968293933369
+41,"['frozen_meals', 'coffee']",2,14.557768584797978
+43,"['root_vegetables', 'onions', 'hard_cheese', 'frozen_vegetables']",4,20.813752077605347
+45,"['coffee', 'newspapers']",2,3.5665226954204203
+46,"['berries', 'yogurt']",2,18.902121994185947
+49,"['fruit/vegetable_juice', 'salty_snack', 'candles']",3,18.391368654808907
+50,"['citrus_fruit', 'butter_milk', 'yogurt', 'cream_cheese']",4,38.9619150987057
+52,"['grapes', 'photo/film']",2,11.799783666495497
+53,"['whole_milk', 'yogurt', 'brown_bread']",3,23.186249174264645
+54,"['citrus_fruit', 'tropical_fruit']",2,26.185669299570506
+55,"['soda', 'misc._beverages']",2,15.362030040115688
+56,"['frankfurter', 'rolls/buns', 'bottled_water']",3,10.203819256439292
+58,"['rolls/buns', 'fruit/vegetable_juice']",2,6.974559119605839
+60,"['tropical_fruit', 'pip_fruit']",2,16.17003242208442
+61,"['packaged_fruit/vegetables', 'bottled_water']",2,12.954293112422587
+62,"['berries', 'whipped/sour_cream']",2,19.15177709700067
+63,"['citrus_fruit', 'berries', 'uht-milk', 'processed_cheese']",4,45.818500621814685
+64,"['tropical_fruit', 'whole_milk', 'yogurt']",3,30.55476166677988
+65,"['whole_milk', 'cream_cheese', 'soda']",3,23.63114304619336
+66,"['pastry', 'soda']",2,14.994228327633662
+70,"['frankfurter', 'dessert']",2,7.18885449712689
+72,"['berries', 'soda']",2,20.505946228094786
+73,"['tropical_fruit', 'other_vegetables', 'coffee']",3,19.84483171632134
+75,"['rolls/buns', 'instant_food_products']",2,5.394361247989927
+76,"['whole_milk', 'frozen_vegetables']",2,17.536804100770052
+78,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+79,"['pasta', 'popcorn']",2,9.180351576570917
+81,"['coffee', 'shopping_bags']",2,15.658104754318888
+83,"['whole_milk', 'butter', 'dessert', 'rolls/buns']",4,22.904316318818147
+84,"['frankfurter', 'soda', 'chewing_gum']",3,23.86036171636166
+85,"['tropical_fruit', 'specialty_cheese', 'bottled_water']",3,24.419623144841896
+86,"['beverages', 'soda']",2,20.867352975750496
+87,"['whole_milk', 'pastry', 'long_life_bakery_product']",3,16.160254292343545
+90,"['whole_milk', 'cream_cheese', 'cereals', 'dog_food']",4,34.97470026326124
+91,"['whole_milk', 'salt']",2,15.898812962040452
+92,"['dessert', 'ice_cream']",2,12.398689392046316
+93,"['other_vegetables', 'ice_cream']",2,11.317029320149437
+94,"['other_vegetables', 'bottled_water']",2,5.066173163136357
+95,"['herbs', 'candy']",2,15.62542942697354
+99,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+102,"['curd', 'rolls/buns']",2,11.756061910254022
+103,"['whole_milk', 'bottled_water', 'newspapers']",3,11.977029493689484
+104,"['rolls/buns', 'chewing_gum']",2,15.939774877992727
+105,"['citrus_fruit', 'pastry']",2,17.811368485968543
+107,"['rolls/buns', 'pastry', 'soda']",3,19.44173097438847
+108,"['condensed_milk', 'sugar', 'coffee', 'shopping_bags']",4,29.035912620119326
+109,"['whole_milk', 'beverages', 'uht-milk', 'soda']",4,41.50707053033274
+111,"['beverages', 'specialty_bar']",2,13.00133794751327
+112,"['bottled_water', 'fruit/vegetable_juice']",2,4.884704146646448
+114,"['cleaner', 'female_sanitary_products']",2,15.890028384083946
+116,"['misc._beverages', 'newspapers']",2,7.221934551321999
+117,"['whole_milk', 'mustard', 'bottled_water']",3,23.45100001090601
+118,"['meat', 'other_vegetables', 'butter', 'rolls/buns']",4,24.89912351951117
+119,"['whole_milk', 'whipped/sour_cream', 'semi-finished_bread', 'margarine']",4,29.566302993752483
+120,"['citrus_fruit', 'whole_milk', 'rolls/buns']",3,25.024120113777446
+121,"['hard_cheese', 'rolls/buns', 'bottled_water', 'newspapers']",4,14.96537037006662
+122,"['cream_cheese', 'rolls/buns', 'soda', 'chocolate']",4,33.86371028722117
+123,"['whole_milk', 'beverages']",2,20.687989185968924
+124,"['rolls/buns', 'soda']",2,13.416923195989472
+126,"['pip_fruit', 'other_vegetables', 'fruit/vegetable_juice']",3,7.006505792275439
+127,"['root_vegetables', 'other_vegetables', 'yogurt']",3,11.971790755892512
+130,"['root_vegetables', 'whole_milk', 'pet_care', 'detergent']",4,25.771953926219442
+133,"['pickled_vegetables', 'coffee']",2,8.483480488003604
+136,"['turkey', 'pip_fruit', 'salad_dressing', 'pastry']",4,28.87686619404022
+138,"['citrus_fruit', 'tropical_fruit']",2,26.185669299570506
+139,"['citrus_fruit', 'sugar', 'sauces']",3,19.69652980153886
+140,"['citrus_fruit', 'packaged_fruit/vegetables', 'yogurt', 'bottled_water']",4,32.106450135317964
+141,"['uht-milk', 'coffee']",2,14.586858430108594
+144,"['beef', 'citrus_fruit', 'other_vegetables', 'yogurt']",4,36.50720661096928
+147,"['other_vegetables', 'yogurt', 'brown_bread', 'instant_coffee']",4,22.011994326060375
+148,"['bottled_water', 'cake_bar']",2,12.19369191496505
+149,"['tropical_fruit', 'soda', 'salty_snack']",3,26.802797930766463
+151,"['grapes', 'root_vegetables']",2,4.058355017497355
+152,"['domestic_eggs', 'brown_bread', 'photo/film']",3,21.6990099997492
+153,"['tropical_fruit', 'whole_milk']",2,23.18916535145405
+155,"['margarine', 'hygiene_articles']",2,18.624690773080918
+156,"['soda', 'specialty_chocolate']",2,14.252408128060054
+162,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+163,"['salt', 'salty_snack', 'cookware']",3,25.071916112414247
+165,"['other_vegetables', 'butter', 'specialty_chocolate']",3,13.868084419538757
+167,"['frankfurter', 'whole_milk', 'butter_milk']",3,26.126818033646888
+168,"['whole_milk', 'soda']",2,17.759477308687757
+171,"['whole_milk', 'hygiene_articles']",2,17.316958068994033
+173,"['citrus_fruit', 'whole_milk', 'curd', 'soft_cheese']",4,37.80795245306675
+174,"['pastry', 'fruit/vegetable_juice']",2,8.551864251250029
+176,"['other_vegetables', 'bottled_water']",2,5.066173163136357
+177,"['berries', 'white_bread']",2,25.63500927599737
+178,"['berries', 'coffee']",2,14.273723313839561
+179,"['other_vegetables', 'butter_milk', 'frozen_meals', 'bottled_water']",4,30.824836451259618
+180,"['rolls/buns', 'newspapers']",2,5.276827707195784
+181,"['whole_milk', 'frozen_dessert', 'salty_snack', 'napkins']",4,27.055836361426646
+182,"['tropical_fruit', 'butter_milk', 'rolls/buns', 'bottled_water']",4,35.1423512508559
+184,"['butter_milk', 'yogurt']",2,21.303688653630555
+187,"['hard_cheese', 'pastry', 'napkins']",3,16.276810106136125
+188,"['onions', 'whole_milk', 'beverages', 'frozen_dessert']",4,35.43683345573715
+193,"['yogurt', 'chocolate']",2,21.940717669051928
+194,"['domestic_eggs', 'rolls/buns', 'dish_cleaner', 'hygiene_articles']",4,24.842423079984137
+196,"['meat', 'other_vegetables', 'whole_milk', 'whipped/sour_cream']",4,30.980357698977585
+197,"['dish_cleaner', 'bathroom_cleaner', 'hygiene_articles', 'napkins']",4,20.15228301622236
+198,"['other_vegetables', 'whole_milk', 'rolls/buns', 'instant_food_products']",4,16.89294349678396
+199,"['tropical_fruit', 'other_vegetables']",2,17.1076340813419
+200,"['baking_powder', 'bottled_water', 'salty_snack', 'chewing_gum']",4,27.896025115924953
+203,"['frankfurter', 'yogurt']",2,10.764265251214901
+205,"['domestic_eggs', 'rolls/buns', 'specialty_bar', 'napkins']",4,13.50133180645355
+206,"['other_vegetables', 'pet_care']",2,7.580450781985151
+207,"['soda', 'chewing_gum']",2,20.46169278047259
+210,"['root_vegetables', 'pastry', 'bottled_water', 'male_cosmetics']",4,15.037233891037063
+212,"['berries', 'pet_care', 'cake_bar', 'shopping_bags']",4,39.16540233201341
+213,"['whole_milk', 'oil', 'canned_fruit', 'fruit/vegetable_juice']",4,27.055812482678846
+214,"['soda', 'misc._beverages']",2,15.362030040115688
+215,"['bottled_water', 'soda']",2,11.327068223030082
+216,"['tropical_fruit', 'other_vegetables', 'rolls/buns']",3,21.555136728096706
+219,"['citrus_fruit', 'uht-milk', 'cream_cheese', 'frozen_vegetables']",4,38.25463458152126
+220,"['dessert', 'oil', 'cat_food', 'soda']",4,32.45747794301004
+222,"['coffee', 'hygiene_articles']",2,11.264098944520383
+223,"['rolls/buns', 'brown_bread', 'bottled_water']",3,13.835746420035946
+224,"['bottled_water', 'misc._beverages', 'cling_film/bags']",3,16.01771171871843
+225,"['herbs', 'bottled_water']",2,11.053571217772653
+226,"['yogurt', 'rolls/buns']",2,11.813098962080637
+230,"['beef', 'root_vegetables']",2,16.5441930499587
+231,"['whole_milk', 'honey', 'waffles']",3,27.93908598913879
+232,"['other_vegetables', 'whole_milk', 'cream_cheese']",3,17.37024798629963
+233,"['whole_milk', 'rolls/buns', 'newspapers']",3,14.066884466648876
+234,"['frankfurter', 'margarine', 'dental_care']",3,20.894179829705088
+235,"['other_vegetables', 'salty_snack']",2,6.142794278871781
+236,"['bottled_water', 'shopping_bags']",2,15.278554793134859
+238,"['other_vegetables', 'whipped/sour_cream', 'specialty_cheese', 'domestic_eggs']",4,23.015960086566615
+240,"['whole_milk', 'cream_cheese', 'soda', 'fruit/vegetable_juice']",4,26.15819951904439
+242,"['pastry', 'bottled_water']",2,8.38245545219441
+243,"['frankfurter', 'soda']",2,12.368089485123736
+244,"['dessert', 'candy']",2,10.71969144423412
+245,"['other_vegetables', 'packaged_fruit/vegetables', 'uht-milk', 'bottled_water']",4,27.51247939689268
+246,"['beverages', 'rolls/buns', 'soda']",3,25.314855622505302
+248,"['brown_bread', 'soda', 'salty_snack', 'shopping_bags']",4,32.35519255759068
+249,"['whole_milk', 'cream_cheese', 'coffee']",3,17.398920131938134
+250,"['citrus_fruit', 'other_vegetables', 'soda']",3,23.464506746145155
+251,"['other_vegetables', 'shopping_bags']",2,15.629432608680386
+252,"['whole_milk', 'dessert', 'bottled_water']",3,14.937889994486326
+253,"['soda', 'misc._beverages']",2,15.362030040115688
+254,"['whole_milk', 'curd']",2,16.098616022952307
+255,"['white_bread', 'brown_bread']",2,21.129079696622973
+256,"['brown_bread', 'sugar', 'hygiene_articles']",3,18.531095452811513
+258,"['coffee', 'detergent', 'hygiene_articles', 'photo/film']",4,31.115499467640667
+261,"['other_vegetables', 'yogurt']",2,10.074121804666772
+262,"['yogurt', 'bottled_water', 'dishes']",3,22.29707783195989
+263,"['bottled_water', 'candy']",2,9.287153556791717
+264,"['packaged_fruit/vegetables', 'seasonal_products']",2,19.495329188284664
+265,"['other_vegetables', 'margarine']",2,12.806314952880921
+267,"['herbs', 'yogurt']",2,16.06151985930307
+268,"['citrus_fruit', 'spread_cheese', 'rolls/buns', 'soda']",4,34.224330200135846
+272,"['soda', 'female_sanitary_products']",2,21.537187669465084
+273,"['white_bread', 'bottled_water', 'soda', 'waffles']",4,32.98209761732066
+274,"['coffee', 'chewing_gum', 'chocolate_marshmallow']",3,27.67972612538923
+275,"['citrus_fruit', 'bottled_water']",2,14.144208381364962
+277,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+279,"['yogurt', 'fruit/vegetable_juice', 'newspapers']",3,10.72197784861784
+282,"['root_vegetables', 'other_vegetables']",2,4.606194440566682
+283,"['onions', 'fruit/vegetable_juice']",2,5.365497268838259
+286,"['rolls/buns', 'soda', 'snack_products', 'newspapers']",4,21.011597333169455
+287,"['butter', 'fruit/vegetable_juice', 'newspapers']",3,9.232952884664439
+290,"['fruit/vegetable_juice', 'long_life_bakery_product']",2,3.87244622734249
+291,"['pip_fruit', 'whole_milk', 'bottled_water', 'candy']",4,19.848134146328274
+295,"['cling_film/bags', 'pot_plants']",2,21.714970690009956
+296,"['chicken', 'pastry']",2,11.665434316282088
+298,"['whipped/sour_cream', 'pastry', 'specialty_bar']",3,14.74346471753699
+299,"['root_vegetables', 'brown_bread']",2,8.928265050711463
+300,"['rolls/buns', 'soda']",2,13.416923195989472
+301,"['coffee', 'long_life_bakery_product']",2,4.0825873894709
+302,"['pip_fruit', 'whole_milk', 'canned_fish']",3,14.355942055415822
+308,"['rolls/buns', 'spices']",2,6.446845678731805
+309,"['beverages', 'pastry', 'bottled_water']",3,20.28038787871024
+310,"['beef', 'citrus_fruit', 'other_vegetables', 'rolls/buns']",4,33.58911294239826
+311,"['root_vegetables', 'whole_milk', 'detergent']",3,20.900028633575232
+312,"['yogurt', 'bottled_water']",2,9.723243989121245
+313,"['frankfurter', 'root_vegetables', 'newspapers']",3,6.125662947555787
+315,"['tropical_fruit', 'domestic_eggs', 'rolls/buns', 'pastry']",4,29.900735317194354
+317,"['coffee', 'soda']",2,11.70661818421411
+320,"['tropical_fruit', 'other_vegetables']",2,17.1076340813419
+321,"['meat', 'other_vegetables']",2,14.575049521383939
+323,"['rolls/buns', 'pastry', 'newspapers']",3,11.30163548559478
+324,"['whole_milk', 'rolls/buns', 'detergent']",3,23.4498623291043
+326,"['whole_milk', 'domestic_eggs', 'rolls/buns', 'soda']",4,27.23629625548216
+327,"['whole_milk', 'hard_cheese', 'chocolate_marshmallow']",3,29.571208007700378
+328,"['curd', 'butter_milk', 'yogurt', 'beverages']",4,40.5101803436456
+331,"['chicken', 'butter', 'newspapers']",3,12.346522949696496
+332,"['yogurt', 'pastry', 'coffee']",3,16.12760172870427
+333,"['pastry', 'coffee']",2,8.76200541337844
+334,"['chicken', 'beef', 'specialty_chocolate']",3,25.57013821544144
+335,"['whole_milk', 'frozen_meals', 'rolls/buns']",3,25.05813035602643
+337,"['rolls/buns', 'canned_fish']",2,8.242464112634071
+340,"['curd', 'uht-milk', 'artif._sweetener', 'dental_care']",4,33.419678865309166
+341,"['beef', 'berries', 'onions', 'rolls/buns']",4,33.46899322033511
+342,"['yogurt', 'hygiene_articles', 'newspapers', 'shopping_bags']",4,29.642729804647193
+343,"['bottled_water', 'candy']",2,9.287153556791717
+344,"['frankfurter', 'beef', 'butter']",3,23.92176438599446
+345,"['rolls/buns', 'soda', 'snack_products', 'shopping_bags']",4,33.10317939206792
+346,"['whole_milk', 'pastry', 'bottled_water', 'hygiene_articles']",4,25.699413521188443
+348,"['rolls/buns', 'newspapers']",2,5.276827707195784
+349,"['yogurt', 'specialty_bar']",2,8.46900183632327
+350,"['whipped/sour_cream', 'specialty_bar']",2,8.718656939137993
+352,"['beverages', 'rolls/buns']",2,16.345435073270636
+354,"['rolls/buns', 'shopping_bags']",2,17.368409766094253
+355,"['bottled_water', 'soda']",2,11.327068223030082
+357,"['spread_cheese', 'rolls/buns', 'bottled_water', 'newspapers']",4,16.655321677568022
+358,"['tropical_fruit', 'spread_cheese', 'rolls/buns', 'soda']",4,36.83687808456725
+360,"['chicken', 'onions', 'herbs', 'hygiene_articles']",4,25.701892187388495
+361,"['beef', 'tropical_fruit', 'root_vegetables', 'yogurt']",4,38.30889795728549
+363,"['frankfurter', 'rolls/buns', 'mustard']",3,20.14946716030138
+364,"['grapes', 'soda']",2,11.130106615506282
+365,"['beverages', 'rolls/buns']",2,16.345435073270636
+366,"['ice_cream', 'sugar', 'flower_(seeds)']",3,21.97828668223049
+368,"['dessert', 'beverages', 'bottled_water']",3,18.045765661549066
+371,"['berries', 'other_vegetables', 'whole_milk', 'whipped/sour_cream']",4,30.650359345794705
+372,"['vinegar', 'oil']",2,8.896804837520477
+373,"['rolls/buns', 'soda', 'specialty_bar']",3,14.520328716986914
+375,"['rolls/buns', 'newspapers']",2,5.276827707195784
+376,"['onions', 'other_vegetables', 'flour']",3,10.227723792316707
+377,"['tropical_fruit', 'whole_milk', 'rolls/buns']",3,27.636667998208857
+379,"['meat', 'rolls/buns', 'soda', 'specialty_bar']",4,26.38685274902991
+380,"['whole_milk', 'dessert']",2,12.580242320690912
+381,"['pet_care', 'bottled_water']",2,7.229572966439624
+382,"['root_vegetables', 'other_vegetables', 'soda', 'shopping_bags']",4,26.49652210914079
+384,"['frozen_dessert', 'semi-finished_bread']",2,14.973608826399866
+385,"['root_vegetables', 'whole_milk', 'yogurt', 'rolls/buns']",4,22.500824672759467
+386,"['root_vegetables', 'whole_milk', 'butter', 'coffee']",4,19.301494697030705
+387,"['soda', 'newspapers']",2,9.798745609675644
+389,"['whole_milk', 'chewing_gum']",2,20.282328990691013
+390,"['root_vegetables', 'pot_plants']",2,16.345185087193702
+391,"['cream_cheese', 'spread_cheese', 'rolls/buns']",3,19.34001468083723
+393,"['citrus_fruit', 'tropical_fruit', 'pip_fruit']",3,27.956593129653967
+394,"['citrus_fruit', 'whole_milk']",2,20.57661746702264
+396,"['whole_milk', 'yogurt']",2,16.15565307477892
+400,"['berries', 'whole_milk', 'whipped/sour_cream', 'domestic_eggs']",4,32.97115015649336
+401,"['packaged_fruit/vegetables', 'whole_milk', 'rolls/buns', 'pastry']",4,29.859012623234065
+402,"['frankfurter', 'soda']",2,12.368089485123736
+403,"['other_vegetables', 'whipped/sour_cream']",2,10.323776907481495
+404,"['beef', 'other_vegetables']",2,17.355049588073904
+406,"['frozen_meals', 'misc._beverages']",2,18.213180440699556
+408,"['packaged_fruit/vegetables', 'pickled_vegetables']",2,16.342928291651333
+410,"['berries', 'frozen_vegetables', 'pet_care', 'instant_coffee']",4,30.062474734729165
+411,"['bottled_water', 'soda', 'chewing_gum', 'napkins']",4,25.740447792929707
+412,"['ice_cream', 'rolls/buns']",2,13.056006477563303
+413,"['frankfurter', 'citrus_fruit', 'tropical_fruit', 'rolls/buns']",4,34.03184088221438
+414,"['beef', 'root_vegetables', 'whole_milk', 'cream_cheese']",4,31.205915546917392
+416,"['sugar', 'hygiene_articles']",2,11.500499353325788
+417,"['berries', 'whipped/sour_cream']",2,19.15177709700067
+418,"['yogurt', 'beverages', 'coffee']",3,22.000726376821103
+420,"['potato_products', 'flower_(seeds)']",2,24.070604822897447
+421,"['chicken', 'other_vegetables', 'salt']",3,15.457908229811395
+422,"['fish', 'cream_cheese', 'coffee']",3,14.727299868422572
+423,"['other_vegetables', 'misc._beverages']",2,9.101134980221964
+424,"['tropical_fruit', 'whole_milk']",2,23.18916535145405
+425,"['whole_milk', 'cake_bar', 'newspapers']",3,19.455426061063704
+426,"['whole_milk', 'rolls/buns', 'chocolate']",3,27.812680759933997
+427,"['rolls/buns', 'soda']",2,13.416923195989472
+428,"['citrus_fruit', 'tropical_fruit', 'pip_fruit', 'other_vegetables']",4,30.66511861899491
+429,"['sliced_cheese', 'pastry', 'newspapers']",3,17.786345700128557
+432,"['root_vegetables', 'whipped/sour_cream']",2,9.512920369366293
+433,"['packaged_fruit/vegetables', 'pot_plants']",2,25.044161574595133
+434,"['whole_milk', 'cream_cheese']",2,14.661722496958692
+435,"['soda', 'shopping_bags']",2,21.89032766857411
+436,"['frankfurter', 'popcorn']",2,5.609754516636542
+437,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+439,"['frozen_fish', 'newspapers']",2,10.969662481025443
+440,"['tropical_fruit', 'newspapers']",2,15.228433652441934
+441,"['specialty_chocolate', 'pot_plants']",2,19.730503714793347
+442,"['citrus_fruit', 'napkins', 'shopping_bags']",3,27.628575165570698
+443,"['whole_milk', 'pastry', 'detergent', 'candles']",4,37.457210853175525
+445,"['other_vegetables', 'whole_milk', 'white_bread', 'chewing_gum']",4,37.08933807716921
+446,"['whole_milk', 'rolls/buns', 'shopping_bags']",3,26.158466525547343
+447,"['other_vegetables', 'chewing_gum']",2,14.200797720578862
+448,"['whole_milk', 'whipped/sour_cream', 'baking_powder']",3,27.01714459895442
+449,"['rolls/buns', 'coffee']",2,7.18470028173425
+451,"['ice_cream', 'newspapers']",2,9.437828891249474
+452,"['whole_milk', 'frozen_meals', 'newspapers']",3,21.439952769712605
+453,"['salt', 'dog_food', 'long_life_bakery_product']",3,19.10798993611143
+454,"['other_vegetables', 'whole_milk', 'yogurt']",3,18.864178564119864
+457,"['tropical_fruit', 'oil', 'cat_food']",3,34.096980424538515
+458,"['other_vegetables', 'butter_milk', 'frozen_fish', 'salty_snack']",4,30.221224037760972
+461,"['artif._sweetener', 'soda', 'photo/film']",3,25.472255525863307
+462,"['frankfurter', 'whole_milk', 'coffee', 'detergent']",4,25.138226253218008
+463,"['whole_milk', 'newspapers']",2,9.61938181989407
+464,"['domestic_eggs', 'hygiene_articles', 'photo/film', 'flower_soil/fertilizer']",4,25.72172622213941
+466,"['cream_cheese', 'margarine', 'tea']",3,21.499067366800716
+467,"['citrus_fruit', 'onions']",2,14.625001503556774
+468,"['other_vegetables', 'whipped/sour_cream', 'roll_products']",3,17.33951868856643
+470,"['onions', 'domestic_eggs', 'soda', 'hygiene_articles']",4,25.364078954802427
+471,"['rolls/buns', 'long_life_bakery_product']",2,5.792892401246263
+472,"['ice_cream', 'long_life_bakery_product']",2,9.953893585299953
+473,"['coffee', 'fruit/vegetable_juice', 'dishes']",3,17.83808795066912
+474,"['whole_milk', 'butter', 'pasta', 'misc._beverages']",4,28.028503597529987
+476,"['citrus_fruit', 'berries', 'butter_milk', 'yogurt']",4,44.626775040060224
+477,"['margarine', 'newspapers']",2,10.927114523980956
+478,"['butter_milk', 'yogurt']",2,21.303688653630555
+480,"['whole_milk', 'rice']",2,19.68496450225853
+482,"['whole_milk', 'white_bread']",2,22.888540356590344
+483,"['grapes', 'zwieback', 'soda', 'waffles']",4,23.057799527492065
+485,"['uht-milk', 'bottled_water']",2,14.207308468924566
+487,"['yogurt', 'margarine']",2,17.46338577886581
+490,"['frankfurter', 'other_vegetables', 'specialty_cheese', 'chewing_gum']",4,25.26233353551346
+494,"['whole_milk', 'pastry']",2,14.814864537852088
+495,"['dessert', 'bottled_water', 'soda']",3,15.1172537842679
+497,"['butter', 'rolls/buns', 'salt']",3,17.432830200714594
+499,"['soda', 'misc._beverages']",2,15.362030040115688
+500,"['whole_milk', 'frozen_vegetables']",2,17.536804100770052
+506,"['bottled_water', 'soda']",2,11.327068223030082
+507,"['bottled_water', 'soda', 'chewing_gum']",3,22.819340454268
+508,"['frankfurter', 'turkey', 'citrus_fruit']",3,22.67862947913067
+509,"['ice_cream', 'coffee', 'waffles']",3,18.902247262941266
+511,"['uht-milk', 'vinegar', 'waffles', 'chocolate']",4,35.68091294488393
+513,"['popcorn', 'candy']",2,9.140591463743775
+514,"['soda', 'candy']",2,15.898926432230969
+515,"['uht-milk', 'instant_coffee']",2,16.756937217037027
+518,"['whole_milk', 'soda', 'misc._beverages', 'shopping_bags']",4,37.072993918908224
+519,"['cat_food', 'dish_cleaner', 'shopping_bags']",3,32.26026193688068
+522,"['root_vegetables', 'skin_care']",2,13.396202133836287
+523,"['finished_products', 'other_vegetables', 'soda', 'fruit/vegetable_juice']",4,26.37408569513027
+525,"['other_vegetables', 'yogurt', 'oil', 'dental_care']",4,24.669063073587928
+527,"['other_vegetables', 'nut_snack']",2,4.514219470587747
+530,"['yogurt', 'newspapers']",2,8.194921375766807
+531,"['other_vegetables', 'sugar']",2,5.68212353312579
+535,"['dessert', 'white_bread']",2,17.88866915837507
+536,"['citrus_fruit', 'tropical_fruit', 'pip_fruit', 'long_life_bakery_product']",4,29.301982884145424
+539,"['turkey', 'whole_milk', 'uht-milk', 'fruit/vegetable_juice']",4,30.660173863105328
+540,"['grapes', 'chocolate', 'light_bulbs']",3,29.61015198238612
+542,"['bottled_water', 'pot_plants']",2,16.805163809763375
+543,"['prosecco', 'hygiene_articles', 'pot_plants']",3,27.329531886671933
+544,"['uht-milk', 'soda', 'dish_cleaner', 'napkins']",4,30.578891506674317
+546,"['tropical_fruit', 'pasta', 'bottled_water']",3,23.726022261619818
+548,"['yogurt', 'uht-milk', 'rolls/buns']",3,23.662759757209788
+549,"['rolls/buns', 'coffee']",2,7.18470028173425
+550,"['whole_milk', 'brown_bread']",2,15.820652858938816
+551,"['brown_bread', 'chocolate']",2,21.60571745321182
+553,"['other_vegetables', 'yogurt', 'cream_cheese']",3,15.945787542172372
+554,"['citrus_fruit', 'cake_bar', 'baby_cosmetics', 'shopping_bags']",4,47.49318190679367
+557,"['root_vegetables', 'whole_milk', 'yogurt', 'frozen_potato_products']",4,25.20760077131059
+558,"['domestic_eggs', 'seasonal_products', 'shopping_bags']",3,26.848907169036533
+559,"['domestic_eggs', 'specialty_bar', 'seasonal_products', 'shopping_bags']",4,27.952312690033974
+560,"['bottled_water', 'soda']",2,11.327068223030082
+563,"['tropical_fruit', 'sliced_cheese', 'domestic_eggs', 'zwieback']",4,34.73178486816159
+564,"['frozen_potato_products', 'pot_plants']",2,21.60179488127389
+565,"['frankfurter', 'other_vegetables', 'zwieback']",3,10.47834154006247
+568,"['frozen_potato_products', 'bottled_water', 'soda']",3,18.481346968336013
+569,"['tropical_fruit', 'dessert', 'sweet_spreads', 'fruit/vegetable_juice']",4,34.63059234255337
+570,"['rolls/buns', 'brown_bread']",2,11.47809874624053
+571,"['citrus_fruit', 'tropical_fruit', 'whole_milk', 'coffee']",4,37.71292369400304
+572,"['yogurt', 'softener']",2,9.090038971854222
+573,"['soda', 'softener']",2,10.693863205763058
+575,"['oil', 'dental_care', 'newspapers']",3,15.424266329362133
+578,"['whipped/sour_cream', 'beverages', 'fruit/vegetable_juice', 'chocolate']",4,36.615361671233515
+580,"['whole_milk', 'frozen_vegetables', 'specialty_chocolate']",3,22.81979167959544
+581,"['coffee', 'shopping_bags']",2,15.658104754318888
+582,"['rolls/buns', 'waffles']",2,12.004048443908133
+583,"['citrus_fruit', 'yogurt', 'brown_bread', 'pasta']",4,33.15201911820455
+584,"['cream_cheese', 'rolls/buns']",2,10.319168384260404
+586,"['chicken', 'whipped/sour_cream', 'coffee', 'shopping_bags']",4,28.91398271034253
+588,"['grapes', 'root_vegetables']",2,4.058355017497355
+589,"['root_vegetables', 'other_vegetables', 'yogurt']",3,11.971790755892512
+590,"['oil', 'dish_cleaner', 'newspapers']",3,14.86524772273489
+593,"['onions', 'vinegar', 'pet_care', 'specialty_bar']",4,10.513356608504235
+594,"['dessert', 'dishes']",2,16.364019404076462
+595,"['chewing_gum', 'napkins', 'dishes']",3,26.98721341273827
+596,"['beverages', 'pastry', 'long_life_bakery_product', 'chocolate_marshmallow']",4,32.718386218578146
+597,"['cat_food', 'soda']",2,21.470072543127106
+598,"['whole_milk', 'beverages', 'pastry', 'soda']",4,35.68221751360258
+599,"['soda', 'fruit/vegetable_juice']",2,11.496477022085699
+601,"['beverages', 'bottled_water', 'misc._beverages']",3,20.648189591192267
+602,"['whole_milk', 'yogurt', 'chocolate']",3,30.73077442850502
+603,"['whole_milk', 'brown_bread']",2,15.820652858938816
+604,"['citrus_fruit', 'frozen_potato_products']",2,18.940839452875476
+605,"['ice_cream', 'salty_snack', 'waffles']",3,19.59931841749266
+606,"['root_vegetables', 'fruit/vegetable_juice', 'long_life_bakery_product', 'pot_plants']",4,20.21763131453619
+609,"['other_vegetables', 'chocolate']",2,17.28364684306704
+610,"['whole_milk', 'white_bread', 'pastry']",3,28.91334813498934
+611,"['zwieback', 'oil', 'mustard', 'chocolate']",4,38.446783884861176
+612,"['butter', 'yogurt', 'dog_food']",3,23.89601164573087
+613,"['chicken', 'tropical_fruit', 'candy', 'shopping_bags']",4,39.89014813221979
+614,"['other_vegetables', 'cream_cheese', 'coffee', 'dishes']",4,23.891222704664628
+616,"['chicken', 'whole_milk']",2,14.430683297336184
+617,"['yogurt', 'chocolate']",2,21.940717669051928
+618,"['frozen_meals', 'pet_care', 'soda']",3,25.66191679169741
+619,"['canned_fruit', 'meat_spreads', 'bottled_water']",3,21.03167342027214
+620,"['butter', 'waffles', 'chocolate']",3,28.00823850225185
+621,"['meat', 'yogurt']",2,19.232120347368827
+622,"['root_vegetables', 'butter', 'frozen_vegetables', 'salty_snack']",4,19.955256433445967
+623,"['yogurt', 'sugar', 'instant_coffee']",3,15.246470781018555
+624,"['yogurt', 'rolls/buns', 'pastry', 'soda']",4,26.807327289714298
+626,"['dessert', 'misc._beverages']",2,10.182795052118841
+627,"['curd', 'jam', 'shopping_bags']",3,27.061868526707915
+632,"['herbs', 'pot_plants']",2,23.143439679945196
+633,"['whole_milk', 'sugar', 'pudding_powder']",3,26.31671227477994
+636,"['cream_cheese', 'dishes']",2,18.44549958034424
+637,"['frozen_fruits', 'detergent']",2,20.93720091297826
+640,"['whole_milk', 'soda']",2,17.759477308687757
+642,"['whole_milk', 'yogurt']",2,16.15565307477892
+643,"['chicken', 'whole_milk']",2,14.430683297336184
+646,"['whole_milk', 'shopping_bags']",2,21.710963878792537
+647,"['root_vegetables', 'coffee', 'detergent']",3,14.847169509101583
+649,"['oil', 'female_sanitary_products', 'cling_film/bags']",3,27.03244151291753
+651,"['uht-milk', 'coffee']",2,14.586858430108594
+652,"['butter_milk', 'shopping_bags']",2,26.85899945764417
+653,"['brown_bread', 'specialty_chocolate', 'shopping_bags']",3,25.234490797650555
+655,"['beverages', 'soda', 'chocolate']",3,35.442474329476596
+658,"['rolls/buns', 'bottled_water']",2,6.805150320550221
+659,"['hard_cheese', 'rolls/buns', 'soda', 'shopping_bags']",4,33.66872530440434
+662,"['tropical_fruit', 'frozen_vegetables']",2,23.145855933317918
+664,"['whipped/sour_cream', 'salty_snack']",2,11.049520207671392
+665,"['citrus_fruit', 'whole_milk', 'butter_milk', 'whipped/sour_cream']",4,42.129961223467916
+667,"['soda', 'fruit/vegetable_juice']",2,11.496477022085699
+668,"['tropical_fruit', 'whole_milk']",2,23.18916535145405
+670,"['dessert', 'fruit/vegetable_juice', 'newspapers']",3,7.146567094529829
+671,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+672,"['rolls/buns', 'soda']",2,13.416923195989472
+673,"['fish', 'dessert', 'yogurt', 'cling_film/bags']",4,24.541672926543175
+674,"['other_vegetables', 'oil', 'margarine', 'dishes']",4,32.57736863436468
+675,"['tropical_fruit', 'other_vegetables', 'waffles', 'napkins']",4,27.58528721715693
+677,"['citrus_fruit', 'coffee']",2,14.523758342548991
+679,"['beef', 'other_vegetables', 'margarine', 'candles']",4,39.882882444040916
+680,"['rolls/buns', 'soda', 'waffles', 'shopping_bags']",4,33.89437611248224
+681,"['whole_milk', 'beverages', 'bottled_water', 'newspapers']",4,23.874961920205315
+682,"['root_vegetables', 'brown_bread', 'pot_plants']",3,23.375781186679426
+684,"['onions', 'shopping_bags']",2,15.759347915326671
+685,"['napkins', 'dishes']",2,15.494941181500348
+688,"['other_vegetables', 'rolls/buns']",2,7.156028136095748
+689,"['frankfurter', 'whole_milk']",2,12.188725695342162
+691,"['whipped/sour_cream', 'flower_(seeds)']",2,18.011436225777697
+692,"['frozen_vegetables', 'brown_bread']",2,15.777343440802683
+693,"['onions', 'yogurt', 'oil']",3,17.401256949958174
+694,"['frankfurter', 'brown_bread', 'sugar']",3,13.402863079159642
+695,"['rolls/buns', 'canned_fish', 'soda']",3,17.211884661868737
+697,"['condensed_milk', 'coffee', 'napkins']",3,16.062514795656742
+698,"['whole_milk', 'frozen_vegetables', 'fruit/vegetable_juice', 'long_life_bakery_product']",4,21.40925032811254
+699,"['pip_fruit', 'yogurt', 'sliced_cheese']",3,20.06873300669788
+700,"['pip_fruit', 'other_vegetables']",2,4.479449319424406
+701,"['other_vegetables', 'whipped/sour_cream', 'condensed_milk', 'salt']",4,27.836742932084448
+702,"['pastry', 'long_life_bakery_product', 'shopping_bags']",3,20.291104652229897
+706,"['citrus_fruit', 'tropical_fruit', 'coffee']",3,28.922866934549948
+710,"['tropical_fruit', 'bottled_water', 'chewing_gum']",3,28.249028497034292
+714,"['herbs', 'oil', 'dog_food']",3,26.546987361654967
+715,"['yogurt', 'chocolate']",2,21.940717669051928
+716,"['frankfurter', 'frozen_meals', 'semi-finished_bread', 'shopping_bags']",4,31.20335235766591
+720,"['yogurt', 'shopping_bags']",2,20.286503434665274
+721,"['frozen_vegetables', 'coffee']",2,11.483944976296403
+722,"['pastry', 'soda']",2,14.994228327633662
+723,"['curd', 'bottled_water', 'photo/film']",3,19.305304537518513
+724,"['yogurt', 'bottled_water', 'male_cosmetics']",3,14.480353476738157
+726,"['coffee', 'chocolate']",2,17.31231898870554
+727,"['sauces', 'softener']",2,6.660813706712853
+728,"['napkins', 'dishes']",2,15.494941181500348
+729,"['other_vegetables', 'rolls/buns', 'canned_fish']",3,10.950989601975014
+730,"['chicken', 'citrus_fruit', 'onions', 'bottled_water']",4,22.62327571523528
+732,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+733,"['rolls/buns', 'margarine']",2,14.545292110294785
+734,"['tropical_fruit', 'soft_cheese', 'rolls/buns', 'chocolate']",4,43.34450831502675
+735,"['tropical_fruit', 'pip_fruit', 'brown_bread']",3,23.200628521570145
+736,"['meat', 'rolls/buns', 'specialty_chocolate']",3,21.59701425762319
+737,"['whole_milk', 'coffee', 'female_sanitary_products', 'shopping_bags']",4,37.01592863400239
+738,"['misc._beverages', 'chocolate']",2,20.967730844607118
+739,"['pastry', 'long_life_bakery_product']",2,7.370197532890453
+740,"['soda', 'fruit/vegetable_juice']",2,11.496477022085699
+742,"['domestic_eggs', 'long_life_bakery_product', 'seasonal_products']",3,15.273389804188545
+745,"['yogurt', 'uht-milk', 'domestic_eggs', 'rolls/buns']",4,28.69207605724938
+748,"['citrus_fruit', 'other_vegetables', 'whole_milk']",3,23.285142956363583
+750,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+752,"['tropical_fruit', 'newspapers']",2,15.228433652441934
+753,"['rolls/buns', 'margarine', 'newspapers']",3,15.374617170735762
+755,"['whole_milk', 'dessert']",2,12.580242320690912
+757,"['yogurt', 'rolls/buns']",2,11.813098962080637
+760,"['frankfurter', 'pip_fruit', 'other_vegetables', 'whole_milk']",4,16.668175014766568
+761,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+762,"['whole_milk', 'frozen_vegetables']",2,17.536804100770052
+763,"['whole_milk', 'yogurt', 'white_bread', 'newspapers']",4,31.08346173235715
+764,"['domestic_eggs', 'rolls/buns', 'soda']",3,18.44623949602907
+765,"['soda', 'waffles']",2,16.525966346387992
+767,"['butter_milk', 'coffee']",2,16.67528997328417
+768,"['cream_cheese', 'soda']",2,14.841086286740264
+771,"['frankfurter', 'pip_fruit', 'rolls/buns', 'bottled_water']",4,11.974743086522757
+773,"['nuts/prunes', 'rolls/buns', 'soda']",3,24.391133779638004
+775,"['rolls/buns', 'soda']",2,13.416923195989472
+777,"['chocolate', 'candy']",2,21.5046272367224
+779,"['beef', 'herbs', 'whole_milk']",3,32.13250440216329
+781,"['frankfurter', 'rolls/buns', 'fruit/vegetable_juice']",3,10.37322805549491
+782,"['pip_fruit', 'whole_milk', 'whipped/sour_cream', 'baking_powder']",4,28.788068429037885
+785,"['butter', 'cleaner']",2,9.198832615225959
+786,"['fruit/vegetable_juice', 'nut_snack']",2,4.332750454097838
+787,"['meat', 'specialty_bar']",2,12.969929553040437
+788,"['pip_fruit', 'butter', 'curd', 'chocolate']",4,29.531175798681204
+789,"['other_vegetables', 'domestic_eggs']",2,7.737841789380537
+791,"['whole_milk', 'white_bread', 'salty_snack']",3,26.322809146121184
+795,"['dessert', 'frozen_dessert']",2,15.700589035018826
+797,"['soda', 'long_life_bakery_product']",2,10.314810303726123
+798,"['beef', 'other_vegetables', 'domestic_eggs', 'pastry']",4,28.409173666512494
+799,"['spread_cheese', 'pastry']",2,15.04565407497582
+800,"['citrus_fruit', 'tropical_fruit', 'other_vegetables', 'pot_plants']",4,43.34171092487941
+801,"['rolls/buns', 'soda']",2,13.416923195989472
+802,"['pip_fruit', 'roll_products', 'pot_plants']",3,23.23418174713636
+805,"['pip_fruit', 'whole_milk']",2,10.560980589536557
+806,"['other_vegetables', 'rolls/buns']",2,7.156028136095748
+808,"['citrus_fruit', 'other_vegetables', 'butter', 'candy']",4,27.30116343127922
+809,"['citrus_fruit', 'uht-milk', 'napkins']",3,26.557328841360405
+810,"['rolls/buns', 'newspapers']",2,5.276827707195784
+811,"['citrus_fruit', 'tropical_fruit', 'pip_fruit', 'other_vegetables']",4,30.66511861899491
+813,"['frozen_fish', 'hygiene_articles', 'shopping_bags']",3,31.58814584946485
+814,"['tropical_fruit', 'pastry', 'soda']",3,29.39333691963462
+815,"['beverages', 'pastry']",2,17.922740204914824
+817,"['whole_milk', 'rolls/buns', 'newspapers']",3,14.066884466648876
+818,"['pastry', 'soda']",2,14.994228327633662
+820,"['whole_milk', 'bottled_water', 'napkins']",3,14.068811771910214
+821,"['pip_fruit', 'whole_milk']",2,10.560980589536557
+822,"['yogurt', 'specialty_chocolate', 'seasonal_products']",3,21.54726764380871
+823,"['whipped/sour_cream', 'baking_powder']",2,18.22708783950133
+824,"['other_vegetables', 'cream_cheese', 'rolls/buns']",3,13.027693873601347
+827,"['beef', 'frozen_fish', 'rolls/buns', 'margarine']",4,39.33215362961221
+831,"['soda', 'house_keeping_products']",2,18.672836189243235
+834,"['butter', 'rolls/buns', 'newspapers']",3,11.153399058568212
+835,"['frozen_vegetables', 'sugar', 'coffee']",3,14.457543020081252
+836,"['root_vegetables', 'whole_milk', 'domestic_eggs']",3,15.717042010718428
+837,"['tropical_fruit', 'napkins']",2,17.320215930662663
+839,"['whipped/sour_cream', 'rice', 'popcorn']",3,20.72124474169346
+840,"['pip_fruit', 'coffee']",2,4.508121465062908
+843,"['pip_fruit', 'yogurt', 'ice_cream', 'soda']",4,26.714444525452457
+844,"['tropical_fruit', 'whole_milk', 'butter', 'brown_bread']",4,36.096332802312205
+845,"['pip_fruit', 'napkins']",2,4.692031168745171
+849,"['rolls/buns', 'fruit/vegetable_juice']",2,6.974559119605839
+850,"['tropical_fruit', 'rolls/buns']",2,18.846611238755763
+852,"['whole_milk', 'pastry']",2,14.814864537852088
+855,"['rolls/buns', 'meat_spreads']",2,14.580048981501925
+856,"['butter', 'whipped/sour_cream', 'domestic_eggs', 'rolls/buns']",4,22.96864171630738
+858,"['rolls/buns', 'bottled_water', 'soda']",3,15.774570869784888
+859,"['whole_milk', 'brown_bread', 'newspapers']",3,16.649977919379793
+860,"['dessert', 'zwieback']",2,8.161332676070277
+861,"['frankfurter', 'domestic_eggs']",2,8.427985235928666
+862,"['whipped/sour_cream', 'soda']",2,16.58467196737522
+867,"['whole_milk', 'margarine', 'pot_plants']",3,33.335362358961035
+868,"['curd', 'yogurt', 'frozen_vegetables']",3,23.420902920142005
+873,"['citrus_fruit', 'pip_fruit', 'other_vegetables', 'canned_vegetables']",4,17.691360240504498
+876,"['beverages', 'rolls/buns', 'long_life_bakery_product', 'shopping_bags']",4,30.61173194710154
+877,"['root_vegetables', 'butter', 'pot_plants']",3,22.22175643856613
+878,"['other_vegetables', 'soda']",2,11.677946038575609
+880,"['chicken', 'other_vegetables', 'whole_milk']",3,17.139208786677123
+881,"['chicken', 'napkins']",2,8.561733876544798
+882,"['whipped/sour_cream', 'female_sanitary_products']",2,20.18301853837097
+883,"['whole_milk', 'whipped/sour_cream']",2,16.405308177593646
+885,"['root_vegetables', 'whole_milk', 'yogurt']",3,18.05332202600466
+886,"['rolls/buns', 'brown_bread', 'bottled_water']",3,13.835746420035946
+887,"['sweet_spreads', 'coffee', 'chocolate', 'seasonal_products']",4,40.12524445482659
+888,"['beef', 'pot_plants']",2,29.09404023470092
+889,"['frozen_vegetables', 'frozen_meals']",2,20.567318291135493
+890,"['bottled_water', 'specialty_chocolate']",2,7.640635252620802
+892,"['ice_cream', 'sugar', 'napkins', 'dishes']",4,27.077043056093693
+893,"['butter', 'margarine']",2,15.974360814912407
+894,"['whole_milk', 'bottled_water', 'fruit/vegetable_juice']",3,13.67476090609954
+895,"['hard_cheese', 'newspapers']",2,8.160220049516399
+897,"['soups', 'soda', 'shopping_bags']",3,28.41953500004795
+898,"['pastry', 'soda']",2,14.994228327633662
+899,"['onions', 'rolls/buns']",2,7.285943442742032
+900,"['ice_cream', 'soda', 'fruit/vegetable_juice']",3,20.104980852894194
+902,"['misc._beverages', 'cake_bar']",2,16.22865373205066
+904,"['cat_food', 'chocolate', 'specialty_chocolate']",3,32.35876092644392
+907,"['berries', 'other_vegetables', 'yogurt']",3,21.61064748352689
+908,"['whole_milk', 'pot_plants']",2,23.237572895421053
+909,"['root_vegetables', 'domestic_eggs']",2,6.926985251265336
+911,"['ice_cream', 'bottled_water']",2,10.96615150460391
+912,"['ice_cream', 'soda', 'specialty_chocolate']",3,22.86091195886855
+913,"['curd', 'yogurt', 'waffles']",3,22.23070137597837
+914,"['other_vegetables', 'domestic_eggs', 'soda']",3,16.7072623386152
+915,"['other_vegetables', 'pastry']",2,8.733333267739937
+916,"['root_vegetables', 'canned_vegetables', 'soda', 'shopping_bags']",4,25.213346833310393
+917,"['pastry', 'salty_snack']",2,9.459076567929836
+918,"['other_vegetables', 'brown_bread', 'soda']",3,18.708542138061333
+919,"['other_vegetables', 'frozen_vegetables', 'pastry', 'specialty_bar']",4,18.58348613005434
+922,"['chocolate', 'pot_plants']",2,29.022637489694056
+923,"['other_vegetables', 'yogurt', 'fruit/vegetable_juice', 'shopping_bags']",4,25.52208539685725
+924,"['pip_fruit', 'vinegar', 'bottled_water', 'shopping_bags']",4,18.749063622093683
+925,"['mustard', 'soda', 'fruit/vegetable_juice']",3,23.7997725997432
+926,"['whole_milk', 'margarine', 'bottled_water']",3,21.245493896788485
+927,"['citrus_fruit', 'tropical_fruit', 'other_vegetables']",3,28.894194788911445
+931,"['beef', 'grapes', 'fruit/vegetable_juice']",3,19.33426663785561
+932,"['pip_fruit', 'sugar']",2,4.7445218738683135
+935,"['pip_fruit', 'domestic_eggs']",2,6.8002401301230595
+936,"['butter_milk', 'specialty_chocolate']",2,19.221079917130112
+941,"['other_vegetables', 'dessert', 'waffles', 'light_bulbs']",4,26.929601410120494
+942,"['domestic_eggs', 'cat_food', 'bottled_water']",3,19.88761596772745
+943,"['root_vegetables', 'yogurt', 'fruit/vegetable_juice']",3,11.790321739402604
+944,"['other_vegetables', 'yogurt']",2,10.074121804666772
+945,"['other_vegetables', 'whole_milk', 'yogurt', 'spices']",4,20.863521596096863
+946,"['pip_fruit', 'margarine']",2,11.868713293623443
+947,"['berries', 'chewing_gum', 'seasonal_products', 'newspapers']",4,32.75680672019651
+948,"['whole_milk', 'specialty_bar']",2,9.893462280450533
+949,"['whole_milk', 'specialty_fat', 'soda']",3,20.35507804724544
+950,"['cat_food', 'chocolate']",2,27.075773347618536
+951,"['brown_bread', 'margarine', 'long_life_bakery_product', 'flower_(seeds)']",4,28.869960125154304
+952,"['fish', 'brown_bread', 'pet_care', 'napkins']",4,20.94206522672917
+953,"['whole_milk', 'brown_bread']",2,15.820652858938816
+954,"['soda', 'chocolate', 'chocolate_marshmallow']",3,36.994798162132625
+956,"['whole_milk', 'soda']",2,17.759477308687757
+957,"['citrus_fruit', 'pip_fruit', 'whole_milk', 'bottled_water']",4,24.70518897090152
+958,"['rolls/buns', 'soda']",2,13.416923195989472
+959,"['butter_milk', 'hard_cheese']",2,21.268987327380145
+960,"['pastry', 'soda']",2,14.994228327633662
+961,"['spread_cheese', 'fruit/vegetable_juice']",2,11.547902769427857
+962,"['frankfurter', 'onions', 'candy', 'detergent']",4,23.378918537769
+963,"['frankfurter', 'pip_fruit', 'newspapers']",3,5.998917826413512
+964,"['rolls/buns', 'white_bread', 'dish_cleaner', 'shopping_bags']",4,38.3055961868803
+965,"['other_vegetables', 'whole_milk', 'soda', 'chocolate']",4,35.043124151754796
+967,"['citrus_fruit', 'pip_fruit']",2,13.557484537653012
+968,"['flour', 'bottled_water', 'chocolate', 'specialty_chocolate']",4,26.89651411333544
+969,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+973,"['frozen_vegetables', 'rolls/buns', 'pastry']",3,19.219057766470762
+974,"['tropical_fruit', 'other_vegetables', 'whole_milk', 'frozen_meals']",4,37.718261790613525
+975,"['frankfurter', 'beef', 'other_vegetables', 'rolls/buns']",4,25.20122117071778
+976,"['sweet_spreads', 'cat_food']",2,26.414893710355997
+977,"['pip_fruit', 'soda']",2,10.740344379318131
+979,"['liver_loaf', 'whole_milk', 'yogurt']",3,20.047775619826364
+980,"['curd', 'tidbits', 'soda']",3,25.346254439214423
+983,"['bottled_water', 'fruit/vegetable_juice']",2,4.884704146646448
+986,"['onions', 'spread_cheese']",2,11.859287092564049
+990,"['rolls/buns', 'misc._beverages']",2,10.840112137635828
+991,"['tropical_fruit', 'other_vegetables']",2,17.1076340813419
+993,"['frankfurter', 'frozen_potato_products']",2,10.552947681195
+994,"['pip_fruit', 'soda', 'cake_bar', 'specialty_chocolate']",4,25.859376199313154
+995,"['tropical_fruit', 'cream_cheese', 'chocolate']",3,34.845895683232655
+996,"['whole_milk', 'yogurt']",2,16.15565307477892
+998,"['pip_fruit', 'pastry']",2,7.795731608482461
+999,"['domestic_eggs', 'rolls/buns']",2,9.476818946794403
+1000,"['citrus_fruit', 'male_cosmetics']",2,16.543670195186458
+1001,"['rolls/buns', 'tea']",2,9.977114812509944
+1003,"['rolls/buns', 'newspapers']",2,5.276827707195784
+1004,"['tropical_fruit', 'zwieback', 'bottled_water']",3,21.12790338062883
+1005,"['whole_milk', 'beverages', 'frozen_meals', 'frozen_dessert']",4,44.418963609568465
+1006,"['margarine', 'napkins']",2,13.018896802201684
+1007,"['dessert', 'rolls/buns', 'bottled_water', 'specialty_bar']",4,11.698741402785481
+1008,"['beef', 'whipped/sour_cream', 'napkins']",3,25.18288285553522
+1009,"['brown_bread', 'fruit/vegetable_juice', 'newspapers', 'shopping_bags']",4,23.30788475211718
+1011,"['sweet_spreads', 'soda', 'waffles']",3,30.44020806285155
+1012,"['pastry', 'instant_coffee']",2,10.932084200306873
+1013,"['whole_milk', 'hard_cheese', 'coffee']",3,18.858149383507957
+1014,"['other_vegetables', 'whipped/sour_cream']",2,10.323776907481495
+1015,"['pip_fruit', 'onions', 'whole_milk']",3,13.399421385523782
+1017,"['pastry', 'soda']",2,14.994228327633662
+1021,"['liver_loaf', 'rolls/buns', 'soda']",3,17.30904574103691
+1022,"['frankfurter', 'chicken', 'brown_bread', 'oil']",4,23.267111411903002
+1024,"['butter', 'yogurt', 'whipped/sour_cream']",3,20.85741908483881
+1027,"['yogurt', 'rolls/buns']",2,11.813098962080637
+1030,"['soda', 'chocolate', 'specialty_chocolate']",3,28.82752948178615
+1031,"['oil', 'fruit/vegetable_juice']",2,9.724276311496151
+1032,"['onions', 'yogurt', 'frozen_vegetables']",3,18.950784452630018
+1033,"['citrus_fruit', 'pip_fruit']",2,13.557484537653012
+1034,"['yogurt', 'pastry']",2,13.390404093724825
+1036,"['dish_cleaner', 'napkins']",2,9.759810162310503
+1037,"['yogurt', 'organic_products', 'shopping_bags']",3,28.051652673664044
+1038,"['sauces', 'specialty_chocolate']",2,10.219358629009848
+1039,"['brown_bread', 'pastry', 'pasta']",3,20.024669873708163
+1040,"['cream_cheese', 'ice_cream', 'white_bread', 'specialty_chocolate']",4,33.861640744276734
+1041,"['ice_cream', 'chocolate_marshmallow']",2,22.05876008998036
+1042,"['hard_cheese', 'soda']",2,16.300315538310088
+1043,"['detergent', 'decalcifier', 'hygiene_articles']",3,21.12306605980168
+1044,"['soda', 'specialty_bar']",2,10.072826070232107
+1045,"['pip_fruit', 'other_vegetables', 'whipped/sour_cream', 'oil']",4,19.291920576210078
+1046,"['whole_milk', 'butter_milk', 'yogurt']",3,30.09374541308365
+1048,"['beverages', 'rolls/buns']",2,16.345435073270636
+1049,"['ice_cream', 'frozen_dessert', 'salty_snack']",3,23.95317609412034
+1050,"['butter', 'sliced_cheese', 'misc._beverages', 'fruit/vegetable_juice']",4,25.728450176393068
+1051,"['beverages', 'waffles']",2,19.454478223669156
+1053,"['yogurt', 'bottled_water']",2,9.723243989121245
+1057,"['uht-milk', 'hygiene_articles', 'cling_film/bags', 'newspapers']",4,28.473341719153062
+1059,"['whole_milk', 'yogurt', 'rolls/buns', 'bottled_water']",4,22.960803395329144
+1060,"['yogurt', 'rolls/buns', 'pastry', 'soda']",4,26.807327289714298
+1061,"['other_vegetables', 'yogurt', 'whipped/sour_cream', 'newspapers']",4,18.518698283248302
+1062,"['chocolate', 'specialty_bar']",2,15.678526874723538
+1063,"['citrus_fruit', 'tropical_fruit', 'fruit/vegetable_juice']",3,28.712725772421535
+1064,"['specialty_fat', 'sugar', 'cat_food']",3,18.06985077623497
+1065,"['spread_cheese', 'rolls/buns', 'brown_bread', 'soda']",4,29.46836559205202
+1066,"['whole_milk', 'pastry']",2,14.814864537852088
+1067,"['whole_milk', 'pastry']",2,14.814864537852088
+1069,"['beef', 'other_vegetables', 'whole_milk', 'rolls/buns']",4,30.5926089942818
+1070,"['pip_fruit', 'whole_milk', 'yogurt']",3,17.926576904862387
+1071,"['other_vegetables', 'rolls/buns']",2,7.156028136095748
+1072,"['rolls/buns', 'specialty_chocolate']",2,9.730490225580194
+1074,"['whole_milk', 'cat_food', 'bottled_water', 'napkins']",4,26.569463765802652
+1075,"['beverages', 'processed_cheese']",2,22.543685866771696
+1078,"['beef', 'root_vegetables', 'other_vegetables', 'whipped/sour_cream']",4,26.867969957440195
+1079,"['domestic_eggs', 'dish_cleaner', 'hygiene_articles']",3,20.39492043322933
+1080,"['processed_cheese', 'rolls/buns', 'soda']",3,24.062676636245342
+1081,"['citrus_fruit', 'curd']",2,19.095119971068762
+1083,"['pastry', 'candles']",2,18.454851170826032
+1084,"['berries', 'other_vegetables', 'whole_milk', 'whipped/sour_cream']",4,30.650359345794705
+1085,"['whole_milk', 'yogurt', 'whipped/sour_cream', 'sugar']",4,26.744502536704324
+1087,"['whole_milk', 'butter_milk', 'domestic_eggs']",3,27.757465397797414
+1089,"['rolls/buns', 'bottled_water']",2,6.805150320550221
+1091,"['frankfurter', 'rolls/buns', 'napkins']",3,10.767278921305584
+1092,"['rolls/buns', 'pastry', 'soda']",3,19.44173097438847
+1093,"['uht-milk', 'margarine', 'bottled_water', 'soda']",4,33.27451848169921
+1094,"['pip_fruit', 'yogurt']",2,9.136520145409294
+1095,"['whole_milk', 'coffee']",2,11.527254394432536
+1097,"['pasta', 'fruit/vegetable_juice']",2,9.496322468674478
+1098,"['tropical_fruit', 'butter', 'brown_bread']",3,27.30627604285911
+1099,"['whole_milk', 'bottled_water']",2,11.147704433248506
+1100,"['rolls/buns', 'soda', 'specialty_bar']",3,14.520328716986914
+1101,"['rolls/buns', 'fruit/vegetable_juice', 'long_life_bakery_product', 'newspapers']",4,9.149273934538273
+1102,"['pastry', 'fruit/vegetable_juice']",2,8.551864251250029
+1103,"['rolls/buns', 'soda']",2,13.416923195989472
+1104,"['domestic_eggs', 'soda']",2,13.998736849274263
+1107,"['onions', 'whole_milk', 'butter', 'frozen_fish']",4,27.64540632739721
+1108,"['tropical_fruit', 'rolls/buns', 'bottled_water']",3,21.20425891255118
+1110,"['root_vegetables', 'other_vegetables']",2,4.606194440566682
+1112,"['beef', 'root_vegetables']",2,16.5441930499587
+1114,"['citrus_fruit', 'shopping_bags']",2,24.707467826908992
+1115,"['snack_products', 'chocolate']",2,21.3404704304651
+1117,"['frozen_meals', 'frozen_fish', 'chocolate']",3,36.536029724129094
+1118,"['spread_cheese', 'rolls/buns']",2,13.46834894333163
+1119,"['herbs', 'whole_milk']",2,17.48598030343033
+1120,"['tropical_fruit', 'other_vegetables']",2,17.1076340813419
+1121,"['domestic_eggs', 'margarine', 'bottled_water']",3,17.48475343737499
+1122,"['frankfurter', 'domestic_eggs', 'rolls/buns']",3,12.875487882683473
+1124,"['whole_milk', 'spread_cheese']",2,17.810903056029915
+1125,"['soda', 'hygiene_articles', 'napkins']",3,20.41742919743731
+1126,"['bottled_water', 'chocolate']",2,16.932769027521513
+1128,"['whole_milk', 'frozen_vegetables']",2,17.536804100770052
+1129,"['herbs', 'misc._beverages', 'shopping_bags']",3,28.009440154197705
+1130,"['meat', 'curd', 'white_bread']",3,33.27356689267946
+1131,"['yogurt', 'waffles']",2,14.922142112479156
+1132,"['whipped/sour_cream', 'candy']",2,14.544757301136855
+1136,"['butter', 'oil', 'cling_film/bags']",3,20.341245744059542
+1139,"['yogurt', 'frozen_fish', 'ice_cream']",3,26.11443756671879
+1140,"['yogurt', 'whipped/sour_cream', 'hard_cheese', 'ketchup']",4,25.923220478424977
+1141,"['other_vegetables', 'whole_milk', 'coffee']",3,14.235779883773478
+1143,"['yogurt', 'rolls/buns', 'misc._beverages']",3,18.20570845296166
+1144,"['condensed_milk', 'coffee']",2,13.141407456995035
+1145,"['root_vegetables', 'pastry']",2,7.922476729624735
+1146,"['other_vegetables', 'oil']",2,9.90574532798606
+1147,"['citrus_fruit', 'rolls/buns', 'snack_products']",3,22.99941243106336
+1148,"['frankfurter', 'photo/film']",2,13.037766536112953
+1151,"['root_vegetables', 'yogurt', 'beverages', 'flour']",4,25.84195520005594
+1154,"['meat', 'citrus_fruit', 'whole_milk', 'spread_cheese']",4,41.46398779564246
+1155,"['rolls/buns', 'zwieback', 'chocolate_marshmallow', 'dishes']",4,34.84273986359777
+1156,"['cat_food', 'coffee']",2,15.237849628871883
+1157,"['hard_cheese', 'honey', 'candy']",3,25.852884304604093
+1158,"['rolls/buns', 'soda', 'newspapers']",3,14.24624825643045
+1159,"['curd', 'napkins']",2,10.229666602160922
+1160,"['meat', 'other_vegetables']",2,14.575049521383939
+1161,"['whole_milk', 'rolls/buns', 'pastry']",3,19.262367184606894
+1163,"['whole_milk', 'domestic_eggs', 'brown_bread', 'photo/film']",4,30.489066759202295
+1164,"['whole_milk', 'newspapers']",2,9.61938181989407
+1166,"['root_vegetables', 'other_vegetables', 'frozen_vegetables']",3,13.352941781883642
+1167,"['whole_milk', 'whipped/sour_cream']",2,16.405308177593646
+1168,"['meat', 'root_vegetables', 'whole_milk', 'newspapers']",4,23.383574803162805
+1170,"['finished_products', 'misc._beverages']",2,18.56169267458465
+1171,"['whole_milk', 'frozen_meals', 'rolls/buns', 'margarine']",4,35.155919819566414
+1172,"['curd', 'yogurt']",2,14.674155578825046
+1173,"['coffee', 'fruit/vegetable_juice']",2,5.264254107830476
+1175,"['whole_milk', 'curd', 'brown_bread']",3,23.12921212243803
+1177,"['yogurt', 'rolls/buns', 'meat_spreads', 'soda']",4,30.915065846062422
+1178,"['beef', 'citrus_fruit', 'whole_milk']",3,35.2231415657556
+1179,"['yogurt', 'uht-milk', 'rolls/buns', 'candles']",4,36.09280314963682
+1182,"['finished_products', 'soda', 'specialty_chocolate']",3,26.42149131176368
+1184,"['tropical_fruit', 'whole_milk']",2,23.18916535145405
+1185,"['chicken', 'sugar', 'photo/film']",3,18.25332218189182
+1187,"['hard_cheese', 'white_bread', 'brown_bread']",3,28.4599746856984
+1191,"['tropical_fruit', 'rolls/buns', 'pastry']",3,24.871419017154757
+1193,"['other_vegetables', 'pastry', 'candy', 'napkins']",4,18.583946489397945
+1194,"['domestic_eggs', 'rolls/buns']",2,9.476818946794403
+1195,"['pastry', 'soda']",2,14.994228327633662
+1197,"['dessert', 'rolls/buns', 'sugar', 'bottled_water']",4,13.568933925572889
+1198,"['pip_fruit', 'whole_milk', 'domestic_eggs']",3,15.590296889576152
+1199,"['root_vegetables', 'whole_milk', 'rolls/buns', 'specialty_chocolate']",4,20.418215936259024
+1200,"['root_vegetables', 'yogurt', 'pastry']",3,15.288073044950567
+1201,"['other_vegetables', 'rolls/buns', 'soda']",3,16.125448685330415
+1203,"['butter_milk', 'canned_fish']",2,17.73305380418399
+1204,"['butter_milk', 'soft_cheese', 'rolls/buns']",3,28.30837070760442
+1205,"['onions', 'other_vegetables', 'specialty_cheese']",3,13.209833164373691
+1207,"['whole_milk', 'curd', 'dessert', 'shopping_bags']",4,32.80970870352957
+1209,"['rolls/buns', 'soda', 'waffles', 'chewing_gum']",4,32.46574122438072
+1210,"['rolls/buns', 'brown_bread', 'fruit/vegetable_juice', 'newspapers']",4,14.83448027953254
+1211,"['mayonnaise', 'rolls/buns']",2,13.024468855703342
+1213,"['citrus_fruit', 'other_vegetables', 'whole_milk', 'flour']",4,27.96590046335212
+1216,"['soda', 'chewing_gum', 'newspapers', 'photo/film']",4,30.930115441137445
+1217,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+1218,"['tropical_fruit', 'candy']",2,21.32861447499726
+1220,"['frankfurter', 'white_bread', 'margarine', 'shopping_bags']",4,40.515849115905745
+1222,"['whole_milk', 'fruit/vegetable_juice']",2,11.317113232304125
+1223,"['pastry', 'newspapers']",2,6.854132838839973
+1224,"['condensed_milk', 'coffee']",2,13.141407456995035
+1226,"['pastry', 'soda']",2,14.994228327633662
+1227,"['soda', 'fruit/vegetable_juice', 'specialty_bar']",3,12.59988254308314
+1228,"['yogurt', 'cream_cheese', 'rolls/buns', 'chocolate']",4,32.25988605331233
+1229,"['whipped/sour_cream', 'domestic_eggs', 'margarine']",3,22.742357181720127
+1230,"['root_vegetables', 'other_vegetables', 'photo/film']",3,14.245292040790565
+1231,"['pastry', 'soda']",2,14.994228327633662
+1233,"['yogurt', 'rolls/buns']",2,11.813098962080637
+1234,"['frankfurter', 'rolls/buns', 'brown_bread', 'shopping_bags']",4,27.797674801469046
+1236,"['specialty_cheese', 'hygiene_articles', 'newspapers', 'shopping_bags']",4,29.940000368366885
+1237,"['rolls/buns', 'pastry']",2,10.472310425153802
+1238,"['dental_care', 'male_cosmetics']",2,12.154830917892951
+1239,"['rolls/buns', 'soda']",2,13.416923195989472
+1240,"['whole_milk', 'pastry', 'soda']",3,23.784285087086754
+1241,"['beef', 'tropical_fruit', 'root_vegetables', 'whole_milk']",4,39.73335840141275
+1242,"['dessert', 'beverages', 'ice_cream', 'soda']",4,33.266042367796814
+1243,"['whole_milk', 'frozen_vegetables']",2,17.536804100770052
+1244,"['whole_milk', 'curd', 'margarine']",3,26.196405486492285
+1246,"['rolls/buns', 'canned_fruit']",2,12.98898205848441
+1247,"['beverages', 'waffles']",2,19.454478223669156
+1248,"['whole_milk', 'brown_bread', 'pastry']",3,21.845460637337812
+1249,"['whole_milk', 'frozen_dessert', 'margarine', 'snack_products']",4,37.56359877351308
+1252,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+1254,"['bottled_water', 'long_life_bakery_product']",2,3.7030374282868723
+1255,"['other_vegetables', 'white_bread', 'newspapers']",3,17.63633414691917
+1258,"['rolls/buns', 'soda']",2,13.416923195989472
+1259,"['berries', 'cookware', 'flower_(seeds)']",3,36.46160160679331
+1260,"['photo/film', 'shopping_bags']",2,22.560004719563327
+1263,"['other_vegetables', 'specialty_cheese']",2,10.371392368386466
+1264,"['ice_cream', 'chewing_gum']",2,20.100776062046418
+1265,"['frozen_meals', 'pastry', 'pasta']",3,24.814644724040974
+1266,"['frankfurter', 'root_vegetables']",2,5.29633788711481
+1267,"['frozen_meals', 'soda', 'shopping_bags']",3,33.71089861839265
+1271,"['pastry', 'soda']",2,14.994228327633662
+1273,"['cat_food', 'waffles']",2,20.057197791045766
+1274,"['bottled_water', 'soda']",2,11.327068223030082
+1275,"['soda', 'chocolate']",2,23.544541902960763
+1279,"['pastry', 'soda']",2,14.994228327633662
+1281,"['brown_bread', 'bottled_water']",2,9.38824377328114
+1283,"['long_life_bakery_product', 'pot_plants']",2,15.792905890459418
+1284,"['butter', 'napkins']",2,8.797678690034136
+1285,"['whole_milk', 'seasonal_products', 'shopping_bags']",3,30.609647628450027
+1289,"['rolls/buns', 'brown_bread']",2,11.47809874624053
+1290,"['dessert', 'soft_cheese', 'rolls/buns']",3,18.160463930537514
+1293,"['whole_milk', 'canned_fish', 'newspapers']",3,13.414343285773334
+1294,"['whole_milk', 'newspapers']",2,9.61938181989407
+1295,"['citrus_fruit', 'whole_milk']",2,20.57661746702264
+1297,"['chocolate', 'napkins']",2,17.496228692387803
+1299,"['rolls/buns', 'white_bread', 'waffles']",3,26.102532041045382
+1300,"['root_vegetables', 'whole_milk', 'rolls/buns']",3,15.135228357433638
+1302,"['tropical_fruit', 'domestic_eggs', 'newspapers']",3,20.25774995248153
+1306,"['whipped/sour_cream', 'candy']",2,14.544757301136855
+1309,"['other_vegetables', 'soda', 'specialty_bar']",3,12.781351559573048
+1310,"['fish', 'rolls/buns', 'pot_plants']",3,25.013455278660295
+1313,"['pip_fruit', 'yogurt']",2,9.136520145409294
+1314,"['yogurt', 'frozen_vegetables', 'decalcifier']",3,18.496205484007127
+1316,"['whole_milk', 'frozen_meals', 'pasta', 'candy']",4,34.50939958809138
+1319,"['whole_milk', 'cereals']",2,18.44919054672303
+1320,"['bottled_water', 'soda']",2,11.327068223030082
+1321,"['whole_milk', 'napkins']",2,11.7111640981148
+1323,"['whole_milk', 'specialty_bar']",2,9.893462280450533
+1325,"['dessert', 'frozen_potato_products', 'specialty_chocolate']",3,16.227451885369135
+1327,"['onions', 'other_vegetables', 'spread_cheese', 'misc._beverages']",4,20.960422072786013
+1329,"['frankfurter', 'curd', 'semi-finished_bread']",3,13.770433552007145
+1330,"['other_vegetables', 'whole_milk']",2,11.498582248794033
+1331,"['root_vegetables', 'whole_milk', 'hard_cheese', 'candy']",4,24.948126582750554
+1332,"['finished_products', 'pip_fruit', 'frozen_potato_products', 'soda']",4,30.06370630832769
+1333,"['soda', 'shopping_bags']",2,21.89032766857411
+1341,"['fruit/vegetable_juice', 'salty_snack']",2,5.961325262381873
+1343,"['yogurt', 'misc._beverages']",2,13.758205806206853
+1344,"['cream_cheese', 'rolls/buns', 'candy', 'shopping_bags']",4,30.16958138659615
+1347,"['whole_milk', 'beverages']",2,20.687989185968924
+1349,"['roll_products', 'misc._beverages']",2,13.408351271965959
+1354,"['butter_milk', 'pastry']",2,19.96290011670372
+1355,"['misc._beverages', 'salty_snack']",2,9.826878280411862
+1358,"['butter', 'ice_cream', 'margarine', 'soda']",4,33.55228519495557
+1360,"['yogurt', 'frozen_vegetables']",2,16.11234365664279
+1361,"['root_vegetables', 'whole_milk', 'rolls/buns']",3,15.135228357433638
+1363,"['uht-milk', 'bottled_water', 'soda']",3,23.176729018159232
+1364,"['whole_milk', 'dessert', 'butter_milk']",3,26.518334658995638
+1365,"['salty_snack', 'female_sanitary_products']",2,16.002035909761254
+1366,"['soda', 'skin_care']",2,20.467953731845213
+1368,"['citrus_fruit', 'tropical_fruit', 'ice_cream']",3,34.794173130379
+1370,"['citrus_fruit', 'tropical_fruit', 'brown_bread', 'napkins']",4,36.13737273771793
+1371,"['bottled_water', 'soda', 'waffles']",3,18.88361402018341
+1373,"['curd', 'cake_bar']",2,17.14460350466885
+1375,"['specialty_cheese', 'chewing_gum']",2,19.155139110283447
+1376,"['other_vegetables', 'white_bread']",2,16.807009086478192
+1377,"['whole_milk', 'cream_cheese', 'salty_snack', 'candy']",4,25.02549716948583
+1382,"['root_vegetables', 'whole_milk', 'roll_products']",3,17.703467491763767
+1384,"['pasta', 'soda', 'snack_products', 'cake_bar']",4,32.54007986296675
+1387,"['whole_milk', 'frozen_vegetables', 'coffee']",3,20.274001735749493
+1388,"['beef', 'other_vegetables']",2,17.355049588073904
+1394,"['frankfurter', 'rolls/buns', 'margarine', 'soda']",4,26.91338159541852
+1395,"['beef', 'other_vegetables', 'margarine', 'soda']",4,36.42225960084855
+1396,"['whole_milk', 'frozen_meals', 'specialty_chocolate']",3,25.893615288097013
+1397,"['other_vegetables', 'pot_plants']",2,17.1560416253089
+1398,"['onions', 'roll_products']",2,9.854182577072162
+1399,"['zwieback', 'long_life_bakery_product', 'dental_care']",3,13.114258299599953
+1400,"['frankfurter', 'curd_cheese']",2,6.646003642611213
+1401,"['onions', 'yogurt', 'ice_cream']",3,18.81254094212155
+1404,"['curd', 'cat_food', 'soda']",3,28.778631806626322
+1406,"['other_vegetables', 'processed_cheese', 'tea']",3,18.88389109535195
+1408,"['whipped/sour_cream', 'domestic_eggs', 'bottled_water', 'soda']",4,23.97163594121023
+1409,"['root_vegetables', 'semi-finished_bread', 'specialty_bar']",3,6.064279824842041
+1410,"['pip_fruit', 'soft_cheese', 'tidbits']",3,20.761974179108897
+1413,"['soda', 'specialty_bar']",2,10.072826070232107
+1415,"['cereals', 'specialty_chocolate', 'pot_plants']",3,29.389637502063287
+1416,"['frankfurter', 'soda', 'shopping_bags']",3,25.288996604463183
+1417,"['uht-milk', 'cream_cheese', 'spread_cheese', 'rolls/buns']",4,31.18967547596638
+1418,"['misc._beverages', 'specialty_chocolate']",2,11.67559706970641
+1420,"['bottled_water', 'soda']",2,11.327068223030082
+1421,"['meat_spreads', 'specialty_bar']",2,11.23595185574456
+1422,"['brown_bread', 'bottled_water', 'specialty_bar']",3,10.491649294278579
+1426,"['citrus_fruit', 'herbs', 'other_vegetables', 'curd']",4,30.49956900438694
+1429,"['beef', 'chocolate']",2,29.221645452459057
+1430,"['mayonnaise', 'white_bread', 'soda']",3,31.644870355320453
+1431,"['fruit/vegetable_juice', 'chewing_gum']",2,14.019328704088954
+1432,"['dog_food', 'cling_film/bags']",2,17.921298533074605
+1435,"['meat', 'other_vegetables', 'white_bread', 'newspapers']",4,29.502858178962168
+1436,"['whole_milk', 'rolls/buns', 'specialty_chocolate', 'candy']",4,25.450052868029587
+1437,"['tropical_fruit', 'whole_milk', 'margarine', 'sugar']",4,36.26055285877888
+1439,"['other_vegetables', 'whole_milk', 'waffles']",3,19.05512804594736
+1440,"['frozen_vegetables', 'domestic_eggs', 'pastry']",3,19.800871419755552
+1443,"['meat', 'newspapers']",2,12.695849092483973
+1444,"['beef', 'whole_milk', 'margarine', 'salty_snack']",4,36.96863911125687
+1445,"['other_vegetables', 'frozen_fish', 'vinegar']",3,14.548447908800767
+1446,"['whole_milk', 'domestic_eggs', 'cling_film/bags']",3,21.086827613534684
+1449,"['root_vegetables', 'uht-milk', 'soda']",3,22.716750295589556
+1450,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+1453,"['whole_milk', 'pastry']",2,14.814864537852088
+1454,"['frozen_chicken', 'salty_snack']",2,4.041021700920419
+1456,"['coffee', 'soda']",2,11.70661818421411
+1457,"['citrus_fruit', 'soft_cheese', 'rolls/buns', 'pastry']",4,32.18164685526824
+1458,"['other_vegetables', 'salty_snack', 'dishes', 'house_keeping_products']",4,28.42004376171899
+1459,"['beef', 'root_vegetables']",2,16.5441930499587
+1466,"['butter_milk', 'rolls/buns', 'long_life_bakery_product']",3,19.73098473955099
+1469,"['whole_milk', 'pastry']",2,14.814864537852088
+1471,"['uht-milk', 'bottled_water', 'specialty_chocolate']",3,19.49029604774995
+1475,"['specialty_chocolate', 'specialty_bar']",2,6.386393099822828
+1476,"['frozen_meals', 'soda']",2,20.7899914990532
+1477,"['pet_care', 'instant_coffee', 'soda', 'specialty_chocolate']",4,24.03160984261214
+1479,"['other_vegetables', 'specialty_bar']",2,3.811931010338383
+1480,"['herbs', 'bottled_water', 'napkins']",3,13.974678556434359
+1484,"['frankfurter', 'citrus_fruit', 'canned_vegetables', 'coffee']",4,19.347777491948605
+1485,"['soda', 'specialty_chocolate', 'newspapers']",3,15.08173318850103
+1486,"['whole_milk', 'uht-milk', 'domestic_eggs', 'newspapers']",4,26.498358915062816
+1488,"['other_vegetables', 'margarine']",2,12.806314952880921
+1490,"['pip_fruit', 'berries']",2,13.307449508943582
+1492,"['bottled_water', 'soda', 'dishes']",3,23.900902065868724
+1493,"['pastry', 'syrup']",2,14.950194304054722
+1495,"['other_vegetables', 'pet_care']",2,7.580450781985151
+1498,"['whole_milk', 'pastry', 'vinegar']",3,16.514449536727447
+1500,"['domestic_eggs', 'misc._beverages']",2,11.421925790920618
+1509,"['citrus_fruit', 'specialty_bar']",2,12.889966228566989
+1510,"['tropical_fruit', 'whole_milk', 'ice_cream']",3,31.797669182262545
+1511,"['coffee', 'napkins']",2,5.65830497364115
+1514,"['dessert', 'fruit/vegetable_juice', 'nut_snack', 'specialty_bar']",4,9.226341536333099
+1515,"['pip_fruit', 'sweet_spreads']",2,15.685165546547024
+1516,"['tropical_fruit', 'other_vegetables', 'whipped/sour_cream', 'white_bread']",4,38.821369096619705
+1518,"['spread_cheese', 'soda']",2,17.99026684581149
+1519,"['tropical_fruit', 'yogurt', 'whipped/sour_cream']",3,29.37995632546734
+1521,"['soda', 'salty_snack', 'specialty_bar', 'candy']",4,20.43660074275925
+1522,"['uht-milk', 'pastry', 'waffles']",3,25.43101437068147
+1523,"['soda', 'fruit/vegetable_juice']",2,11.496477022085699
+1524,"['margarine', 'misc._beverages']",2,16.490398954421
+1525,"['other_vegetables', 'coffee', 'bottled_water', 'salty_snack']",4,11.23763958764664
+1526,"['pastry', 'chocolate', 'candles']",3,33.02997252455213
+1527,"['processed_cheese', 'ketchup', 'seasonal_products']",3,23.155914945796532
+1528,"['rolls/buns', 'pot_plants']",2,18.895018782722765
+1529,"['berries', 'soda', 'long_life_bakery_product', 'specialty_chocolate']",4,27.134323561411627
+1530,"['whole_milk', 'yogurt']",2,16.15565307477892
+1532,"['soda', 'fruit/vegetable_juice', 'waffles']",3,19.053022819239025
+1535,"['whole_milk', 'bottled_water']",2,11.147704433248506
+1537,"['bottled_water', 'fruit/vegetable_juice']",2,4.884704146646448
+1539,"['citrus_fruit', 'pastry']",2,17.811368485968543
+1540,"['meat', 'root_vegetables', 'whole_milk']",3,22.55424974272183
+1541,"['chicken', 'citrus_fruit', 'rolls/buns', 'bottled_water']",4,24.23233756600286
+1542,"['rolls/buns', 'oil']",2,11.644722485399924
+1543,"['citrus_fruit', 'other_vegetables', 'butter', 'rolls/buns']",4,24.819160195037725
+1544,"['beef', 'other_vegetables', 'canned_fish']",3,21.15001105395317
+1545,"['yogurt', 'brown_bread', 'margarine', 'napkins']",4,27.41508921701324
+1546,"['meat', 'whole_milk', 'specialty_cheese', 'domestic_eggs']",4,33.34876397058121
+1549,"['waffles', 'specialty_chocolate']",2,12.839533375978712
+1550,"['tropical_fruit', 'other_vegetables', 'skin_care']",3,28.606167263952447
+1551,"['meat', 'rolls/buns', 'soda']",3,25.28344722803247
+1554,"['soda', 'specialty_chocolate']",2,14.252408128060054
+1555,"['rolls/buns', 'brown_bread']",2,11.47809874624053
+1556,"['whole_milk', 'fruit/vegetable_juice']",2,11.317113232304125
+1557,"['pastry', 'specialty_chocolate']",2,11.307795357224382
+1559,"['beverages', 'long_life_bakery_product']",2,13.243322181007287
+1565,"['other_vegetables', 'newspapers']",2,3.537850549781919
+1566,"['newspapers', 'photo/film']",2,10.46842266066486
+1569,"['chicken', 'brown_bread', 'bottled_water', 'newspapers']",4,15.858195371605207
+1570,"['fruit/vegetable_juice', 'cake_bar']",2,12.36310071402067
+1574,"['condensed_milk', 'soda']",2,19.373630371250258
+1575,"['frozen_meals', 'soda']",2,20.7899914990532
+1577,"['pip_fruit', 'brown_bread', 'misc._beverages', 'chewing_gum']",4,26.686401651688133
+1579,"['whole_milk', 'sugar']",2,11.76365480323794
+1580,"['pip_fruit', 'fruit/vegetable_juice']",2,4.297980302934498
+1581,"['pip_fruit', 'whole_milk', 'whipped/sour_cream']",3,18.17623200767711
+1582,"['cereals', 'detergent']",2,19.871436710166343
+1585,"['soda', 'chocolate']",2,23.544541902960763
+1586,"['root_vegetables', 'shopping_bags']",2,14.818576070565184
+1587,"['yogurt', 'brown_bread']",2,14.396192414811555
+1588,"['white_bread', 'chocolate', 'shopping_bags']",3,41.594512070202796
+1589,"['pip_fruit', 'other_vegetables', 'frozen_vegetables', 'canned_vegetables']",4,14.651546874251908
+1592,"['curd', 'meat_spreads']",2,17.441105598246335
+1593,"['tropical_fruit', 'whole_milk']",2,23.18916535145405
+1594,"['brown_bread', 'margarine']",2,17.128385563025702
+1596,"['chocolate', 'dishes']",2,27.14895519656474
+1597,"['soda', 'specialty_chocolate']",2,14.252408128060054
+1599,"['butter', 'candy']",2,12.806077234368729
+1601,"['citrus_fruit', 'whole_milk', 'waffles']",3,28.133163264175966
+1603,"['rolls/buns', 'bottled_water', 'shopping_bags']",3,19.726057439889665
+1605,"['other_vegetables', 'white_bread', 'newspapers']",3,17.63633414691917
+1608,"['root_vegetables', 'whole_milk']",2,10.687725710678832
+1609,"['tidbits', 'rolls/buns', 'coffee', 'salty_snack']",4,19.687243697745632
+1610,"['whole_milk', 'frozen_vegetables', 'coffee']",3,20.274001735749493
+1611,"['citrus_fruit', 'root_vegetables', 'whole_milk', 'coffee']",4,25.211484053227824
+1616,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+1617,"['other_vegetables', 'whole_milk', 'frozen_potato_products']",3,18.652860994099964
+1618,"['chocolate', 'candy']",2,21.5046272367224
+1619,"['finished_products', 'seasonal_products']",2,21.06776693336112
+1620,"['whole_milk', 'pastry']",2,14.814864537852088
+1622,"['whole_milk', 'zwieback', 'salty_snack']",3,16.595472663816388
+1625,"['uht-milk', 'artif._sweetener', 'bottled_water']",3,21.071045845329323
+1626,"['tropical_fruit', 'ice_cream', 'frozen_dessert', 'candy']",4,41.847521779586764
+1631,"['frozen_meals', 'ice_cream']",2,20.429074780627033
+1635,"['frankfurter', 'dessert']",2,7.18885449712689
+1636,"['instant_food_products', 'canned_vegetables', 'salty_snack']",3,5.806477604276504
+1637,"['frozen_vegetables', 'margarine', 'cleaner']",3,22.166798068710467
+1639,"['citrus_fruit', 'whole_milk', 'semi-finished_bread']",3,23.6398228196415
+1644,"['citrus_fruit', 'yogurt', 'fruit/vegetable_juice', 'napkins']",4,24.600320834408116
+1646,"['rolls/buns', 'prosecco', 'salty_snack']",3,12.23688587744868
+1647,"['other_vegetables', 'whole_milk', 'butter_milk', 'specialty_cheese']",4,33.09954146614429
+1649,"['oil', 'fruit/vegetable_juice', 'dishes']",3,22.298110154334793
+1650,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+1651,"['tropical_fruit', 'yogurt', 'coffee', 'newspapers']",4,25.33122760274721
+1652,"['soda', 'chocolate_marshmallow']",2,22.419676808406532
+1658,"['bottled_water', 'soda', 'salty_snack']",3,14.76133701256092
+1661,"['yogurt', 'artif._sweetener']",2,14.229333691730588
+1662,"['rolls/buns', 'soda']",2,13.416923195989472
+1664,"['frozen_meals', 'rolls/buns', 'brown_bread']",3,23.298669696059065
+1665,"['other_vegetables', 'rolls/buns', 'bottled_water', 'skin_care']",4,21.012208992501712
+1667,"['rolls/buns', 'brown_bread']",2,11.47809874624053
+1669,"['coffee', 'soda']",2,11.70661818421411
+1671,"['frankfurter', 'chicken', 'ice_cream', 'rolls/buns']",4,22.095301951335465
+1672,"['yogurt', 'uht-milk', 'rolls/buns', 'brown_bread']",4,30.69335585669551
+1673,"['frozen_fish', 'rolls/buns', 'pastry']",3,20.612647845738266
+1674,"['frankfurter', 'soft_cheese', 'rolls/buns']",3,17.768947305188767
+1675,"['frankfurter', 'rolls/buns', 'chewing_gum']",3,19.3384438138818
+1677,"['whole_milk', 'whipped/sour_cream', 'pastry', 'bottled_water']",4,24.787763629788056
+1678,"['herbs', 'other_vegetables']",2,11.40444903331818
+1679,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+1680,"['other_vegetables', 'frozen_fish', 'newspapers']",3,13.678187970366384
+1681,"['bottled_water', 'misc._beverages']",2,8.750257164676437
+1683,"['bottled_water', 'misc._beverages', 'cooking_chocolate']",3,20.049308425339788
+1686,"['root_vegetables', 'rolls/buns', 'pastry']",3,12.369979376379542
+1689,"['misc._beverages', 'fruit/vegetable_juice']",2,8.919665963732054
+1690,"['beverages', 'long_life_bakery_product']",2,13.243322181007287
+1691,"['chicken', 'root_vegetables', 'yogurt']",3,14.90389180443466
+1695,"['yogurt', 'salty_snack', 'napkins']",3,13.720972443518377
+1696,"['whole_milk', 'frozen_fish', 'pastry']",3,24.955201958436554
+1701,"['pip_fruit', 'whole_milk', 'soda']",3,19.53040113877122
+1702,"['fish', 'citrus_fruit']",2,17.904997203507076
+1705,"['whole_milk', 'butter', 'yogurt', 'rolls/buns']",4,26.479727072906158
+1708,"['ice_cream', 'newspapers']",2,9.437828891249474
+1709,"['pet_care', 'bottled_water']",2,7.229572966439624
+1710,"['rolls/buns', 'white_bread']",2,18.54598624389206
+1713,"['yogurt', 'beverages']",2,19.26352874184166
+1714,"['liver_loaf', 'whole_milk', 'mustard', 'shopping_bags']",4,37.90638200149748
+1715,"['tropical_fruit', 'rolls/buns', 'mustard']",3,31.149906816413264
+1716,"['margarine', 'fruit/vegetable_juice']",2,12.624845936391011
+1717,"['whole_milk', 'rolls/buns', 'coffee', 'fruit/vegetable_juice']",4,18.501813514038375
+1719,"['butter', 'mayonnaise', 'instant_coffee']",3,19.36081398222884
+1722,"['grapes', 'salty_snack', 'specialty_bar', 'candy']",4,13.627866259796198
+1723,"['other_vegetables', 'sweet_spreads']",2,16.6227672058045
+1726,"['semi-finished_bread', 'bottled_water']",2,5.4208530264142745
+1727,"['coffee', 'flower_(seeds)']",2,13.133382442616588
+1728,"['rolls/buns', 'pastry', 'napkins', 'newspapers']",4,14.222742824256486
+1730,"['other_vegetables', 'white_bread', 'pastry', 'shopping_bags']",4,35.75272398421664
+1731,"['chicken', 'butter', 'white_bread']",3,25.61568148639277
+1734,"['root_vegetables', 'whole_milk']",2,10.687725710678832
+1737,"['citrus_fruit', 'other_vegetables', 'frozen_vegetables', 'sugar']",4,26.215431582012297
+1738,"['uht-milk', 'brown_bread']",2,18.880256894614874
+1741,"['frankfurter', 'white_bread', 'margarine']",3,27.594941996566302
+1742,"['frozen_meals', 'cleaner']",2,15.142832213672065
+1743,"['beef', 'other_vegetables']",2,17.355049588073904
+1744,"['dessert', 'nut_snack', 'specialty_chocolate']",3,10.878867121310012
+1745,"['root_vegetables', 'other_vegetables']",2,4.606194440566682
+1748,"['whole_milk', 'soft_cheese', 'rolls/buns', 'brown_bread']",4,30.19093122823851
+1750,"['tropical_fruit', 'pip_fruit']",2,16.17003242208442
+1751,"['other_vegetables', 'yogurt', 'chocolate']",3,24.64924315839287
+1752,"['meat', 'rolls/buns', 'pastry']",3,22.338834457196796
+1753,"['root_vegetables', 'other_vegetables', 'canned_vegetables', 'shopping_bags']",4,18.95245177341667
+1754,"['rolls/buns', 'coffee']",2,7.18470028173425
+1755,"['rolls/buns', 'coffee', 'bottled_water']",3,9.542347955529664
+1756,"['uht-milk', 'baking_powder']",2,22.461497216489924
+1757,"['whole_milk', 'butter_milk', 'specialty_bar']",3,23.83155461875526
+1758,"['citrus_fruit', 'root_vegetables', 'onions', 'other_vegetables']",4,19.231195944123456
+1760,"['popcorn', 'specialty_bar', 'candy']",3,10.243996984741214
+1763,"['whole_milk', 'dessert', 'oil']",3,19.77746215933603
+1765,"['butter', 'yogurt', 'rolls/buns', 'soda']",4,26.65909086268773
+1766,"['rolls/buns', 'long_life_bakery_product', 'candy', 'shopping_bags']",4,25.64330540358201
+1767,"['rolls/buns', 'soda', 'fruit/vegetable_juice']",3,15.943979668840505
+1768,"['citrus_fruit', 'dessert', 'newspapers']",3,16.406071329248345
+1771,"['frozen_meals', 'soda']",2,20.7899914990532
+1774,"['root_vegetables', 'other_vegetables', 'whole_milk']",3,13.396251200019774
+1776,"['whole_milk', 'curd', 'yogurt', 'margarine']",4,33.56200180181811
+1777,"['whole_milk', 'domestic_eggs', 'newspapers']",3,14.648698119933664
+1778,"['baking_powder', 'coffee', 'photo/film']",3,22.9881316565641
+1779,"['yogurt', 'fruit/vegetable_juice', 'dishes']",3,22.466486631015506
+1780,"['root_vegetables', 'onions', 'whole_milk', 'bottled_water']",4,15.883814180461473
+1781,"['other_vegetables', 'yogurt']",2,10.074121804666772
+1782,"['other_vegetables', 'whipped/sour_cream']",2,10.323776907481495
+1783,"['frozen_vegetables', 'margarine', 'pickled_vegetables']",3,24.5908196578811
+1786,"['coffee', 'pot_plants']",2,17.184713770947404
+1787,"['pip_fruit', 'root_vegetables', 'other_vegetables', 'whole_milk']",4,15.167175030103238
+1789,"['yogurt', 'rolls/buns']",2,11.813098962080637
+1790,"['beverages', 'soda']",2,20.867352975750496
+1791,"['pastry', 'soda']",2,14.994228327633662
+1792,"['pip_fruit', 'other_vegetables', 'whole_milk']",3,13.269506078877498
+1793,"['whole_milk', 'whipped/sour_cream', 'rolls/buns', 'pot_plants']",4,35.30032696031641
+1795,"['other_vegetables', 'whole_milk', 'yogurt', 'bottled_water']",4,21.22182623791528
+1796,"['oil', 'bottled_water', 'long_life_bakery_product']",3,10.90025726693199
+1798,"['frankfurter', 'meat']",2,15.265192967932066
+1800,"['whole_milk', 'rolls/buns', 'semi-finished_bread']",3,16.30076475882676
+1801,"['whole_milk', 'rolls/buns', 'coffee']",3,15.974757041187342
+1802,"['pip_fruit', 'pasta', 'oil', 'shopping_bags']",4,28.85831678389147
+1803,"['coffee', 'soda']",2,11.70661818421411
+1804,"['nuts/prunes', 'rolls/buns']",2,15.421713230403336
+1806,"['whole_milk', 'bottled_water']",2,11.147704433248506
+1807,"['abrasive_cleaner', 'napkins']",2,14.643470042723177
+1809,"['other_vegetables', 'spices', 'coffee']",3,7.4450661562973846
+1812,"['whole_milk', 'rolls/buns', 'spices', 'bottled_water']",4,17.59455011198031
+1813,"['citrus_fruit', 'candy']",2,18.71606659056585
+1816,"['butter', 'soups']",2,12.405778682846268
+1817,"['root_vegetables', 'butter', 'margarine']",3,17.872029766138148
+1823,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+1825,"['whole_milk', 'flour', 'margarine', 'sugar']",4,26.542201773766458
+1826,"['other_vegetables', 'chewing_gum']",2,14.200797720578862
+1827,"['whole_milk', 'curd_cheese']",2,12.037391466175235
+1831,"['rolls/buns', 'baking_powder', 'soda']",3,24.028759617350246
+1832,"['specialty_chocolate', 'light_bulbs']",2,18.157332141213796
+1833,"['frankfurter', 'soda']",2,12.368089485123736
+1834,"['whole_milk', 'waffles', 'napkins']",3,19.267709895268126
+1835,"['pip_fruit', 'chewing_gum']",2,13.263196061321386
+1836,"['tropical_fruit', 'shopping_bags']",2,27.320015711340403
+1837,"['other_vegetables', 'rolls/buns', 'brown_bread']",3,14.186624235581473
+1839,"['rolls/buns', 'chewing_gum']",2,15.939774877992727
+1840,"['margarine', 'soda']",2,19.067210012774645
+1842,"['whole_milk', 'butter', 'newspapers']",3,15.495953171266498
+1844,"['white_bread', 'long_life_bakery_product', 'shopping_bags']",3,28.364780470968153
+1845,"['sliced_cheese', 'hard_cheese']",2,18.263107850364005
+1846,"['yogurt', 'popcorn', 'cleaner', 'newspapers']",4,13.72826822036781
+1849,"['butter_milk', 'pastry']",2,19.96290011670372
+1851,"['citrus_fruit', 'domestic_eggs']",2,16.815877007609142
+1855,"['yogurt', 'coffee']",2,10.102793950305273
+1858,"['coffee', 'soda', 'waffles']",3,19.263163981367434
+1859,"['whole_milk', 'white_bread', 'long_life_bakery_product']",3,24.2339301110818
+1860,"['whole_milk', 'semi-finished_bread']",2,11.853262112071953
+1862,"['specialty_cheese', 'frozen_meals', 'soda', 'shopping_bags']",4,41.37376549743817
+1863,"['whole_milk', 'long_life_bakery_product', 'chocolate']",3,24.710567867670648
+1864,"['pastry', 'pot_plants']",2,20.472323914366957
+1865,"['frozen_dessert', 'bottled_water']",2,14.268051147576422
+1866,"['whole_milk', 'curd', 'rolls/buns']",3,20.546118669707113
+1867,"['finished_products', 'bottled_water', 'specialty_bar', 'newspapers']",4,16.45946143893746
+1870,"['whole_milk', 'fruit/vegetable_juice', 'newspapers']",3,12.146438292745103
+1871,"['whole_milk', 'cream_cheese', 'salty_snack']",3,18.095991286489532
+1872,"['tropical_fruit', 'other_vegetables']",2,17.1076340813419
+1874,"['beef', 'root_vegetables', 'jam', 'toilet_cleaner']",4,24.20725132375857
+1875,"['uht-milk', 'newspapers']",2,12.678985855570128
+1877,"['domestic_eggs', 'rolls/buns']",2,9.476818946794403
+1878,"['beef', 'citrus_fruit', 'butter', 'fruit/vegetable_juice']",4,34.836712630525966
+1884,"['bottled_water', 'misc._beverages']",2,8.750257164676437
+1885,"['soda', 'candy']",2,15.898926432230969
+1886,"['chicken', 'pip_fruit', 'frozen_vegetables']",3,16.158297709283516
+1887,"['beverages', 'cream_cheese', 'rolls/buns', 'candy']",4,29.146606693772537
+1890,"['root_vegetables', 'other_vegetables', 'whole_milk', 'margarine']",4,23.49404066355975
+1892,"['seasonal_products', 'shopping_bags']",2,21.819590868996936
+1893,"['pet_care', 'waffles']",2,12.428471089797535
+1897,"['tropical_fruit', 'rolls/buns']",2,18.846611238755763
+1899,"['beef', 'salty_snack']",2,18.0807928882638
+1901,"['curd', 'yogurt', 'whipped/sour_cream', 'ice_cream']",4,30.897910827774094
+1903,"['curd_cheese', 'rolls/buns', 'cake_bar']",3,17.530881594646587
+1906,"['onions', 'whole_milk']",2,11.628497555440319
+1908,"['soda', 'specialty_bar']",2,10.072826070232107
+1910,"['tropical_fruit', 'chewing_gum', 'specialty_chocolate', 'chocolate_marshmallow']",4,44.62462466123613
+1911,"['beverages', 'frozen_meals', 'specialty_bar', 'candy']",4,31.75141478032811
+1912,"['other_vegetables', 'canned_fish', 'soda', 'shopping_bags']",4,28.393814623794317
+1913,"['yogurt', 'bottled_water']",2,9.723243989121245
+1916,"['other_vegetables', 'whole_milk', 'fruit/vegetable_juice', 'chocolate']",4,28.600760075371163
+1919,"['rolls/buns', 'candy']",2,11.377008529751109
+1922,"['whole_milk', 'pastry', 'newspapers']",3,15.644189598293066
+1923,"['whole_milk', 'whipped/sour_cream', 'rolls/buns', 'shopping_bags']",4,33.7737179436879
+1924,"['whole_milk', 'dessert', 'brown_bread', 'specialty_bar']",4,20.714243941174075
+1925,"['finished_products', 'frozen_meals', 'chocolate', 'shopping_bags']",4,51.4856826065877
+1926,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+1928,"['bottled_water', 'soda']",2,11.327068223030082
+1930,"['frozen_meals', 'specialty_bar']",2,12.923976470815976
+1931,"['whole_milk', 'whipped/sour_cream']",2,16.405308177593646
+1933,"['berries', 'whipped/sour_cream', 'cake_bar']",3,28.987821338170306
+1935,"['berries', 'fruit/vegetable_juice', 'waffles', 'specialty_bar']",4,22.723533469861916
+1937,"['whole_milk', 'yogurt', 'bottled_water']",3,18.513300748574338
+1938,"['other_vegetables', 'whole_milk', 'brown_bread']",3,18.529178348279757
+1939,"['pastry', 'bottled_water', 'newspapers']",3,9.211780512635388
+1941,"['beef', 'onions', 'whole_milk', 'napkins']",4,29.196128992834986
+1943,"['other_vegetables', 'butter_milk']",2,16.646617827645667
+1944,"['whole_milk', 'cocoa_drinks']",2,9.925211363367909
+1945,"['root_vegetables', 'other_vegetables', 'rolls/buns', 'light_bulbs']",4,21.928041649709897
+1946,"['newspapers', 'flower_soil/fertilizer']",2,3.355736072775969
+1948,"['root_vegetables', 'other_vegetables']",2,4.606194440566682
+1950,"['frankfurter', 'soda', 'newspapers']",3,13.197414545564714
+1952,"['citrus_fruit', 'whole_milk']",2,20.57661746702264
+1953,"['whole_milk', 'curd', 'baking_powder']",3,26.710452444313084
+1957,"['other_vegetables', 'curd']",2,10.017084752840157
+1959,"['tropical_fruit', 'grapes']",2,16.559794658272573
+1960,"['rolls/buns', 'white_bread', 'coffee']",3,21.2831838788715
+1961,"['whole_milk', 'butter', 'soft_cheese']",3,24.58940383337041
+1962,"['root_vegetables', 'onions', 'other_vegetables']",3,7.444635236553907
+1963,"['rolls/buns', 'brown_bread', 'soda']",3,20.447519295475196
+1966,"['cat_food', 'newspapers', 'shopping_bags']",3,26.250884173672862
+1967,"['soda', 'cling_film/bags', 'house_keeping_products']",3,25.940290743285228
+1968,"['other_vegetables', 'salt', 'sweet_spreads']",3,23.731523408391862
+1969,"['hygiene_articles', 'house_keeping_products']",2,18.230316949549504
+1970,"['uht-milk', 'rolls/buns']",2,16.297163441883956
+1971,"['frankfurter', 'rolls/buns', 'dishes', 'shopping_bags']",4,33.34091254482196
+1973,"['pickled_vegetables', 'bottled_water', 'fruit/vegetable_juice', 'newspapers']",4,11.460312060111587
+1974,"['dessert', 'cat_food', 'newspapers']",3,17.120162615571235
+1976,"['citrus_fruit', 'baking_powder', 'sweet_spreads', 'nut_snack']",4,38.11833282664069
+1977,"['rolls/buns', 'pastry']",2,10.472310425153802
+1978,"['cream_cheese', 'fruit/vegetable_juice']",2,8.398722210356631
+1980,"['beef', 'citrus_fruit', 'root_vegetables', 'specialty_chocolate']",4,33.613741336353634
+1981,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+1982,"['bottled_water', 'soda']",2,11.327068223030082
+1986,"['citrus_fruit', 'curd', 'semi-finished_bread', 'mustard']",4,34.46162090134513
+1987,"['fruit/vegetable_juice', 'seasonal_products']",2,11.425740222508525
+1988,"['whole_milk', 'domestic_eggs', 'oil']",3,21.016592898137805
+1989,"['long_life_bakery_product', 'candy']",2,8.27489563748776
+1990,"['soda', 'chocolate']",2,23.544541902960763
+1991,"['frankfurter', 'whipped/sour_cream', 'coffee']",3,13.751117989009067
+1992,"['hard_cheese', 'pastry']",2,13.355702767474417
+1994,"['pip_fruit', 'coffee']",2,4.508121465062908
+1995,"['tropical_fruit', 'pip_fruit', 'grapes', 'whole_milk']",4,27.120775247809128
+1996,"['finished_products', 'cat_food', 'shopping_bags']",3,37.59064229693551
+1999,"['tropical_fruit', 'root_vegetables', 'rolls/buns', 'newspapers']",4,21.57360525042248
+2000,"['whole_milk', 'curd', 'whipped/sour_cream']",3,23.71386744109286
+2001,"['citrus_fruit', 'tropical_fruit']",2,26.185669299570506
+2006,"['herbs', 'whole_milk', 'pastry']",3,23.510788081829325
+2007,"['frankfurter', 'chocolate']",2,17.973790289615167
+2009,"['white_bread', 'brown_bread']",2,21.129079696622973
+2011,"['yogurt', 'canned_vegetables', 'pot_plants']",3,23.238462664804334
+2013,"['whole_milk', 'sugar', 'cling_film/bags']",3,19.031109357279938
+2014,"['salt', 'candy']",2,14.038262085583662
+2015,"['other_vegetables', 'yogurt', 'whipped/sour_cream', 'newspapers']",4,18.518698283248302
+2018,"['whole_milk', 'hard_cheese', 'sugar']",3,19.094549792313362
+2020,"['soda', 'detergent']",2,19.18172347213107
+2021,"['yogurt', 'margarine', 'newspapers']",3,18.292710839306785
+2022,"['butter', 'curd']",2,13.185130614871643
+2024,"['salty_snack', 'dental_care']",2,10.83199021980688
+2025,"['whole_milk', 'instant_coffee', 'soda']",3,22.666753730595637
+2026,"['mayonnaise', 'candy', 'newspapers']",3,16.335797152385815
+2027,"['whipped/sour_cream', 'domestic_eggs', 'candles']",3,25.074611110607183
+2029,"['beverages', 'misc._beverages']",2,18.29054191739685
+2030,"['yogurt', 'bottled_water']",2,9.723243989121245
+2032,"['salty_snack', 'candy']",2,10.363774672527141
+2034,"['citrus_fruit', 'other_vegetables']",2,14.495086196910488
+2035,"['tropical_fruit', 'fruit/vegetable_juice', 'candy']",3,23.855670947848292
+2037,"['whole_milk', 'whipped/sour_cream', 'pudding_powder']",3,30.95836564913564
+2039,"['tropical_fruit', 'ice_cream', 'frozen_dessert']",3,34.91801589659046
+2040,"['tropical_fruit', 'packaged_fruit/vegetables']",2,24.995754030628127
+2042,"['other_vegetables', 'uht-milk', 'cream']",3,19.782653977473295
+2044,"['yogurt', 'cream_cheese', 'rolls/buns', 'chocolate']",4,32.25988605331233
+2046,"['tropical_fruit', 'butter_milk', 'baking_powder']",3,38.94903735166646
+2047,"['yogurt', 'pastry']",2,13.390404093724825
+2048,"['tropical_fruit', 'yogurt', 'cream_cheese']",3,27.636370644832386
+2049,"['uht-milk', 'brown_bread', 'newspapers']",3,19.70958195505585
+2051,"['pastry', 'soda']",2,14.994228327633662
+2054,"['whipped/sour_cream', 'rolls/buns']",2,12.062754064895358
+2055,"['soda', 'long_life_bakery_product']",2,10.314810303726123
+2056,"['whole_milk', 'beverages', 'bottled_water', 'newspapers']",4,23.874961920205315
+2057,"['yogurt', 'soda', 'waffles']",3,23.89156266171382
+2058,"['yogurt', 'processed_cheese', 'frozen_vegetables', 'rolls/buns']",4,31.205599743653465
+2060,"['condensed_milk', 'rolls/buns', 'sugar', 'coffee']",4,20.56250814753469
+2063,"['whole_milk', 'photo/film']",2,18.429154359676975
+2064,"['rolls/buns', 'soda']",2,13.416923195989472
+2065,"['pip_fruit', 'rolls/buns']",2,6.218426476838271
+2066,"['tropical_fruit', 'brown_bread']",2,21.42970469148668
+2067,"['citrus_fruit', 'dessert', 'photo/film']",3,25.21584386903125
+2068,"['citrus_fruit', 'pip_fruit', 'whole_milk', 'margarine']",4,32.44533076064608
+2069,"['seasonal_products', 'photo/film']",2,18.537781349881374
+2072,"['rolls/buns', 'bottled_water', 'soda']",3,15.774570869784888
+2073,"['whole_milk', 'yogurt']",2,16.15565307477892
+2074,"['pip_fruit', 'beverages', 'pastry', 'hygiene_articles']",4,28.220565344539228
+2075,"['yogurt', 'bottled_water']",2,9.723243989121245
+2076,"['yogurt', 'cream_cheese', 'rolls/buns']",3,17.684764699586236
+2077,"['citrus_fruit', 'yogurt', 'hygiene_articles']",3,27.679058332436316
+2078,"['uht-milk', 'condensed_milk', 'coffee', 'cling_film/bags']",4,32.258522806166184
+2079,"['pip_fruit', 'cream_cheese', 'cookware']",3,22.171480687885108
+2082,"['root_vegetables', 'whipped/sour_cream', 'oil', 'pet_care']",4,21.58206550065562
+2084,"['other_vegetables', 'cake_bar']",2,12.544569730510577
+2085,"['whole_milk', 'shopping_bags']",2,21.710963878792537
+2086,"['bottled_water', 'soda']",2,11.327068223030082
+2087,"['frozen_meals', 'canned_fruit']",2,20.36205036154814
+2090,"['pip_fruit', 'yogurt']",2,9.136520145409294
+2091,"['rolls/buns', 'shopping_bags']",2,17.368409766094253
+2093,"['whipped/sour_cream', 'pastry', 'bottled_water']",3,15.997706870334964
+2094,"['long_life_bakery_product', 'house_keeping_products']",2,11.048805394500024
+2095,"['tropical_fruit', 'brown_bread', 'pastry']",3,27.454512469885678
+2096,"['whole_milk', 'coffee']",2,11.527254394432536
+2099,"['beverages', 'sauces', 'sweet_spreads', 'pot_plants']",4,45.19606132913181
+2100,"['cream_cheese', 'rolls/buns']",2,10.319168384260404
+2101,"['frozen_vegetables', 'frozen_meals']",2,20.567318291135493
+2102,"['root_vegetables', 'other_vegetables', 'yogurt', 'flower_(seeds)']",4,22.367975563529658
+2106,"['citrus_fruit', 'curd', 'uht-milk']",3,30.944780766197912
+2107,"['rolls/buns', 'instant_food_products']",2,5.394361247989927
+2108,"['frozen_vegetables', 'bottled_water']",2,11.104395015112374
+2109,"['whole_milk', 'fruit/vegetable_juice']",2,11.317113232304125
+2110,"['other_vegetables', 'soft_cheese']",2,12.63130121188583
+2112,"['whole_milk', 'rolls/buns', 'chewing_gum']",3,24.72983163744582
+2113,"['beverages', 'chocolate']",2,26.473053780241926
+2115,"['finished_products', 'candy']",2,19.09858906669993
+2116,"['specialty_chocolate', 'photo/film']",2,14.922085179049269
+2117,"['skin_care', 'napkins']",2,14.419640521272253
+2118,"['condensed_milk', 'rolls/buns']",2,14.851712468770398
+2119,"['hard_cheese', 'instant_food_products']",2,8.277753590310542
+2121,"['whole_milk', 'butter', 'cat_food']",3,27.16728010471796
+2122,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+2123,"['yogurt', 'fruit/vegetable_juice']",2,9.892652788176864
+2124,"['soda', 'long_life_bakery_product']",2,10.314810303726123
+2125,"['pip_fruit', 'butter_milk', 'soda']",3,24.678436717622855
+2126,"['pip_fruit', 'soda', 'chewing_gum']",3,22.23261661055605
+2127,"['dessert', 'waffles']",2,11.346731358391144
+2128,"['whole_milk', 'rolls/buns', 'pastry', 'newspapers']",4,20.09169224504787
+2129,"['frankfurter', 'whole_milk', 'rolls/buns', 'salt']",4,23.74498454468433
+2131,"['whole_milk', 'pastry']",2,14.814864537852088
+2132,"['rolls/buns', 'dishes']",2,17.02133648959345
+2134,"['soups', 'canned_vegetables', 'chocolate']",3,22.52967889871048
+2135,"['rolls/buns', 'pastry', 'sugar']",3,13.44590846893865
+2136,"['curd', 'soda', 'cake_bar']",3,26.114024053903517
+2137,"['rolls/buns', 'coffee']",2,7.18470028173425
+2138,"['frankfurter', 'whole_milk', 'butter', 'dessert']",4,21.85548260795241
+2141,"['meat', 'frozen_meals', 'fruit/vegetable_juice']",3,26.214151454712564
+2142,"['turkey', 'tropical_fruit', 'yogurt', 'rolls/buns']",4,33.705607389753645
+2144,"['citrus_fruit', 'specialty_fat']",2,14.382161446127228
+2147,"['whipped/sour_cream', 'frozen_vegetables', 'frozen_meals']",3,28.18256970927605
+2148,"['rolls/buns', 'brown_bread']",2,11.47809874624053
+2149,"['spread_cheese', 'white_bread', 'newspapers']",3,23.948654954155053
+2150,"['root_vegetables', 'soft_cheese']",2,11.820444673770629
+2151,"['frankfurter', 'butter', 'brown_bread']",3,16.305836386747224
+2153,"['curd', 'yogurt']",2,14.674155578825046
+2154,"['pip_fruit', 'soda']",2,10.740344379318131
+2155,"['instant_coffee', 'photo/film']",2,14.54637402213176
+2157,"['curd', 'uht-milk', 'bottled_water']",3,21.51586773242378
+2158,"['rolls/buns', 'soda', 'chewing_gum']",3,24.909195427227395
+2159,"['tropical_fruit', 'pip_fruit', 'whole_milk', 'pastry']",4,30.98489695993651
+2161,"['tropical_fruit', 'brown_bread', 'specialty_bar']",3,22.53311021248412
+2162,"['dessert', 'brown_bread']",2,10.820781660723544
+2164,"['citrus_fruit', 'misc._beverages']",2,18.17917019845057
+2167,"['whole_milk', 'rolls/buns', 'syrup']",3,22.162945931863625
+2171,"['whole_milk', 'processed_cheese', 'spread_cheese', 'rolls/buns']",4,32.90415914304059
+2172,"['frozen_meals', 'white_bread', 'fruit/vegetable_juice']",3,28.44611101980682
+2173,"['dessert', 'yogurt', 'cat_food', 'napkins']",4,26.577541209117797
+2174,"['rolls/buns', 'sugar', 'coffee', 'soda']",4,19.127718874753764
+2175,"['butter', 'napkins']",2,8.797678690034136
+2176,"['chicken', 'fruit/vegetable_juice', 'long_life_bakery_product']",3,9.513072765225582
+2178,"['rolls/buns', 'soda', 'snack_products']",3,20.182272272728476
+2179,"['rolls/buns', 'pastry', 'coffee']",3,13.209508060133246
+2180,"['pasta', 'sauces']",2,11.905637046007907
+2181,"['waffles', 'chocolate', 'specialty_chocolate']",3,27.414654729704807
+2182,"['pasta', 'specialty_chocolate', 'dishes']",3,24.826087417487475
+2186,"['yogurt', 'frozen_dessert']",2,19.275999789106837
+2187,"['whole_milk', 'coffee', 'cooking_chocolate', 'newspapers']",4,23.655630715536862
+2188,"['tropical_fruit', 'yogurt', 'beverages']",3,33.66263733384262
+2189,"['yogurt', 'sugar', 'shopping_bags']",3,23.260101478450125
+2190,"['meat', 'whole_milk', 'rolls/buns']",3,25.104083438250896
+2191,"['soda', 'bathroom_cleaner']",2,10.834992093605585
+2192,"['whole_milk', 'frozen_vegetables']",2,17.536804100770052
+2194,"['specialty_bar', 'house_keeping_products']",2,10.806821161006008
+2195,"['berries', 'yogurt', 'whipped/sour_cream']",3,26.5173734123265
+2196,"['dessert', 'soda']",2,12.759606110472486
+2198,"['whole_milk', 'dessert', 'coffee', 'bottled_water']",4,17.67508762946577
+2199,"['other_vegetables', 'rolls/buns', 'hair_spray']",3,17.347871082057587
+2202,"['misc._beverages', 'napkins']",2,9.313716829542729
+2204,"['whipped/sour_cream', 'margarine', 'long_life_bakery_product']",3,19.058430636171988
+2205,"['tropical_fruit', 'whipped/sour_cream', 'jam']",3,28.846762154010765
+2206,"['citrus_fruit', 'pip_fruit']",2,13.557484537653012
+2207,"['waffles', 'specialty_bar']",2,8.659951318150766
+2210,"['pip_fruit', 'whipped/sour_cream']",2,9.386175248224017
+2212,"['margarine', 'candy']",2,17.02729534653628
+2213,"['whole_milk', 'rolls/buns', 'salt']",3,20.34631560879526
+2215,"['whole_milk', 'soft_cheese', 'sliced_cheese']",3,29.645045343286565
+2216,"['rolls/buns', 'meat_spreads']",2,14.580048981501925
+2219,"['meat', 'other_vegetables']",2,14.575049521383939
+2221,"['pastry', 'long_life_bakery_product']",2,7.370197532890453
+2223,"['rolls/buns', 'brown_bread']",2,11.47809874624053
+2224,"['frankfurter', 'whole_milk', 'rolls/buns', 'newspapers']",4,17.465553402537946
+2225,"['frozen_fruits', 'soda', 'specialty_bar']",3,20.797724060313964
+2226,"['hard_cheese', 'pasta', 'soda', 'waffles']",4,30.82612733128686
+2227,"['dessert', 'yogurt']",2,11.15578187656365
+2229,"['other_vegetables', 'condensed_milk', 'soda']",3,22.0821558605912
+2230,"['yogurt', 'rolls/buns']",2,11.813098962080637
+2231,"['packaged_fruit/vegetables', 'pastry']",2,16.62145321702617
+2233,"['cat_food', 'misc._beverages', 'female_sanitary_products']",3,31.46102860500388
+2234,"['root_vegetables', 'herbs', 'other_vegetables']",3,13.30211798454392
+2235,"['tropical_fruit', 'rolls/buns', 'misc._beverages']",3,25.239220729636784
+2236,"['whole_milk', 'white_bread']",2,22.888540356590344
+2238,"['whole_milk', 'butter', 'sugar']",3,17.640226154610367
+2239,"['whole_milk', 'bottled_water', 'soda', 'chewing_gum']",4,31.609397213721095
+2242,"['root_vegetables', 'dog_food', 'bottled_water']",3,14.909160604053767
+2243,"['tropical_fruit', 'seasonal_products']",2,23.29779234165845
+2246,"['whole_milk', 'butter', 'soda', 'chocolate']",4,38.21117001378629
+2247,"['soda', 'waffles']",2,16.525966346387992
+2249,"['beverages', 'photo/film']",2,21.537030026739714
+2250,"['hygiene_articles', 'photo/film']",2,18.165998909764824
+2252,"['pastry', 'bottled_water', 'specialty_chocolate']",3,13.665443031019798
+2253,"['rolls/buns', 'pickled_vegetables']",2,10.193785499778969
+2255,"['instant_coffee', 'long_life_bakery_product']",2,6.252666176399334
+2256,"['liver_loaf', 'tropical_fruit', 'other_vegetables']",3,20.99975662638934
+2260,"['root_vegetables', 'whole_milk', 'hard_cheese', 'specialty_cheese']",4,25.68148757879978
+2261,"['waffles', 'specialty_chocolate']",2,12.839533375978712
+2263,"['soda', 'specialty_bar']",2,10.072826070232107
+2265,"['whole_milk', 'margarine', 'soda']",3,27.85726677222774
+2266,"['whole_milk', 'domestic_eggs', 'rolls/buns', 'fruit/vegetable_juice']",4,20.793932179098526
+2267,"['whole_milk', 'brown_bread']",2,15.820652858938816
+2272,"['whole_milk', 'frozen_meals', 'bottled_water']",3,22.96827538306704
+2275,"['citrus_fruit', 'root_vegetables', 'frozen_vegetables', 'chewing_gum']",4,33.92324923135017
+2276,"['dish_cleaner', 'shopping_bags']",2,19.75960994298824
+2278,"['rolls/buns', 'soda']",2,13.416923195989472
+2279,"['beverages', 'rolls/buns', 'soda', 'seasonal_products']",4,34.21353937216279
+2281,"['whole_milk', 'newspapers']",2,9.61938181989407
+2283,"['meat', 'curd', 'whipped/sour_cream', 'roll_products']",4,33.8060764947677
+2285,"['soda', 'chewing_gum']",2,20.46169278047259
+2287,"['chicken', 'candy']",2,12.570132420879393
+2288,"['other_vegetables', 'rolls/buns']",2,7.156028136095748
+2291,"['ice_cream', 'rolls/buns', 'chocolate']",3,27.631127831289398
+2294,"['fish', 'specialty_chocolate']",2,11.401424074762916
+2295,"['tropical_fruit', 'whole_milk', 'butter', 'syrup']",4,37.9911232284822
+2296,"['uht-milk', 'canned_fish']",2,15.644622261008415
+2298,"['frozen_meals', 'soda', 'specialty_chocolate']",3,26.07297907787859
+2299,"['berries', 'brown_bread']",2,18.567121778345843
+2300,"['yogurt', 'beverages', 'soda', 'shopping_bags']",4,41.15385641041577
+2302,"['brown_bread', 'seasonal_products']",2,15.929279849143215
+2303,"['domestic_eggs', 'waffles', 'napkins']",3,15.506969435854629
+2304,"['rolls/buns', 'white_bread']",2,18.54598624389206
+2305,"['pip_fruit', 'bottled_water']",2,4.128571503878879
+2307,"['whole_milk', 'fruit/vegetable_juice', 'chewing_gum', 'shopping_bags']",4,35.73029258288149
+2308,"['onions', 'whole_milk']",2,11.628497555440319
+2309,"['other_vegetables', 'whole_milk']",2,11.498582248794033
+2310,"['other_vegetables', 'cream_cheese']",2,8.58019122684654
+2311,"['fruit/vegetable_juice', 'long_life_bakery_product', 'newspapers']",3,4.701771287783467
+2313,"['other_vegetables', 'whole_milk', 'dessert', 'chewing_gum']",4,26.781040041269776
+2314,"['chocolate', 'specialty_chocolate']",2,19.858108932551485
+2315,"['frankfurter', 'whole_milk', 'white_bread', 'brown_bread']",4,33.31780539196514
+2318,"['root_vegetables', 'herbs']",2,10.593592495202977
+2321,"['citrus_fruit', 'tropical_fruit', 'pip_fruit', 'chewing_gum']",4,39.44886536089189
+2322,"['tropical_fruit', 'whole_milk', 'newspapers', 'shopping_bags']",4,36.93939753123447
+2326,"['other_vegetables', 'semi-finished_bread']",2,5.771730841959801
+2327,"['meat', 'other_vegetables', 'salty_snack']",3,18.00931831091478
+2329,"['whole_milk', 'brown_bread']",2,15.820652858938816
+2330,"['coffee', 'instant_coffee']",2,7.64447405688732
+2331,"['rolls/buns', 'pastry']",2,10.472310425153802
+2332,"['ice_cream', 'semi-finished_bread']",2,11.671709183427357
+2333,"['liver_loaf', 'whole_milk', 'rolls/buns', 'soda']",4,26.099102500490005
+2334,"['chewing_gum', 'seasonal_products']",2,20.390955980895413
+2335,"['soda', 'salty_snack', 'cake_bar', 'candy']",4,29.169239462931444
+2336,"['chicken', 'tropical_fruit', 'pip_fruit', 'other_vegetables']",4,24.519184449308455
+2339,"['soft_cheese', 'ice_cream']",2,18.531279553353386
+2340,"['whole_milk', 'white_bread', 'newspapers']",3,23.71786541703132
+2343,"['pastry', 'instant_coffee']",2,10.932084200306873
+2344,"['citrus_fruit', 'yogurt', 'whipped/sour_cream', 'shopping_bags']",4,39.68831556037537
+2349,"['ice_cream', 'soda']",2,17.577924380043164
+2350,"['root_vegetables', 'other_vegetables', 'white_bread', 'baking_powder']",4,29.31651445906471
+2351,"['other_vegetables', 'fruit/vegetable_juice', 'salty_snack', 'napkins']",4,11.590958090384522
+2352,"['coffee', 'tea']",2,8.266809800734581
+2356,"['other_vegetables', 'coffee', 'soda', 'dental_care']",4,21.81286510383109
+2357,"['misc._beverages', 'dishes']",2,18.966443333719663
+2358,"['whole_milk', 'meat_spreads', 'fruit/vegetable_juice']",3,21.449659567051242
+2359,"['chicken', 'yogurt', 'whipped/sour_cream']",3,20.621474271349474
+2360,"['dessert', 'specialty_chocolate']",2,9.073173140063206
+2361,"['pastry', 'margarine', 'coffee']",3,18.859794876918418
+2362,"['onions', 'frozen_meals']",2,14.65901174580576
+2366,"['pastry', 'soda']",2,14.994228327633662
+2367,"['whole_milk', 'hard_cheese', 'rolls/buns', 'bottled_water']",4,22.926102069078734
+2369,"['pip_fruit', 'whole_milk']",2,10.560980589536557
+2370,"['instant_food_products', 'soda']",2,9.916279150469787
+2374,"['meat', 'whole_milk', 'yogurt']",3,28.022177106821918
+2375,"['whipped/sour_cream', 'frozen_vegetables']",2,16.361998759457514
+2376,"['tropical_fruit', 'whipped/sour_cream', 'hygiene_articles']",3,30.541261319682448
+2378,"['bottled_water', 'waffles', 'chocolate']",3,24.489314824674835
+2379,"['beef', 'specialty_chocolate']",2,19.92951167755835
+2381,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+2382,"['uht-milk', 'mustard']",2,24.152956372786655
+2383,"['whole_milk', 'brown_bread']",2,15.820652858938816
+2384,"['butter_milk', 'brown_bread']",2,20.968688437790448
+2386,"['chicken', 'rolls/buns', 'bottled_water']",3,12.445776858433312
+2387,"['whole_milk', 'cat_food']",2,21.290708753345534
+2389,"['sliced_cheese', 'rolls/buns']",2,15.37971550804339
+2390,"['butter_milk', 'yogurt']",2,21.303688653630555
+2391,"['butter', 'yogurt']",2,13.242167666698258
+2393,"['tropical_fruit', 'whole_milk', 'newspapers']",3,24.018490411895026
+2394,"['softener', 'newspapers']",2,2.553767716969369
+2395,"['rolls/buns', 'pastry', 'semi-finished_bread']",3,13.535515777772662
+2396,"['tropical_fruit', 'whole_milk']",2,23.18916535145405
+2399,"['other_vegetables', 'whole_milk', 'specialty_cheese']",3,19.16144912783956
+2401,"['margarine', 'misc._beverages']",2,16.490398954421
+2403,"['salt', 'salty_snack']",2,10.5430249921182
+2406,"['other_vegetables', 'whole_milk', 'salty_snack']",3,14.932851038324873
+2408,"['frankfurter', 'processed_cheese', 'soda']",3,23.013842925379606
+2410,"['frankfurter', 'beef', 'whole_milk']",3,26.835249794075125
+2411,"['fish', 'uht-milk', 'cream_cheese', 'ice_cream']",4,32.44826685938077
+2412,"['chewing_gum', 'specialty_bar']",2,12.595677752235362
+2413,"['uht-milk', 'soda', 'detergent']",3,31.031384267260215
+2416,"['meat', 'rolls/buns', 'misc._beverages']",3,22.706636169678823
+2417,"['pip_fruit', 'rolls/buns', 'snack_products']",3,12.983775553577274
+2418,"['other_vegetables', 'whole_milk', 'butter_milk', 'margarine']",4,35.53446405063874
+2419,"['whole_milk', 'butter_milk', 'cream_cheese', 'coffee']",4,31.33701247024286
+2420,"['yogurt', 'rolls/buns']",2,11.813098962080637
+2421,"['pip_fruit', 'soda']",2,10.740344379318131
+2422,"['whole_milk', 'domestic_eggs']",2,13.819373059492687
+2424,"['bottled_water', 'newspapers']",2,3.186972734236392
+2428,"['bottled_water', 'soda']",2,11.327068223030082
+2430,"['citrus_fruit', 'curd', 'yogurt', 'newspapers']",4,27.29004134683557
+2431,"['whole_milk', 'curd', 'oil', 'margarine']",4,33.39362532513741
+2432,"['fruit/vegetable_juice', 'pot_plants']",2,16.974572608818995
+2434,"['other_vegetables', 'cream_cheese']",2,8.58019122684654
+2436,"['pip_fruit', 'pastry']",2,7.795731608482461
+2438,"['whole_milk', 'sugar', 'cat_food']",3,24.26430679713038
+2439,"['beef', 'rolls/buns']",2,19.094026745487767
+2440,"['pastry', 'coffee', 'chewing_gum']",3,20.25427764461636
+2441,"['tropical_fruit', 'bottled_water']",2,16.756756265796373
+2443,"['root_vegetables', 'other_vegetables', 'cream_cheese', 'chocolate']",4,25.052981531798377
+2445,"['whole_milk', 'yogurt']",2,16.15565307477892
+2446,"['whole_milk', 'rolls/buns', 'bottled_water']",3,15.595207080003313
+2448,"['detergent', 'photo/film']",2,19.851400523120283
+2449,"['other_vegetables', 'whole_milk']",2,11.498582248794033
+2450,"['fruit/vegetable_juice', 'waffles']",2,10.08360227000436
+2452,"['pip_fruit', 'pastry', 'margarine']",3,17.893521072022438
+2453,"['zwieback', 'cat_food', 'dish_cleaner']",3,23.710501932373692
+2454,"['root_vegetables', 'rolls/buns']",2,6.345171597980546
+2456,"['whole_milk', 'rolls/buns', 'baking_powder', 'chocolate']",4,38.424517181294775
+2457,"['pip_fruit', 'whole_milk', 'frozen_vegetables', 'bottled_water']",4,21.665375604648933
+2458,"['meat', 'whole_milk', 'rolls/buns']",3,25.104083438250896
+2461,"['root_vegetables', 'white_bread', 'brown_bread']",3,23.026748647848716
+2463,"['grapes', 'other_vegetables', 'whole_milk', 'sugar']",4,16.6328663588505
+2466,"['citrus_fruit', 'other_vegetables']",2,14.495086196910488
+2467,"['chicken', 'beef', 'other_vegetables']",3,22.995676125956994
+2468,"['other_vegetables', 'hard_cheese', 'newspapers']",3,10.86874553885734
+2470,"['frozen_potato_products', 'rolls/buns', 'brown_bread']",3,18.63237749154646
+2472,"['other_vegetables', 'whole_milk', 'margarine']",3,21.59637171233401
+2473,"['pip_fruit', 'other_vegetables', 'fruit/vegetable_juice']",3,7.006505792275439
+2474,"['frozen_meals', 'ice_cream', 'frozen_potato_products']",3,27.58335352593296
+2476,"['whole_milk', 'frozen_fish', 'rolls/buns', 'pickled_vegetables']",4,29.124179679816525
+2478,"['mayonnaise', 'rolls/buns', 'soda', 'specialty_chocolate']",4,27.276876983763394
+2479,"['rolls/buns', 'fruit/vegetable_juice']",2,6.974559119605839
+2480,"['hard_cheese', 'candles']",2,19.760938381502456
+2481,"['bottled_water', 'newspapers']",2,3.186972734236392
+2483,"['citrus_fruit', 'domestic_eggs', 'jam']",3,23.6482791514784
+2484,"['domestic_eggs', 'specialty_chocolate']",2,10.312303878864983
+2485,"['frankfurter', 'citrus_fruit', 'rolls/buns', 'soda']",4,28.60215283944809
+2486,"['white_bread', 'misc._beverages', 'long_life_bakery_product']",3,21.83648284250973
+2488,"['frankfurter', 'rolls/buns', 'bottled_water']",3,10.203819256439292
+2492,"['beverages', 'newspapers']",2,12.727257486956807
+2493,"['butter', 'brown_bread', 'seasonal_products']",3,21.805851200515644
+2494,"['salt', 'cling_film/bags']",2,14.376210756629355
+2495,"['beef', 'root_vegetables', 'whole_milk', 'margarine']",4,35.43203927295177
+2497,"['curd', 'semi-finished_bread', 'baking_powder']",3,20.983601037478852
+2498,"['fruit/vegetable_juice', 'chewing_gum']",2,14.019328704088954
+2499,"['frankfurter', 'whole_milk', 'cream_cheese', 'specialty_chocolate']",4,23.34337901167315
+2500,"['citrus_fruit', 'root_vegetables', 'other_vegetables']",3,16.392755148136228
+2501,"['tropical_fruit', 'curd']",2,21.707667855500173
+2502,"['citrus_fruit', 'root_vegetables', 'other_vegetables', 'whole_milk']",4,25.182811907589322
+2503,"['beef', 'other_vegetables', 'whipped/sour_cream', 'newspapers']",4,25.79962606665543
+2504,"['whole_milk', 'butter', 'rolls/buns']",3,19.114130757580327
+2506,"['whole_milk', 'bottled_water']",2,11.147704433248506
+2508,"['chicken', 'frozen_vegetables', 'frozen_meals', 'frozen_dessert']",4,38.11834830279959
+2509,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+2512,"['whole_milk', 'butter_milk']",2,22.728149097757818
+2513,"['citrus_fruit', 'other_vegetables', 'yogurt']",3,21.86068251223632
+2514,"['other_vegetables', 'whole_milk', 'yogurt', 'rolls/buns']",4,23.31168121087467
+2516,"['rolls/buns', 'fruit/vegetable_juice']",2,6.974559119605839
+2517,"['frozen_vegetables', 'rolls/buns']",2,13.194249988071766
+2518,"['other_vegetables', 'curd', 'margarine']",3,20.114874216380137
+2522,"['other_vegetables', 'whole_milk', 'bottled_water']",3,13.85622992258945
+2526,"['ice_cream', 'brown_bread']",2,15.63909993029422
+2527,"['pastry', 'soda']",2,14.994228327633662
+2528,"['onions', 'other_vegetables', 'soda', 'fruit/vegetable_juice']",4,17.043443307413867
+2531,"['other_vegetables', 'whole_milk', 'yogurt']",3,18.864178564119864
+2534,"['yogurt', 'rolls/buns']",2,11.813098962080637
+2537,"['whole_milk', 'curd', 'pastry']",3,22.123423801351304
+2538,"['frankfurter', 'pip_fruit', 'whole_milk', 'soda']",4,22.929070074660295
+2540,"['whole_milk', 'mayonnaise', 'soda', 'newspapers']",4,27.16576857807727
+2541,"['condensed_milk', 'soda']",2,19.373630371250258
+2542,"['margarine', 'long_life_bakery_product', 'candles']",3,23.87322261045847
+2543,"['whole_milk', 'pet_care']",2,13.6619820520973
+2544,"['processed_cheese', 'rolls/buns', 'soda', 'flower_(seeds)']",4,34.45886144388248
+2546,"['whole_milk', 'rolls/buns', 'newspapers']",3,14.066884466648876
+2547,"['turkey', 'beef', 'semi-finished_bread']",3,25.203129287023874
+2548,"['other_vegetables', 'napkins']",2,5.629632828002649
+2550,"['hard_cheese', 'salt', 'canned_vegetables']",3,15.865001405173324
+2551,"['other_vegetables', 'curd_cheese']",2,5.955860196063084
+2552,"['chicken', 'flower_(seeds)']",2,16.036811345520235
+2553,"['other_vegetables', 'newspapers']",2,3.537850549781919
+2554,"['chicken', 'other_vegetables', 'dessert', 'soda']",4,21.10875813769652
+2556,"['bottled_water', 'soda']",2,11.327068223030082
+2557,"['soda', 'candy']",2,15.898926432230969
+2558,"['whipped/sour_cream', 'long_life_bakery_product', 'napkins', 'pot_plants']",4,26.329264647261677
+2559,"['onions', 'other_vegetables']",2,5.546966285328168
+2560,"['frozen_vegetables', 'soda']",2,17.716167890551624
+2561,"['pip_fruit', 'frozen_meals', 'ice_cream', 'fruit/vegetable_juice']",4,24.727055083561527
+2562,"['tropical_fruit', 'root_vegetables', 'domestic_eggs']",3,21.326093843266293
+2565,"['margarine', 'soda']",2,19.067210012774645
+2567,"['domestic_eggs', 'pastry']",2,11.05412407843859
+2568,"['condensed_milk', 'pastry', 'female_sanitary_products', 'shopping_bags']",4,41.91769183998445
+2570,"['tropical_fruit', 'whole_milk', 'beverages', 'rolls/buns']",4,39.53460042472469
+2571,"['root_vegetables', 'other_vegetables', 'specialty_chocolate']",3,9.889182019392068
+2572,"['citrus_fruit', 'soda', 'misc._beverages']",3,27.148590747685237
+2575,"['waffles', 'newspapers']",2,8.385870857594302
+2576,"['beverages', 'uht-milk', 'zwieback', 'misc._beverages']",4,34.51134982735846
+2578,"['salty_snack', 'chocolate']",2,18.009390143256937
+2580,"['white_bread', 'brown_bread']",2,21.129079696622973
+2582,"['whole_milk', 'frozen_vegetables', 'pastry', 'cleaner']",4,26.883873143022576
+2585,"['butter_milk', 'hard_cheese', 'instant_coffee']",3,26.176263749288026
+2586,"['sugar', 'coffee']",2,5.710795678764292
+2590,"['soups', 'canned_vegetables']",2,7.954557544984382
+2592,"['bottled_water', 'soda', 'female_sanitary_products']",3,23.894835343260496
+2593,"['other_vegetables', 'whole_milk', 'brown_bread']",3,18.529178348279757
+2594,"['frankfurter', 'other_vegetables']",2,6.107194425230013
+2595,"['domestic_eggs', 'pastry', 'hygiene_articles']",3,19.58102538797953
+2597,"['tropical_fruit', 'oil']",2,21.596328430646075
+2600,"['pastry', 'soda']",2,14.994228327633662
+2603,"['other_vegetables', 'condensed_milk', 'coffee', 'detergent']",4,26.062235869232378
+2604,"['whole_milk', 'pastry']",2,14.814864537852088
+2605,"['root_vegetables', 'onions', 'other_vegetables', 'whole_milk']",4,16.234691996007
+2607,"['tropical_fruit', 'other_vegetables', 'yogurt', 'chewing_gum']",4,35.96550262790565
+2608,"['specialty_chocolate', 'photo/film']",2,14.922085179049269
+2610,"['other_vegetables', 'frozen_meals', 'domestic_eggs']",3,19.55841273919907
+2611,"['tropical_fruit', 'other_vegetables', 'newspapers']",3,17.936959141782875
+2612,"['tropical_fruit', 'other_vegetables', 'yogurt']",3,24.47323039666773
+2614,"['misc._beverages', 'waffles', 'candy']",3,20.87866117103065
+2616,"['other_vegetables', 'yogurt', 'white_bread']",3,24.172605401804024
+2618,"['other_vegetables', 'chocolate_marshmallow']",2,16.15878174851281
+2619,"['whole_milk', 'butter']",2,14.66662811082552
+2620,"['misc._beverages', 'napkins']",2,9.313716829542729
+2621,"['whole_milk', 'whipped/sour_cream', 'cream_cheese', 'soda']",4,31.24639446433391
+2622,"['chicken', 'other_vegetables']",2,8.349152027224033
+2623,"['dessert', 'long_life_bakery_product']",2,5.135575315729277
+2624,"['soda', 'soap']",2,18.565398739420093
+2625,"['root_vegetables', 'whipped/sour_cream']",2,9.512920369366293
+2626,"['soda', 'misc._beverages']",2,15.362030040115688
+2627,"['chicken', 'root_vegetables']",2,7.538295489108831
+2628,"['beverages', 'specialty_bar']",2,13.00133794751327
+2630,"['chicken', 'soda']",2,14.610047087117756
+2631,"['citrus_fruit', 'bottled_water', 'dishes']",3,26.718042224203604
+2633,"['tropical_fruit', 'yogurt', 'rolls/buns']",3,26.212207554081594
+2634,"['tropical_fruit', 'other_vegetables', 'pickled_vegetables']",3,22.85391693436606
+2636,"['cream_cheese', 'spread_cheese']",2,14.892512034082422
+2637,"['rolls/buns', 'specialty_bar']",2,5.550908167752247
+2638,"['meat', 'tropical_fruit', 'other_vegetables', 'candy']",4,35.9036639963812
+2639,"['brown_bread', 'sauces', 'pet_care']",3,16.838892442314396
+2641,"['uht-milk', 'brown_bread', 'coffee', 'shopping_bags']",4,34.53836164893376
+2643,"['whole_milk', 'butter_milk']",2,22.728149097757818
+2645,"['brown_bread', 'jam', 'fruit/vegetable_juice']",3,16.39005471620601
+2647,"['other_vegetables', 'baking_powder', 'napkins']",3,16.241469249363426
+2649,"['whole_milk', 'bottled_water']",2,11.147704433248506
+2651,"['pastry', 'jam']",2,12.85720992226825
+2652,"['beverages', 'bottled_water', 'long_life_bakery_product']",3,15.600969854802702
+2653,"['tropical_fruit', 'packaged_fruit/vegetables', 'sliced_cheese']",3,35.92796689191671
+2654,"['beef', 'root_vegetables', 'white_bread', 'soda']",4,39.612097196330616
+2656,"['rolls/buns', 'bottled_water', 'dental_care', 'shopping_bags']",4,27.123778870165705
+2657,"['domestic_eggs', 'salty_snack', 'popcorn', 'napkins']",4,13.595778008979615
+2658,"['whole_milk', 'jam', 'canned_fish', 'waffles']",4,26.973966166354938
+2661,"['whole_milk', 'cake_bar']",2,18.62610100062273
+2663,"['hard_cheese', 'rolls/buns', 'sugar', 'candy']",4,21.681501562611377
+2664,"['yogurt', 'margarine', 'fruit/vegetable_juice', 'shopping_bags']",4,32.91134937105629
+2665,"['whole_milk', 'yogurt']",2,16.15565307477892
+2666,"['citrus_fruit', 'newspapers']",2,12.615885768010525
+2668,"['whipped/sour_cream', 'frozen_vegetables', 'hygiene_articles']",3,24.888900068998453
+2669,"['yogurt', 'beverages', 'frozen_meals', 'long_life_bakery_product']",4,32.42948944615165
+2670,"['pastry', 'soda']",2,14.994228327633662
+2671,"['berries', 'pastry', 'seasonal_products', 'shopping_bags']",4,39.38092432625605
+2673,"['domestic_eggs', 'soda', 'cake_bar']",3,23.834781090443897
+2674,"['curd', 'rolls/buns', 'long_life_bakery_product']",3,13.101451664745479
+2676,"['spread_cheese', 'rolls/buns', 'canned_fish']",3,17.263310409210895
+2677,"['coffee', 'soda']",2,11.70661818421411
+2678,"['other_vegetables', 'whole_milk', 'rolls/buns']",3,15.94608489554884
+2680,"['dessert', 'fruit/vegetable_juice', 'long_life_bakery_product', 'waffles']",4,15.219177585733636
+2681,"['whole_milk', 'whipped/sour_cream']",2,16.405308177593646
+2684,"['frankfurter', 'whole_milk', 'mustard', 'chewing_gum']",4,35.984293504237584
+2685,"['berries', 'root_vegetables', 'whole_milk']",3,22.22425138953895
+2686,"['whole_milk', 'margarine']",2,18.88784622299307
+2688,"['frankfurter', 'rolls/buns', 'chocolate']",3,22.421292936369973
+2689,"['beef', 'butter']",2,20.523095450105387
+2691,"['whole_milk', 'soda']",2,17.759477308687757
+2692,"['pip_fruit', 'whole_milk']",2,10.560980589536557
+2694,"['frankfurter', 'rolls/buns', 'soda', 'specialty_bar']",4,17.918997652875984
+2696,"['soda', 'seasonal_products']",2,17.868104298892156
+2698,"['chewing_gum', 'specialty_chocolate']",2,16.775259810063307
+2700,"['flour', 'sugar']",2,7.6543555507733885
+2701,"['tropical_fruit', 'pip_fruit', 'whole_milk', 'flower_soil/fertilizer']",4,27.486500193872505
+2702,"['pip_fruit', 'berries', 'yogurt']",3,20.673045824269412
+2703,"['yogurt', 'margarine']",2,17.46338577886581
+2706,"['whole_milk', 'cereals']",2,18.44919054672303
+2708,"['whole_milk', 'margarine']",2,18.88784622299307
+2710,"['pastry', 'soda']",2,14.994228327633662
+2711,"['frozen_meals', 'soda']",2,20.7899914990532
+2712,"['root_vegetables', 'whole_milk', 'curd']",3,17.996284974178046
+2714,"['dessert', 'frozen_meals', 'soda', 'seasonal_products']",4,33.478860809948515
+2715,"['soda', 'fruit/vegetable_juice']",2,11.496477022085699
+2716,"['beef', 'cat_food', 'newspapers']",3,27.976501153066376
+2717,"['citrus_fruit', 'whipped/sour_cream']",2,19.4018121257101
+2718,"['berries', 'whipped/sour_cream', 'domestic_eggs']",3,24.181093397040264
+2719,"['meat', 'chicken', 'other_vegetables', 'whole_milk']",4,29.00573281872012
+2721,"['yogurt', 'domestic_eggs']",2,12.394912615365426
+2724,"['citrus_fruit', 'root_vegetables', 'other_vegetables', 'ice_cream']",4,25.001258978944726
+2727,"['soda', 'nut_snack', 'flower_(seeds)']",3,21.171299338118615
+2728,"['fruit/vegetable_juice', 'hygiene_articles', 'napkins']",3,13.975065121053678
+2730,"['citrus_fruit', 'root_vegetables', 'whole_milk', 'curd']",4,29.782845681747595
+2731,"['whipped/sour_cream', 'frozen_vegetables', 'newspapers']",3,17.19132381989849
+2732,"['yogurt', 'sliced_cheese', 'frozen_meals']",3,30.11838012643295
+2733,"['chicken', 'other_vegetables']",2,8.349152027224033
+2735,"['tropical_fruit', 'mustard', 'sauces']",3,31.63877521984292
+2736,"['butter', 'curd']",2,13.185130614871643
+2740,"['candy', 'photo/film']",2,16.568603483220183
+2743,"['whipped/sour_cream', 'brown_bread']",2,14.645847517626276
+2744,"['tropical_fruit', 'whole_milk', 'candles']",3,35.61920874388108
+2745,"['rolls/buns', 'specialty_chocolate']",2,9.730490225580194
+2746,"['pastry', 'soda']",2,14.994228327633662
+2747,"['citrus_fruit', 'yogurt', 'canned_fruit']",3,27.69363643462498
+2749,"['soda', 'snack_products', 'detergent']",3,25.94707254887007
+2751,"['citrus_fruit', 'rolls/buns', 'specialty_bar']",3,17.337468875321793
+2752,"['soda', 'misc._beverages', 'candy']",3,22.29153592311199
+2753,"['pastry', 'long_life_bakery_product', 'waffles', 'napkins']",4,17.847850668705487
+2755,"['soda', 'fruit/vegetable_juice']",2,11.496477022085699
+2758,"['yogurt', 'specialty_bar']",2,8.46900183632327
+2759,"['frankfurter', 'onions', 'pickled_vegetables']",3,11.983392584900457
+2762,"['frankfurter', 'packaged_fruit/vegetables', 'soft_cheese', 'soda']",4,32.8875106462958
+2763,"['citrus_fruit', 'tropical_fruit', 'prosecco']",3,30.540783740733538
+2764,"['beef', 'whole_milk', 'white_bread']",3,37.53506445532331
+2766,"['tropical_fruit', 'pip_fruit']",2,16.17003242208442
+2768,"['chicken', 'tropical_fruit', 'yogurt']",3,27.405331445209878
+2769,"['root_vegetables', 'herbs']",2,10.593592495202977
+2773,"['meat', 'rolls/buns']",2,16.314026678797802
+2774,"['pastry', 'cake_bar']",2,15.860852019568632
+2775,"['yogurt', 'bottled_water', 'syrup', 'specialty_bar']",4,19.752036035774413
+2776,"['whole_milk', 'brown_bread', 'soda']",3,24.790073408173484
+2777,"['pip_fruit', 'other_vegetables', 'frozen_meals']",3,16.300020269242943
+2783,"['soda', 'specialty_bar']",2,10.072826070232107
+2786,"['yogurt', 'soft_cheese', 'rolls/buns', 'specialty_bar']",4,22.839280205622966
+2787,"['turkey', 'beef', 'root_vegetables', 'whole_milk']",4,32.827649645083845
+2789,"['chicken', 'bottled_water']",2,7.998274211678506
+2790,"['tropical_fruit', 'other_vegetables', 'yogurt']",3,24.47323039666773
+2792,"['uht-milk', 'hygiene_articles', 'napkins', 'cling_film/bags']",4,30.565123997373792
+2794,"['coffee', 'shopping_bags']",2,15.658104754318888
+2795,"['citrus_fruit', 'other_vegetables', 'canned_fish', 'bottled_water']",4,20.64769533658517
+2797,"['whole_milk', 'yogurt', 'coffee']",3,18.892850709758367
+2798,"['whipped/sour_cream', 'rolls/buns']",2,12.062754064895358
+2799,"['butter_milk', 'salt', 'vinegar', 'cat_food']",4,35.247085533659885
+2800,"['frankfurter', 'butter_milk', 'rolls/buns', 'coffee']",4,24.521461555928045
+2803,"['chicken', 'other_vegetables', 'oil']",3,15.546371865869151
+2804,"['whole_milk', 'newspapers']",2,9.61938181989407
+2806,"['bottled_water', 'soda', 'misc._beverages', 'flower_soil/fertilizer']",4,20.246088726246096
+2808,"['beverages', 'rolls/buns']",2,16.345435073270636
+2811,"['other_vegetables', 'curd', 'yogurt', 'shopping_bags']",4,30.303588187505433
+2812,"['packaged_fruit/vegetables', 'frozen_fish', 'napkins']",3,23.658090197873346
+2813,"['soda', 'napkins']",2,11.890527887896372
+2814,"['liver_loaf', 'rolls/buns', 'soda']",3,17.30904574103691
+2816,"['meat', 'butter', 'pastry', 'soda']",4,32.737323711049086
+2817,"['beef', 'other_vegetables', 'whole_milk', 'yogurt']",4,33.51070266285282
+2819,"['chicken', 'whole_milk']",2,14.430683297336184
+2820,"['bottled_water', 'soda']",2,11.327068223030082
+2821,"['ice_cream', 'brown_bread', 'bottled_water', 'soda']",4,26.9661681533243
+2824,"['other_vegetables', 'rolls/buns']",2,7.156028136095748
+2826,"['root_vegetables', 'packaged_fruit/vegetables', 'pastry']",3,18.519122168251908
+2827,"['rolls/buns', 'soda']",2,13.416923195989472
+2828,"['herbs', 'packaged_fruit/vegetables']",2,19.292568982604408
+2832,"['other_vegetables', 'whole_milk']",2,11.498582248794033
+2835,"['ice_cream', 'frozen_dessert']",2,20.518907304589504
+2836,"['pastry', 'soda']",2,14.994228327633662
+2838,"['baking_powder', 'soda', 'shopping_bags']",3,32.50216408993489
+2839,"['berries', 'other_vegetables']",2,14.245051168201059
+2843,"['rolls/buns', 'soda']",2,13.416923195989472
+2844,"['fish', 'coffee']",2,8.855634130916972
+2845,"['tropical_fruit', 'onions']",2,17.23754938798818
+2846,"['other_vegetables', 'butter_milk', 'cream_cheese', 'rolls/buns']",4,26.96578621190607
+2847,"['margarine', 'flower_(seeds)']",2,20.493974271177123
+2848,"['other_vegetables', 'rolls/buns', 'soda']",3,16.125448685330415
+2849,"['soda', 'specialty_bar']",2,10.072826070232107
+2850,"['pip_fruit', 'soft_cheese']",2,11.693699552628354
+2851,"['tropical_fruit', 'margarine']",2,24.496898055540935
+2852,"['other_vegetables', 'butter_milk', 'rolls/buns', 'meat_spreads']",4,31.22666680914759
+2853,"['pastry', 'soda']",2,14.994228327633662
+2854,"['frankfurter', 'rolls/buns', 'soda']",3,16.815592131878542
+2855,"['domestic_eggs', 'rolls/buns']",2,9.476818946794403
+2856,"['rolls/buns', 'canned_fish']",2,8.242464112634071
+2857,"['domestic_eggs', 'soda', 'hygiene_articles']",3,22.5256381588152
+2858,"['citrus_fruit', 'butter']",2,17.663132058941976
+2859,"['ice_cream', 'brown_bread']",2,15.63909993029422
+2860,"['pip_fruit', 'whole_milk', 'newspapers']",3,11.390305649977535
+2861,"['soda', 'soap']",2,18.565398739420093
+2862,"['other_vegetables', 'snack_products']",2,9.473874566079946
+2863,"['beef', 'root_vegetables']",2,16.5441930499587
+2867,"['pastry', 'canned_fish', 'salty_snack', 'waffles']",4,20.810583830962425
+2868,"['whipped/sour_cream', 'curd_cheese', 'specialty_chocolate', 'abrasive_cleaner']",4,27.867936407749553
+2871,"['salty_snack', 'newspapers', 'photo/film']",3,13.9026914501957
+2874,"['frozen_meals', 'soda']",2,20.7899914990532
+2875,"['citrus_fruit', 'dessert', 'seasonal_products']",3,24.47543001846486
+2876,"['domestic_eggs', 'brown_bread', 'fruit/vegetable_juice', 'waffles']",4,22.14351466952968
+2881,"['salty_snack', 'specialty_bar', 'napkins', 'newspapers']",4,8.288106709630965
+2882,"['citrus_fruit', 'specialty_bar']",2,12.889966228566989
+2883,"['ice_cream', 'soda']",2,17.577924380043164
+2884,"['yogurt', 'soda']",2,16.335016864560497
+2885,"['pastry', 'soda', 'specialty_bar']",3,16.0976338486311
+2886,"['whipped/sour_cream', 'frozen_vegetables']",2,16.361998759457514
+2888,"['fish', 'other_vegetables', 'white_bread', 'soda']",4,31.89486613165039
+2890,"['pot_plants', 'shopping_bags']",2,27.368423255307405
+2891,"['berries', 'salty_snack', 'nut_snack']",3,16.776488449637764
+2892,"['white_bread', 'semi-finished_bread', 'soda']",3,26.131109498990778
+2894,"['cream_cheese', 'rolls/buns', 'soda', 'chewing_gum']",4,30.780861164732993
+2895,"['berries', 'soda']",2,20.505946228094786
+2898,"['ice_cream', 'kitchen_towels']",2,15.03216916481572
+2899,"['frankfurter', 'rolls/buns', 'chocolate']",3,22.421292936369973
+2901,"['fruit/vegetable_juice', 'chocolate']",2,17.10217782657713
+2902,"['beverages', 'cream_cheese', 'rolls/buns']",3,22.217100810776234
+2904,"['tropical_fruit', 'soda']",2,23.368529141235623
+2908,"['specialty_chocolate', 'newspapers']",2,6.112312639266364
+2909,"['whole_milk', 'whipped/sour_cream', 'pot_plants']",3,30.852824313561605
+2911,"['grapes', 'berries', 'pet_care', 'pot_plants']",4,33.016653173743904
+2913,"['other_vegetables', 'whole_milk', 'curd']",3,18.80714151229325
+2914,"['root_vegetables', 'other_vegetables']",2,4.606194440566682
+2916,"['rolls/buns', 'misc._beverages']",2,10.840112137635828
+2917,"['citrus_fruit', 'coffee']",2,14.523758342548991
+2918,"['chicken', 'whole_milk']",2,14.430683297336184
+2921,"['soap', 'napkins']",2,12.517085528847133
+2923,"['cereals', 'pet_care', 'salty_snack', 'shopping_bags']",4,30.886234988784434
+2926,"['tropical_fruit', 'yogurt', 'rolls/buns', 'waffles']",4,33.76875335123492
+2927,"['yogurt', 'long_life_bakery_product']",2,8.710986069817288
+2928,"['packaged_fruit/vegetables', 'soda', 'napkins']",3,22.487173326523546
+2929,"['cream_cheese', 'rolls/buns']",2,10.319168384260404
+2930,"['curd', 'rolls/buns']",2,11.756061910254022
+2931,"['whole_milk', 'beverages']",2,20.687989185968924
+2934,"['butter', 'white_bread']",2,19.97505494850968
+2935,"['cooking_chocolate', 'female_sanitary_products']",2,23.866818380893765
+2936,"['zwieback', 'long_life_bakery_product']",2,5.716536869323914
+2937,"['cream_cheese', 'specialty_chocolate']",2,11.154653316330986
+2940,"['whole_milk', 'cake_bar']",2,18.62610100062273
+2943,"['domestic_eggs', 'chocolate_marshmallow', 'newspapers']",3,19.308897619652438
+2944,"['butter_milk', 'coffee']",2,16.67528997328417
+2945,"['whole_milk', 'dessert', 'pastry', 'long_life_bakery_product']",4,19.950439853581365
+2946,"['beef', 'citrus_fruit', 'pip_fruit']",3,28.20400863638597
+2951,"['frozen_fish', 'chocolate_marshmallow', 'candy', 'male_cosmetics']",4,35.27720905036954
+2952,"['whole_milk', 'rolls/buns', 'pastry']",3,19.262367184606894
+2955,"['frankfurter', 'other_vegetables', 'dessert']",3,9.897379986467833
+2956,"['whole_milk', 'newspapers']",2,9.61938181989407
+2957,"['rolls/buns', 'soda']",2,13.416923195989472
+2959,"['whole_milk', 'ice_cream', 'soda']",3,26.367981139496255
+2960,"['yogurt', 'frozen_meals', 'soda']",3,28.155587814379032
+2961,"['tropical_fruit', 'pip_fruit', 'whole_milk']",3,24.960089181537512
+2962,"['whole_milk', 'pastry', 'newspapers']",3,15.644189598293066
+2963,"['pip_fruit', 'frozen_meals', 'soda', 'shopping_bags']",4,35.48182244847611
+2965,"['berries', 'newspapers']",2,12.365850739301095
+2966,"['brown_bread', 'meat_spreads', 'bottled_water', 'fruit/vegetable_juice']",4,22.04784658087929
+2969,"['citrus_fruit', 'hygiene_articles', 'cling_film/bags']",3,27.580916571152482
+2971,"['soda', 'cake_bar', 'candy']",3,25.734970673400603
+2972,"['whole_milk', 'soda', 'seasonal_products']",3,26.65816105834525
+2975,"['whole_milk', 'frozen_vegetables']",2,17.536804100770052
+2977,"['whole_milk', 'spices']",2,10.78939979143009
+2978,"['specialty_cheese', 'soda']",2,16.63228742828019
+2979,"['canned_vegetables', 'bottled_water']",2,3.7829978873059575
+2980,"['spread_cheese', 'misc._beverages']",2,15.413455787457846
+2981,"['other_vegetables', 'domestic_eggs', 'napkins', 'dishes']",4,23.232782970880887
+2982,"['misc._beverages', 'specialty_chocolate', 'candy']",3,18.605102952702712
+2983,"['beef', 'root_vegetables', 'hygiene_articles']",3,25.07109435949964
+2984,"['yogurt', 'seasonal_products']",2,16.26428006498332
+2986,"['tropical_fruit', 'seasonal_products']",2,23.29779234165845
+2987,"['other_vegetables', 'sweet_spreads', 'long_life_bakery_product', 'detergent']",4,28.18045988319236
+2988,"['curd', 'salty_snack']",2,10.742828053030054
+2990,"['cat_food', 'female_sanitary_products']",2,25.068419114122854
+2991,"['frankfurter', 'tropical_fruit']",2,17.797777527890027
+2992,"['tropical_fruit', 'long_life_bakery_product']",2,15.744498346492414
+2993,"['bottled_water', 'specialty_chocolate']",2,7.640635252620802
+2995,"['bottled_water', 'male_cosmetics']",2,7.114757161412327
+2997,"['curd', 'specialty_cheese', 'flour', 'long_life_bakery_product']",4,20.997573404024738
+2998,"['whole_milk', 'cream_cheese', 'specialty_chocolate', 'candy']",4,26.87421595878038
+2999,"['pastry', 'ketchup', 'chocolate', 'napkins']",4,27.132514226669972
+3000,"['whipped/sour_cream', 'candy']",2,14.544757301136855
+3004,"['brown_bread', 'pastry', 'bottled_water']",3,15.413051551680134
+3005,"['chocolate', 'pot_plants', 'shopping_bags']",3,41.9435446090335
+3006,"['frankfurter', 'yogurt', 'margarine', 'bottled_water']",4,23.219702388550296
+3007,"['finished_products', 'pet_care', 'soda']",3,26.010429025582503
+3008,"['detergent', 'softener', 'shopping_bags']",3,24.857652698764237
+3009,"['citrus_fruit', 'whole_milk', 'pot_plants']",3,35.0241336029906
+3011,"['frankfurter', 'margarine', 'newspapers', 'shopping_bags']",4,27.24669057920947
+3015,"['curd', 'whipped/sour_cream', 'newspapers']",3,15.753135742080746
+3016,"['other_vegetables', 'whole_milk', 'white_bread']",3,25.597065845931287
+3018,"['frankfurter', 'whole_milk', 'bottled_water']",3,14.546373369137578
+3019,"['bottled_water', 'soda', 'pot_plants']",3,25.77458435899804
+3024,"['frankfurter', 'onions', 'whole_milk']",3,15.027166491329389
+3025,"['condensed_milk', 'rolls/buns', 'sugar', 'cat_food']",4,30.325962506447688
+3026,"['soda', 'long_life_bakery_product', 'shopping_bags']",3,23.23571742306557
+3027,"['beef', 'rolls/buns', 'dog_food', 'soda']",4,38.717291273755045
+3029,"['butter', 'frozen_vegetables', 'margarine', 'cake_bar']",4,34.557152397399
+3030,"['berries', 'beverages']",2,23.434458105375946
+3032,"['whole_milk', 'bottled_water', 'pot_plants']",3,25.59522056921647
+3033,"['frankfurter', 'root_vegetables', 'whole_milk', 'margarine']",4,24.184184110107882
+3034,"['coffee', 'bottled_water', 'cling_film/bags']",3,12.362299862816855
+3035,"['bottled_water', 'soda']",2,11.327068223030082
+3037,"['whole_milk', 'rolls/buns', 'brown_bread', 'margarine']",4,30.365944969233603
+3038,"['canned_vegetables', 'newspapers']",2,2.254675273951519
+3039,"['other_vegetables', 'frozen_potato_products', 'oil', 'shopping_bags']",4,29.980931192631434
+3040,"['meat', 'whole_milk', 'domestic_eggs', 'bottled_water']",4,28.0435447653311
+3041,"['chicken', 'rolls/buns']",2,10.088129184637896
+3042,"['whole_milk', 'whipped/sour_cream']",2,16.405308177593646
+3043,"['other_vegetables', 'packaged_fruit/vegetables', 'whole_milk', 'white_bread']",4,36.19371128455846
+3044,"['whole_milk', 'pot_plants']",2,23.237572895421053
+3046,"['whole_milk', 'rolls/buns', 'pot_plants', 'shopping_bags']",4,40.605982661515306
+3047,"['whole_milk', 'yogurt', 'coffee']",3,18.892850709758367
+3048,"['whipped/sour_cream', 'specialty_fat', 'waffles', 'specialty_chocolate']",4,23.050385532676945
+3050,"['long_life_bakery_product', 'newspapers']",2,2.1747148149324342
+3051,"['root_vegetables', 'margarine', 'bottled_water', 'soda']",4,23.3225266377958
+3053,"['rolls/buns', 'roll_products', 'cat_food', 'shopping_bags']",4,36.884803541071626
+3054,"['root_vegetables', 'other_vegetables', 'butter']",3,10.48276579193911
+3055,"['citrus_fruit', 'onions', 'yogurt', 'rolls/buns']",4,26.43810046563741
+3056,"['chicken', 'whole_milk', 'salty_snack', 'long_life_bakery_product']",4,19.21034184135848
+3058,"['other_vegetables', 'butter_milk', 'frozen_fish', 'oil']",4,33.984175086875254
+3059,"['frankfurter', 'bottled_water', 'soda', 'newspapers']",4,15.555062219360128
+3060,"['butter_milk', 'cream_cheese', 'bottled_water']",3,22.16740574960574
+3061,"['onions', 'pastry', 'pot_plants']",3,23.31076471035418
+3062,"['berries', 'yogurt', 'domestic_eggs', 'newspapers']",4,24.76076335466652
+3063,"['ice_cream', 'cereals', 'chewing_gum']",3,29.759909849316358
+3064,"['whipped/sour_cream', 'ice_cream', 'pot_plants']",3,30.67127138491701
+3066,"['beef', 'soda', 'detergent', 'flower_(seeds)']",4,44.22443237850117
+3072,"['root_vegetables', 'domestic_eggs']",2,6.926985251265336
+3073,"['whole_milk', 'dessert']",2,12.580242320690912
+3074,"['yogurt', 'soft_cheese']",2,17.28837203787072
+3075,"['citrus_fruit', 'pip_fruit', 'other_vegetables']",3,16.266010026993953
+3076,"['frankfurter', 'meat', 'white_bread', 'newspapers']",4,30.193001625510295
+3077,"['bottled_water', 'flower_(seeds)']",2,12.75383248143256
+3078,"['finished_products', 'dessert', 'pastry', 'shopping_bags']",4,34.90498364267989
+3080,"['dessert', 'misc._beverages', 'fruit/vegetable_juice']",3,12.709851524969874
+3081,"['curd', 'whipped/sour_cream', 'bottled_water']",3,17.281458355435184
+3082,"['whipped/sour_cream', 'newspapers']",2,8.44457647858153
+3085,"['specialty_cheese', 'soap']",2,17.25884506923095
+3086,"['misc._beverages', 'chocolate', 'shopping_bags']",3,33.888637963946564
+3088,"['soda', 'chewing_gum']",2,20.46169278047259
+3090,"['citrus_fruit', 'semi-finished_bread', 'newspapers']",3,15.679091120629383
+3091,"['pip_fruit', 'misc._beverages']",2,8.163533320964486
+3093,"['whole_milk', 'processed_cheese', 'pastry', 'soda']",4,34.430038527342624
+3094,"['beef', 'other_vegetables', 'packaged_fruit/vegetables', 'dog_food']",4,38.60553900573369
+3095,"['ice_cream', 'dishes']",2,21.18233767364714
+3096,"['beef', 'ice_cream']",2,23.255027929541455
+3098,"['berries', 'yogurt', 'whipped/sour_cream']",3,26.5173734123265
+3099,"['bottled_water', 'soda']",2,11.327068223030082
+3103,"['dessert', 'rolls/buns', 'waffles']",3,15.79423400514595
+3104,"['white_bread', 'soda', 'shopping_bags']",3,35.98881126571136
+3107,"['citrus_fruit', 'pip_fruit', 'other_vegetables', 'rolls/buns']",4,20.71351267374876
+3108,"['citrus_fruit', 'butter', 'frozen_vegetables', 'baking_powder']",4,37.02171582161971
+3109,"['frozen_potato_products', 'seasonal_products']",2,16.05296249496342
+3110,"['curd', 'beverages', 'pastry', 'pot_plants']",4,39.678815604382
+3111,"['whipped/sour_cream', 'uht-milk', 'domestic_eggs']",3,24.4942285133093
+3112,"['whole_milk', 'soda', 'specialty_bar', 'newspapers']",4,19.692207890126177
+3113,"['oil', 'candy']",2,14.126725721641419
+3117,"['beef', 'whipped/sour_cream', 'roll_products']",3,29.27751729795845
+3118,"['canned_vegetables', 'female_sanitary_products', 'shopping_bags']",3,26.9140244530804
+3121,"['dessert', 'bottled_water', 'fruit/vegetable_juice']",3,8.674889707884267
+3122,"['chewing_gum', 'specialty_bar']",2,12.595677752235362
+3123,"['onions', 'whole_milk', 'curd', 'soda']",4,27.9064773681742
+3126,"['soda', 'misc._beverages', 'specialty_bar']",3,16.46543556111313
+3127,"['citrus_fruit', 'tropical_fruit', 'pip_fruit', 'shopping_bags']",4,40.877500248993414
+3128,"['coffee', 'seasonal_products', 'shopping_bags']",3,24.556788503976378
+3131,"['chicken', 'curd']",2,12.949185801382306
+3132,"['dessert', 'flower_soil/fertilizer', 'flower_(seeds)']",3,16.712781381209957
+3133,"['condensed_milk', 'pastry', 'chocolate']",3,31.004138954140686
+3134,"['brown_bread', 'soda']",2,16.00001664872039
+3137,"['whole_milk', 'frozen_vegetables', 'bottled_water']",3,19.894451774565468
+3139,"['whole_milk', 'yogurt', 'frozen_vegetables']",3,24.902400416095883
+3140,"['pastry', 'chocolate', 'specialty_bar']",3,21.703334653122532
+3142,"['whole_milk', 'dessert', 'yogurt', 'white_bread']",4,34.04432223315399
+3143,"['frankfurter', 'grapes']",2,5.559355002160686
+3144,"['citrus_fruit', 'oil', 'misc._beverages']",3,25.37639003709569
+3145,"['yogurt', 'bottled_water', 'soda', 'newspapers']",4,19.52198959879689
+3146,"['yogurt', 'waffles', 'hygiene_articles']",3,23.449043422020097
+3147,"['butter_milk', 'white_bread', 'pet_care', 'newspapers']",4,33.73782628852717
+3148,"['frozen_dessert', 'softener']",2,13.634846130309398
+3149,"['hard_cheese', 'pastry', 'popcorn', 'pot_plants']",4,30.01430448418985
+3151,"['onions', 'white_bread', 'hygiene_articles']",3,25.463825702665417
+3155,"['yogurt', 'frozen_meals', 'soda']",3,28.155587814379032
+3156,"['bottled_water', 'soda', 'chocolate', 'shopping_bags']",4,38.823096696095625
+3160,"['yogurt', 'margarine', 'bottled_water', 'chewing_gum']",4,31.313305683899145
+3161,"['sweet_spreads', 'waffles']",2,21.470787513616884
+3162,"['tropical_fruit', 'yogurt', 'spread_cheese', 'brown_bread']",4,37.816147303389336
+3163,"['whole_milk', 'brown_bread', 'newspapers']",3,16.649977919379793
+3164,"['citrus_fruit', 'soda']",2,20.755981256804212
+3165,"['yogurt', 'soda', 'fruit/vegetable_juice']",3,18.86207333741153
+3167,"['whipped/sour_cream', 'napkins']",2,10.53635875680226
+3168,"['other_vegetables', 'brown_bread']",2,9.739121588826666
+3170,"['packaged_fruit/vegetables', 'whole_milk', 'soda']",3,28.35612274731493
+3171,"['tropical_fruit', 'butter', 'whipped/sour_cream', 'rolls/buns']",4,32.33843400826874
+3172,"['whole_milk', 'ice_cream']",2,17.39856059026159
+3173,"['chewing_gum', 'hygiene_articles']",2,20.01917354077886
+3174,"['tropical_fruit', 'whole_milk', 'long_life_bakery_product', 'chocolate']",4,39.109676459671604
+3175,"['whole_milk', 'coffee']",2,11.527254394432536
+3176,"['sweet_spreads', 'hygiene_articles', 'house_keeping_products']",3,32.14455866601307
+3177,"['packaged_fruit/vegetables', 'fruit/vegetable_juice', 'salty_snack']",3,16.557970701009044
+3178,"['other_vegetables', 'whole_milk']",2,11.498582248794033
+3179,"['citrus_fruit', 'condensed_milk', 'flour']",3,26.87152803657368
+3181,"['bottled_water', 'soda']",2,11.327068223030082
+3182,"['white_bread', 'flour', 'fruit/vegetable_juice', 'hygiene_articles']",4,29.833198886517764
+3185,"['uht-milk', 'bottled_water']",2,14.207308468924566
+3186,"['nuts/prunes', 'canned_fish', 'soda', 'shopping_bags']",4,36.659499718101905
+3187,"['oil', 'pickled_vegetables', 'hygiene_articles']",3,21.47040400121022
+3189,"['berries', 'yogurt']",2,18.902121994185947
+3190,"['citrus_fruit', 'rolls/buns', 'chewing_gum', 'shopping_bags']",4,40.64724270490172
+3191,"['frankfurter', 'pastry', 'soda']",3,18.392897263522734
+3192,"['whole_milk', 'sliced_cheese', 'rolls/buns', 'shopping_bags']",4,37.09067938683593
+3193,"['beef', 'onions', 'other_vegetables', 'rolls/buns']",4,24.640993030815935
+3194,"['pip_fruit', 'dish_cleaner', 'napkins']",3,11.530733992393968
+3195,"['domestic_eggs', 'candy']",2,11.958822183035897
+3197,"['whole_milk', 'butter', 'sugar', 'coffee']",4,20.377423789589812
+3198,"['frankfurter', 'hygiene_articles']",2,11.92557024543001
+3199,"['curd', 'yogurt', 'bathroom_cleaner']",3,16.539727123195963
+3200,"['frankfurter', 'coffee']",2,6.135866570868513
+3201,"['pip_fruit', 'curd', 'margarine', 'baking_powder']",4,29.789108978483434
+3202,"['yogurt', 'light_bulbs']",2,20.23994087771424
+3205,"['rolls/buns', 'bottled_water']",2,6.805150320550221
+3206,"['pastry', 'soda']",2,14.994228327633662
+3210,"['other_vegetables', 'whole_milk', 'rolls/buns', 'flour']",4,20.62684240253738
+3211,"['meat', 'root_vegetables', 'pastry']",3,19.789000761667733
+3212,"['bottled_water', 'soda', 'salty_snack']",3,14.76133701256092
+3213,"['meat', 'root_vegetables', 'hard_cheese', 'brown_bread']",4,28.12568407182988
+3215,"['chicken', 'other_vegetables', 'whipped/sour_cream', 'pickled_vegetables']",4,21.710686298388747
+3217,"['whole_milk', 'whipped/sour_cream']",2,16.405308177593646
+3219,"['citrus_fruit', 'onions', 'soups']",3,21.154208835030612
+3220,"['pip_fruit', 'grapes', 'whole_milk', 'rolls/buns']",4,17.169169302562977
+3221,"['frankfurter', 'beef', 'whole_milk', 'chocolate_marshmallow']",4,40.28550605324699
+3222,"['butter', 'sliced_cheese', 'brown_bread']",3,23.839380312146737
+3224,"['root_vegetables', 'frozen_vegetables']",2,10.644416292542699
+3225,"['tropical_fruit', 'other_vegetables', 'whole_milk', 'margarine']",4,35.99548030433497
+3227,"['root_vegetables', 'whole_milk', 'beverages', 'salt']",4,29.69441433978202
+3232,"['yogurt', 'canned_fish']",2,11.160557781205096
+3234,"['zwieback', 'dishes']",2,16.9449809576711
+3236,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+3237,"['whole_milk', 'rolls/buns', 'bottled_water']",3,15.595207080003313
+3239,"['whole_milk', 'oil', 'candles']",3,28.417319990525243
+3241,"['coffee', 'female_sanitary_products', 'napkins']",3,18.226072093871565
+3243,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+3244,"['soda', 'salty_snack']",2,12.403689338765506
+3247,"['liver_loaf', 'pip_fruit', 'grapes', 'other_vegetables']",4,10.532257930743462
+3248,"['butter_milk', 'instant_coffee']",2,18.8453687602126
+3252,"['bottled_water', 'specialty_chocolate']",2,7.640635252620802
+3255,"['whole_milk', 'artif._sweetener']",2,15.65379413585785
+3257,"['chicken', 'whole_milk']",2,14.430683297336184
+3259,"['chicken', 'ice_cream']",2,14.249130368691588
+3260,"['rolls/buns', 'newspapers']",2,5.276827707195784
+3262,"['curd', 'instant_food_products', 'specialty_bar']",3,9.358823385731778
+3263,"['herbs', 'other_vegetables', 'hygiene_articles', 'napkins']",4,22.852457681520825
+3264,"['grapes', 'berries']",2,13.697211745131732
+3265,"['yogurt', 'spread_cheese', 'pastry', 'shopping_bags']",4,35.33215750964109
+3266,"['grapes', 'berries', 'soda']",3,22.666632294366398
+3267,"['grapes', 'other_vegetables', 'frozen_dessert']",3,16.77961502939356
+3268,"['citrus_fruit', 'semi-finished_bread']",2,14.849766060188408
+3269,"['rolls/buns', 'brown_bread']",2,11.47809874624053
+3270,"['rolls/buns', 'snack_products']",2,11.21285172349381
+3273,"['cream_cheese', 'coffee', 'bottled_water']",3,10.966511046280457
+3274,"['long_life_bakery_product', 'waffles', 'newspapers']",3,9.731260612085759
+3275,"['other_vegetables', 'butter_milk', 'yogurt']",3,24.012214142971498
+3278,"['berries', 'yogurt', 'cat_food', 'chocolate']",4,45.977895341804484
+3279,"['citrus_fruit', 'pickled_vegetables', 'meat_spreads', 'specialty_chocolate']",4,32.948377474166215
+3280,"['beef', 'whole_milk']",2,23.436580858186055
+3281,"['tropical_fruit', 'pickled_vegetables', 'fruit/vegetable_juice']",3,22.672447917876152
+3282,"['citrus_fruit', 'butter', 'sliced_cheese', 'domestic_eggs']",4,33.624661220270156
+3284,"['soda', 'chocolate']",2,23.544541902960763
+3285,"['root_vegetables', 'whole_milk']",2,10.687725710678832
+3287,"['whole_milk', 'mustard']",2,21.093352337110595
+3288,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+3289,"['ice_cream', 'rolls/buns']",2,13.056006477563303
+3290,"['ice_cream', 'chocolate']",2,23.18362518453459
+3291,"['tropical_fruit', 'whole_milk', 'bottled_water', 'soda']",4,34.51623357448413
+3292,"['long_life_bakery_product', 'newspapers']",2,2.1747148149324342
+3293,"['whole_milk', 'rolls/buns', 'nut_snack']",3,15.043253387454705
+3294,"['rolls/buns', 'instant_food_products']",2,5.394361247989927
+3295,"['condensed_milk', 'coffee']",2,13.141407456995035
+3296,"['whole_milk', 'pickled_vegetables']",2,14.536339612477253
+3297,"['white_bread', 'coffee', 'seasonal_products']",3,25.734364981774185
+3298,"['whole_milk', 'house_keeping_products']",2,18.49347239946166
+3299,"['dessert', 'uht-milk', 'newspapers', 'shopping_bags']",4,29.390078536147392
+3300,"['whole_milk', 'soda', 'soap']",3,27.355455498873184
+3301,"['pastry', 'specialty_chocolate', 'female_sanitary_products']",3,23.8755624774548
+3302,"['other_vegetables', 'whole_milk', 'processed_cheese', 'soda']",4,31.11375623828457
+3304,"['other_vegetables', 'yogurt', 'specialty_cheese', 'bottled_water']",4,20.09463635750771
+3305,"['finished_products', 'rolls/buns']",2,16.616585830458433
+3307,"['berries', 'other_vegetables', 'yogurt']",3,21.61064748352689
+3310,"['whole_milk', 'specialty_chocolate', 'light_bulbs']",3,26.947388900666887
+3311,"['beverages', 'specialty_bar']",2,13.00133794751327
+3312,"['pastry', 'waffles', 'shopping_bags']",3,26.502260694891767
+3313,"['citrus_fruit', 'yogurt']",2,19.152157022895377
+3314,"['salty_snack', 'specialty_chocolate']",2,8.717256368356226
+3315,"['citrus_fruit', 'tropical_fruit', 'pastry', 'seasonal_products']",4,41.109160827626994
+3322,"['pip_fruit', 'rolls/buns']",2,6.218426476838271
+3325,"['whole_milk', 'brown_bread', 'fruit/vegetable_juice']",3,18.34770933178985
+3327,"['beef', 'whole_milk', 'yogurt', 'soft_cheese']",4,40.72495289605677
+3328,"['tropical_fruit', 'frozen_dessert']",2,26.309512065781963
+3329,"['frankfurter', 'coffee']",2,6.135866570868513
+3330,"['curd', 'ice_cream', 'pasta', 'cat_food']",4,35.386981084023596
+3331,"['yogurt', 'newspapers']",2,8.194921375766807
+3332,"['sliced_cheese', 'domestic_eggs', 'coffee', 'shopping_bags']",4,31.619633915647068
+3333,"['chicken', 'whole_milk']",2,14.430683297336184
+3335,"['fish', 'whole_milk', 'white_bread', 'detergent']",4,39.219279775424276
+3336,"['detergent', 'hygiene_articles', 'napkins']",3,21.660311571099047
+3337,"['rolls/buns', 'margarine', 'canned_fish']",3,18.34025357617405
+3338,"['coffee', 'fruit/vegetable_juice']",2,5.264254107830476
+3339,"['frankfurter', 'whole_milk']",2,12.188725695342162
+3340,"['dessert', 'beverages']",2,15.68811798775365
+3341,"['salty_snack', 'specialty_chocolate']",2,8.717256368356226
+3345,"['frankfurter', 'cream_cheese', 'white_bread']",3,23.36881827053192
+3347,"['soups', 'male_cosmetics']",2,11.286316819090752
+3348,"['soda', 'syrup']",2,17.894807074890394
+3349,"['root_vegetables', 'yogurt', 'beverages']",3,21.1611976930674
+3351,"['whole_milk', 'curd', 'cream_cheese', 'shopping_bags']",4,34.891188879797355
+3352,"['soda', 'specialty_bar']",2,10.072826070232107
+3355,"['whipped/sour_cream', 'newspapers']",2,8.44457647858153
+3356,"['tropical_fruit', 'whole_milk', 'cream_cheese', 'brown_bread']",4,36.09142718844537
+3358,"['meat', 'brown_bread', 'seasonal_products', 'shopping_bags']",4,40.716711000525656
+3359,"['yogurt', 'specialty_bar']",2,8.46900183632327
+3360,"['organic_products', 'softener', 'hygiene_articles']",3,18.0164932050681
+3361,"['frozen_meals', 'frozen_potato_products', 'coffee']",3,21.712047330103907
+3367,"['frankfurter', 'whole_milk', 'frozen_vegetables']",3,20.935473036659122
+3368,"['grapes', 'brown_bread']",2,9.19128216575734
+3369,"['grapes', 'sugar', 'cling_film/bags']",3,12.40173866409846
+3370,"['rolls/buns', 'napkins', 'shopping_bags']",3,20.28951710475596
+3371,"['rolls/buns', 'bottled_water']",2,6.805150320550221
+3372,"['curd', 'yogurt', 'newspapers']",3,15.503480639266023
+3373,"['soft_cheese', 'coffee', 'candy']",3,19.589479240520635
+3376,"['root_vegetables', 'margarine', 'candles']",3,24.425501807192752
+3377,"['beef', 'root_vegetables', 'whole_milk', 'condensed_milk']",4,35.73845963142738
+3378,"['tropical_fruit', 'whole_milk', 'rolls/buns']",3,27.636667998208857
+3380,"['tropical_fruit', 'butter_milk', 'brown_bread', 'flour']",4,40.048554536779946
+3381,"['sugar', 'specialty_bar']",2,4.07700356478229
+3382,"['finished_products', 'whole_milk', 'softener']",3,22.68358259968511
+3383,"['uht-milk', 'soda']",2,20.819081344363816
+3384,"['other_vegetables', 'whole_milk', 'domestic_eggs', 'dishes']",4,29.10173239167227
+3385,"['whole_milk', 'butter', 'fruit/vegetable_juice', 'candy']",4,24.123190466672856
+3386,"['chicken', 'whole_milk', 'rolls/buns']",3,18.87818594409099
+3387,"['pip_fruit', 'pastry']",2,7.795731608482461
+3388,"['rolls/buns', 'newspapers']",2,5.276827707195784
+3389,"['whole_milk', 'whipped/sour_cream']",2,16.405308177593646
+3390,"['root_vegetables', 'whole_milk', 'whipped/sour_cream', 'soda']",4,27.272397678054052
+3392,"['uht-milk', 'domestic_eggs', 'oil', 'margarine']",4,34.17398639735384
+3393,"['citrus_fruit', 'other_vegetables', 'uht-milk', 'rolls/buns']",4,30.792249638794445
+3395,"['root_vegetables', 'margarine', 'pet_care']",3,16.867383707409928
+3396,"['tropical_fruit', 'rolls/buns', 'newspapers']",3,19.67593629919674
+3398,"['beef', 'whole_milk', 'rolls/buns', 'coffee']",4,30.621281139920303
+3399,"['frankfurter', 'domestic_eggs', 'mustard', 'seasonal_products']",4,29.62996456324366
+3400,"['beef', 'tropical_fruit', 'margarine', 'bottled_water']",4,41.50106982806931
+3402,"['pastry', 'soda']",2,14.994228327633662
+3403,"['other_vegetables', 'soda', 'shopping_bags']",3,24.598853157915052
+3404,"['frankfurter', 'rolls/buns', 'pastry']",3,13.870979361042872
+3405,"['grapes', 'pasta', 'dishes']",3,21.703785904933703
+3407,"['finished_products', 'other_vegetables', 'long_life_bakery_product']",3,16.222998427536027
+3413,"['beef', 'soda', 'newspapers']",3,24.445269708408603
+3415,"['pip_fruit', 'butter', 'yogurt']",3,15.013091496781723
+3417,"['rolls/buns', 'shopping_bags']",2,17.368409766094253
+3418,"['chicken', 'spread_cheese', 'frozen_meals', 'domestic_eggs']",4,31.511360084318046
+3421,"['root_vegetables', 'domestic_eggs', 'white_bread']",3,21.025468848402586
+3422,"['cream_cheese', 'rolls/buns', 'brown_bread']",3,17.349764483746128
+3423,"['citrus_fruit', 'yogurt', 'rolls/buns', 'pastry']",4,29.62446744804918
+3424,"['other_vegetables', 'rolls/buns']",2,7.156028136095748
+3426,"['processed_cheese', 'rolls/buns', 'specialty_chocolate']",3,20.37624366583606
+3427,"['chicken', 'other_vegetables', 'chewing_gum', 'shopping_bags']",4,32.7623313778014
+3428,"['cream_cheese', 'processed_cheese', 'specialty_bar']",3,17.62082469875891
+3429,"['other_vegetables', 'whole_milk', 'chocolate']",3,26.07370360252013
+3431,"['citrus_fruit', 'other_vegetables', 'whole_milk', 'soda']",4,32.25456350559825
+3432,"['whole_milk', 'cream_cheese', 'chewing_gum']",3,26.15399472819661
+3433,"['curd', 'fruit/vegetable_juice', 'specialty_chocolate']",3,15.118603315175635
+3435,"['beef', 'whole_milk', 'sliced_cheese']",3,34.36879371947464
+3436,"['yogurt', 'rolls/buns']",2,11.813098962080637
+3437,"['finished_products', 'butter', 'curd', 'soda']",4,34.323634347809936
+3440,"['tropical_fruit', 'whole_milk', 'pickled_vegetables', 'soda']",4,37.904868753712876
+3441,"['turkey', 'seasonal_products']",2,16.392083585329544
+3442,"['rolls/buns', 'brown_bread', 'specialty_bar']",3,12.581504267237971
+3445,"['other_vegetables', 'whole_milk', 'brown_bread', 'margarine']",4,28.626967811819735
+3446,"['yogurt', 'domestic_eggs', 'rolls/buns']",3,16.842415262120234
+3447,"['berries', 'yogurt', 'shopping_bags']",3,31.823029113525394
+3451,"['uht-milk', 'rolls/buns']",2,16.297163441883956
+3452,"['other_vegetables', 'butter', 'bottled_water', 'detergent']",4,21.155047437405187
+3453,"['onions', 'brown_bread']",2,9.869036895472949
+3455,"['beef', 'citrus_fruit', 'other_vegetables']",3,29.14161029564345
+3456,"['chicken', 'grapes']",2,7.801312604154706
+3460,"['chicken', 'root_vegetables']",2,7.538295489108831
+3461,"['beef', 'instant_coffee']",2,19.553800520640838
+3463,"['citrus_fruit', 'root_vegetables', 'rolls/buns']",3,18.131732305550095
+3465,"['citrus_fruit', 'tropical_fruit', 'dessert', 'fruit/vegetable_juice']",4,32.502911333659355
+3469,"['citrus_fruit', 'yogurt', 'soda']",3,28.121577572130043
+3470,"['cat_food', 'soda', 'candy']",3,28.39957842612341
+3471,"['rolls/buns', 'pastry', 'candy']",3,17.401816308150103
+3472,"['cake_bar', 'specialty_chocolate']",2,15.119031819995023
+3473,"['yogurt', 'long_life_bakery_product']",2,8.710986069817288
+3474,"['frozen_meals', 'specialty_bar']",2,12.923976470815976
+3476,"['root_vegetables', 'other_vegetables', 'canned_fish', 'shopping_bags']",4,21.32206302578539
+3480,"['cream_cheese', 'brown_bread']",2,12.902261836991322
+3482,"['brown_bread', 'hair_spray']",2,17.22243904544756
+3483,"['turkey', 'roll_products', 'dishes']",3,27.08297545959563
+3484,"['other_vegetables', 'whole_milk', 'cake_bar', 'detergent']",4,31.54692941286007
+3486,"['dog_food', 'pet_care', 'shopping_bags']",3,28.446676391016265
+3488,"['pip_fruit', 'yogurt', 'brown_bread']",3,16.16711624489502
+3489,"['tropical_fruit', 'curd', 'yogurt', 'whipped/sour_cream']",4,36.68851558896655
+3490,"['frankfurter', 'frozen_potato_products', 'rolls/buns', 'specialty_fat']",4,17.596051066507485
+3495,"['root_vegetables', 'sliced_cheese']",2,12.829881812514323
+3496,"['condensed_milk', 'coffee', 'shopping_bags']",3,26.06231457633448
+3497,"['citrus_fruit', 'other_vegetables', 'beverages', 'snack_products']",4,33.15836770016532
+3499,"['other_vegetables', 'ice_cream']",2,11.317029320149437
+3501,"['rolls/buns', 'dishes']",2,17.02133648959345
+3502,"['honey', 'flower_(seeds)']",2,21.988668240169517
+3503,"['whole_milk', 'pasta', 'long_life_bakery_product', 'chocolate']",4,31.679833863494093
+3504,"['other_vegetables', 'whole_milk', 'soda']",3,20.4680027980287
+3506,"['yogurt', 'napkins']",2,10.286703653987537
+3507,"['tropical_fruit', 'pip_fruit', 'grapes']",3,18.330718488356037
+3508,"['grapes', 'hard_cheese']",2,9.491581055347037
+3510,"['turkey', 'frozen_potato_products', 'soda']",3,23.61709913021265
+3511,"['whole_milk', 'cake_bar']",2,18.62610100062273
+3512,"['yogurt', 'specialty_chocolate']",2,12.648583894151217
+3513,"['curd', 'seasonal_products', 'female_sanitary_products']",3,28.775010133387124
+3516,"['tropical_fruit', 'whole_milk', 'salty_snack', 'kitchen_towels']",4,33.047099474992116
+3517,"['grapes', 'brown_bread']",2,9.19128216575734
+3518,"['berries', 'whole_milk']",2,20.32658243831321
+3521,"['whole_milk', 'ice_cream', 'soda']",3,26.367981139496255
+3522,"['beef', 'soft_cheese', 'chewing_gum']",3,36.06157205251577
+3523,"['other_vegetables', 'butter']",2,8.58509684071337
+3525,"['bottled_water', 'long_life_bakery_product']",2,3.7030374282868723
+3526,"['berries', 'frozen_vegetables', 'frozen_meals']",3,32.10384396999561
+3527,"['frankfurter', 'other_vegetables']",2,6.107194425230013
+3528,"['frozen_meals', 'soda', 'napkins']",3,23.711098837714907
+3529,"['whole_milk', 'brown_bread', 'flower_(seeds)']",3,26.216837666575962
+3532,"['bottled_water', 'soda']",2,11.327068223030082
+3533,"['curd', 'whipped/sour_cream']",2,14.923810681639768
+3534,"['frankfurter', 'rolls/buns', 'ketchup', 'soda']",4,20.427069887761718
+3535,"['pip_fruit', 'bottled_water', 'candy']",3,11.058077386875182
+3536,"['soda', 'specialty_chocolate', 'male_cosmetics', 'shopping_bags']",4,31.93042473501641
+3539,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+3544,"['pip_fruit', 'uht-milk', 'curd_cheese', 'coffee']",4,19.6051169669142
+3545,"['yogurt', 'soda']",2,16.335016864560497
+3546,"['rolls/buns', 'soda']",2,13.416923195989472
+3548,"['domestic_eggs', 'pastry', 'margarine', 'cooking_chocolate']",4,32.45096480264192
+3550,"['butter_milk', 'brown_bread', 'pastry']",3,26.993496216189445
+3551,"['whole_milk', 'curd', 'semi-finished_bread']",3,19.16182137557117
+3552,"['citrus_fruit', 'whole_milk', 'domestic_eggs']",3,25.605933767062236
+3553,"['uht-milk', 'sugar', 'soda']",3,23.792679388148663
+3556,"['salt', 'detergent']",2,17.32105912548376
+3557,"['other_vegetables', 'whole_milk', 'frozen_vegetables']",3,20.245329590110995
+3560,"['curd', 'rolls/buns', 'pastry']",3,17.780869688653016
+3561,"['soda', 'fruit/vegetable_juice', 'long_life_bakery_product']",3,12.841866776577156
+3562,"['ice_cream', 'brown_bread', 'pastry', 'napkins']",4,24.585015047354922
+3563,"['berries', 'yogurt', 'domestic_eggs', 'rolls/buns']",4,28.37894094098035
+3564,"['beef', 'white_bread']",2,28.745007695870214
+3565,"['whole_milk', 'rolls/buns', 'white_bread', 'soap']",4,36.932021193530574
+3566,"['citrus_fruit', 'whole_milk', 'snack_products']",3,27.341966543761643
+3567,"['frankfurter', 'tropical_fruit', 'whole_milk']",3,26.58783428734312
+3570,"['beef', 'margarine']",2,24.74431356227294
+3571,"['whole_milk', 'specialty_bar']",2,9.893462280450533
+3572,"['whole_milk', 'pastry', 'cocoa_drinks', 'newspapers']",4,16.77934420220788
+3574,"['pip_fruit', 'coffee']",2,4.508121465062908
+3576,"['root_vegetables', 'whole_milk', 'curd', 'yogurt']",4,25.361881289503877
+3577,"['root_vegetables', 'yogurt', 'brown_bread', 'shopping_bags']",4,29.214768485376737
+3579,"['chicken', 'pastry']",2,11.665434316282088
+3581,"['whole_milk', 'dessert']",2,12.580242320690912
+3584,"['yogurt', 'syrup', 'chewing_gum', 'newspapers']",4,28.612580132660455
+3585,"['pet_care', 'soda', 'chocolate', 'candy']",4,35.345973078601276
+3586,"['beef', 'berries', 'yogurt', 'whipped/sour_cream']",4,41.16389751105946
+3587,"['yogurt', 'frozen_vegetables', 'shopping_bags']",3,29.033250775982236
+3590,"['hard_cheese', 'frozen_meals']",2,19.151465938893956
+3591,"['beef', 'root_vegetables', 'bottled_water']",3,18.901840723754116
+3592,"['beverages', 'domestic_eggs', 'misc._beverages']",3,23.319858217436447
+3595,"['citrus_fruit', 'grapes']",2,13.947246773841162
+3597,"['pastry', 'soda', 'chocolate']",3,29.56934968135976
+3598,"['citrus_fruit', 'yogurt', 'newspapers']",3,19.981482083336356
+3599,"['nuts/prunes', 'soda', 'chocolate']",3,34.518752486609294
+3601,"['pastry', 'soda', 'specialty_bar']",3,16.0976338486311
+3602,"['root_vegetables', 'spices', 'kitchen_towels']",3,10.320677317209963
+3604,"['curd_cheese', 'frozen_meals']",2,15.067905656540677
+3605,"['butter_milk', 'sliced_cheese']",2,24.87030519959331
+3606,"['sliced_cheese', 'rolls/buns', 'specialty_chocolate']",3,20.662703086868778
+3607,"['fruit/vegetable_juice', 'chocolate']",2,17.10217782657713
+3609,"['pip_fruit', 'butter_milk', 'cream_cheese', 'rolls/buns']",4,26.028184552648597
+3610,"['pip_fruit', 'butter', 'rolls/buns', 'chocolate']",4,26.670119181936794
+3611,"['rolls/buns', 'brown_bread']",2,11.47809874624053
+3613,"['soda', 'specialty_chocolate']",2,14.252408128060054
+3615,"['packaged_fruit/vegetables', 'canned_fish']",2,14.391606904506437
+3617,"['berries', 'soda', 'waffles']",3,28.06249202524811
+3619,"['tropical_fruit', 'soda']",2,23.368529141235623
+3620,"['grapes', 'salty_snack']",2,5.594954855802454
+3621,"['margarine', 'long_life_bakery_product']",2,11.443179218031435
+3622,"['beef', 'frozen_meals', 'dog_food']",3,37.12093902758411
+3623,"['butter', 'pastry', 'long_life_bakery_product', 'shopping_bags']",4,26.167676003602327
+3624,"['rolls/buns', 'bottled_water', 'specialty_chocolate']",3,12.088137899375608
+3625,"['brown_bread', 'salty_snack']",2,10.464864889016564
+3626,"['butter_milk', 'specialty_bar', 'napkins']",3,17.962605197963875
+3627,"['tropical_fruit', 'pastry', 'soda', 'chocolate']",4,43.96845827336072
+3629,"['tropical_fruit', 'ketchup', 'shopping_bags']",3,30.931493467223575
+3631,"['beef', 'root_vegetables', 'waffles', 'newspapers']",4,24.930063907553002
+3632,"['chewing_gum', 'seasonal_products']",2,20.390955980895413
+3635,"['tropical_fruit', 'rolls/buns']",2,18.846611238755763
+3637,"['whole_milk', 'cocoa_drinks', 'shopping_bags']",3,22.846118482707354
+3638,"['rolls/buns', 'margarine']",2,14.545292110294785
+3639,"['yogurt', 'dish_cleaner', 'candles']",3,26.63434253140166
+3641,"['pastry', 'chocolate', 'chocolate_marshmallow']",3,34.05018539129696
+3642,"['beverages', 'rolls/buns', 'fruit/vegetable_juice']",3,18.87249154612167
+3643,"['tropical_fruit', 'whole_milk']",2,23.18916535145405
+3645,"['ice_cream', 'specialty_bar']",2,9.711909351805938
+3647,"['packaged_fruit/vegetables', 'whipped/sour_cream']",2,18.211896856767726
+3648,"['yogurt', 'rolls/buns', 'specialty_bar']",3,12.916504483078077
+3649,"['tropical_fruit', 'pastry', 'fruit/vegetable_juice']",3,22.950972843250987
+3651,"['citrus_fruit', 'pastry']",2,17.811368485968543
+3652,"['whole_milk', 'pastry', 'semi-finished_bread']",3,17.878069890470947
+3653,"['whole_milk', 'specialty_chocolate']",2,14.073044338278478
+3655,"['other_vegetables', 'condensed_milk', 'soda', 'newspapers']",4,22.911480921032176
+3656,"['whole_milk', 'coffee', 'chocolate', 'shopping_bags']",4,39.023282867498075
+3657,"['male_cosmetics', 'napkins']",2,7.678216826278619
+3664,"['whole_milk', 'ice_cream', 'prosecco']",3,21.75367503142462
+3665,"['citrus_fruit', 'prosecco', 'specialty_bar', 'shopping_bags']",4,30.165987789069465
+3671,"['berries', 'yogurt', 'specialty_cheese']",3,26.56498887323147
+3673,"['whole_milk', 'yogurt', 'roll_products']",3,23.17139485586386
+3676,"['meat', 'frozen_vegetables', 'soda']",3,29.58269192259462
+3677,"['grapes', 'chocolate']",2,16.735807419997712
+3679,"['whole_milk', 'domestic_eggs']",2,13.819373059492687
+3680,"['tropical_fruit', 'pip_fruit']",2,16.17003242208442
+3681,"['whole_milk', 'butter_milk', 'cream_cheese', 'fruit/vegetable_juice']",4,31.12687130811445
+3682,"['chicken', 'butter']",2,11.51719788925552
+3683,"['other_vegetables', 'roll_products']",2,9.724267270425877
+3684,"['citrus_fruit', 'hard_cheese']",2,19.117455696644967
+3686,"['candy', 'hygiene_articles']",2,15.456407192537242
+3687,"['grapes', 'rolls/buns', 'long_life_bakery_product', 'candy']",4,14.88308435051418
+3694,"['white_bread', 'specialty_bar']",2,15.201889118134693
+3695,"['beverages', 'rolls/buns', 'bottled_water']",3,18.703082747066052
+3696,"['soda', 'specialty_chocolate', 'shopping_bags']",3,27.173315247399497
+3697,"['tropical_fruit', 'waffles', 'newspapers']",3,22.78497944959526
+3698,"['rolls/buns', 'soda']",2,13.416923195989472
+3700,"['other_vegetables', 'frozen_meals', 'soda']",3,23.498516988394144
+3701,"['root_vegetables', 'yogurt', 'uht-milk', 'rolls/buns']",4,25.560428708435527
+3702,"['whole_milk', 'napkins']",2,11.7111640981148
+3704,"['artif._sweetener', 'coffee']",2,9.600935011384202
+3706,"['coffee', 'syrup']",2,11.66258416063517
+3708,"['onions', 'fruit/vegetable_juice']",2,5.365497268838259
+3709,"['beef', 'other_vegetables', 'whole_milk', 'ice_cream']",4,34.75361017833549
+3710,"['chewing_gum', 'napkins']",2,14.413379569899629
+3711,"['rolls/buns', 'dishes']",2,17.02133648959345
+3712,"['whole_milk', 'frozen_vegetables']",2,17.536804100770052
+3714,"['uht-milk', 'specialty_bar']",2,12.953066316126591
+3715,"['beverages', 'cream_cheese']",2,17.769598164021428
+3717,"['root_vegetables', 'whole_milk', 'long_life_bakery_product', 'cling_film/bags']",4,19.300570019212284
+3719,"['tropical_fruit', 'yogurt', 'bottled_water', 'specialty_chocolate']",4,29.40534015994759
+3722,"['onions', 'whipped/sour_cream', 'newspapers']",3,11.283017274568756
+3724,"['whole_milk', 'soda', 'fruit/vegetable_juice', 'shopping_bags']",4,33.20744090087824
+3726,"['meat', 'whole_milk', 'domestic_eggs', 'pastry']",4,31.71070486993468
+3727,"['other_vegetables', 'condensed_milk', 'soda', 'misc._beverages']",4,28.47476535147222
+3729,"['whole_milk', 'brown_bread', 'salt', 'sugar']",4,25.903007105311026
+3730,"['whole_milk', 'butter']",2,14.66662811082552
+3732,"['herbs', 'butter', 'chocolate']",3,29.14761624907576
+3734,"['rolls/buns', 'soda', 'female_sanitary_products']",3,25.98469031621989
+3737,"['root_vegetables', 'yogurt', 'soda', 'popcorn']",4,20.44377139653371
+3740,"['yogurt', 'flour', 'sugar', 'baking_powder']",4,25.631788287459994
+3742,"['pip_fruit', 'processed_cheese', 'bottled_water']",3,14.774324944134747
+3743,"['tropical_fruit', 'pip_fruit', 'frozen_meals', 'softener']",4,29.71504602843135
+3744,"['chicken', 'root_vegetables', 'whole_milk']",3,16.328352248561924
+3745,"['whole_milk', 'yogurt', 'bottled_water']",3,18.513300748574338
+3746,"['pip_fruit', 'newspapers']",2,2.6002488905244414
+3747,"['beef', 'citrus_fruit', 'curd', 'butter_milk']",4,47.67973640810645
+3748,"['whole_milk', 'butter']",2,14.66662811082552
+3749,"['citrus_fruit', 'rolls/buns']",2,16.234063354324356
+3750,"['pastry', 'soda']",2,14.994228327633662
+3752,"['whole_milk', 'rolls/buns', 'pastry']",3,19.262367184606894
+3753,"['beverages', 'cream_cheese']",2,17.769598164021428
+3754,"['citrus_fruit', 'yogurt', 'newspapers']",3,19.981482083336356
+3755,"['berries', 'yogurt', 'whipped/sour_cream', 'sugar']",4,29.49097145611135
+3756,"['rolls/buns', 'soda']",2,13.416923195989472
+3757,"['beverages', 'processed_cheese', 'coffee']",3,25.28088350175114
+3760,"['curd_cheese', 'rolls/buns']",2,7.694837353476949
+3761,"['grapes', 'uht-milk']",2,14.010346861400766
+3762,"['pip_fruit', 'other_vegetables', 'margarine', 'photo/film']",4,24.216336383188267
+3765,"['rolls/buns', 'bottled_water']",2,6.805150320550221
+3766,"['pip_fruit', 'rolls/buns', 'soda', 'skin_care']",4,26.686380208683484
+3768,"['whole_milk', 'pastry']",2,14.814864537852088
+3772,"['domestic_eggs', 'rolls/buns', 'flour']",3,14.15757645378294
+3773,"['dessert', 'specialty_bar', 'newspapers']",3,5.722916142676238
+3774,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+3775,"['citrus_fruit', 'tropical_fruit', 'whole_milk', 'yogurt']",4,42.341322374349424
+3776,"['liver_loaf', 'curd', 'rolls/buns', 'newspapers']",4,16.47750951574244
+3777,"['frankfurter', 'frozen_dessert', 'rolls/buns']",3,19.756575056424882
+3778,"['whole_milk', 'napkins']",2,11.7111640981148
+3779,"['whole_milk', 'shopping_bags']",2,21.710963878792537
+3782,"['grapes', 'pastry', 'coffee', 'hair_spray']",4,21.114534425611893
+3785,"['pip_fruit', 'cream_cheese', 'rolls/buns']",3,12.09009221434387
+3786,"['tropical_fruit', 'whole_milk', 'yogurt']",3,30.55476166677988
+3787,"['whipped/sour_cream', 'frozen_vegetables', 'flour', 'flower_(seeds)']",4,31.438941074083196
+3788,"['tropical_fruit', 'pasta', 'candy']",3,28.297880470820704
+3789,"['frankfurter', 'pip_fruit', 'other_vegetables', 'yogurt']",4,15.243714570639307
+3791,"['berries', 'whipped/sour_cream']",2,19.15177709700067
+3792,"['chicken', 'whole_milk', 'rolls/buns', 'pasta']",4,25.847451939914436
+3794,"['other_vegetables', 'chocolate']",2,17.28364684306704
+3795,"['frankfurter', 'yogurt', 'domestic_eggs']",3,15.793581551254496
+3797,"['soda', 'chocolate', 'candy']",3,30.474047785957065
+3799,"['tropical_fruit', 'beverages']",2,26.297041018516786
+3800,"['butter', 'rolls/buns', 'soda', 'specialty_bar']",4,20.39690006835934
+3801,"['other_vegetables', 'rolls/buns', 'canned_fish']",3,10.950989601975014
+3803,"['curd', 'zwieback']",2,11.679706378331673
+3804,"['whole_milk', 'shopping_bags']",2,21.710963878792537
+3805,"['frozen_meals', 'cereals', 'shopping_bags']",3,34.40061185642792
+3807,"['soda', 'chocolate']",2,23.544541902960763
+3809,"['frozen_vegetables', 'specialty_chocolate']",2,14.029734920142346
+3810,"['yogurt', 'frozen_vegetables', 'cat_food']",3,28.61299565053523
+3811,"['whole_milk', 'yogurt', 'pastry', 'waffles']",4,29.737006650331246
+3813,"['yogurt', 'dog_food', 'newspapers']",3,18.84876535479942
+3814,"['tropical_fruit', 'berries', 'whipped/sour_cream']",3,33.550885689001625
+3815,"['grapes', 'cream_cheese']",2,8.032351803777214
+3817,"['frankfurter', 'tropical_fruit']",2,17.797777527890027
+3819,"['baking_powder', 'misc._beverages', 'shopping_bags']",3,29.925353031581242
+3821,"['processed_cheese', 'soda']",2,19.615173989490536
+3822,"['jam', 'cocoa_drinks', 'soda']",3,16.93697729701874
+3823,"['pip_fruit', 'hygiene_articles']",2,10.297825139624404
+3825,"['whole_milk', 'canned_fish', 'cat_food', 'pet_care']",4,29.957595511869005
+3826,"['chewing_gum', 'shopping_bags']",2,24.413179350577366
+3827,"['chicken', 'other_vegetables', 'whole_milk', 'pastry']",4,23.16401656507612
+3830,"['yogurt', 'tea', 'fruit/vegetable_juice', 'hygiene_articles']",4,23.94916626347294
+3831,"['whole_milk', 'beverages']",2,20.687989185968924
+3832,"['beverages', 'rolls/buns', 'chewing_gum']",3,27.837707304508555
+3834,"['pastry', 'oil']",2,13.222027617044112
+3835,"['processed_cheese', 'bottled_water', 'soda']",3,21.97282166328595
+3837,"['beef', 'other_vegetables', 'waffles', 'pot_plants']",4,39.35911152119519
+3839,"['soda', 'misc._beverages', 'salty_snack', 'chewing_gum']",4,30.28857106088445
+3841,"['beef', 'tropical_fruit', 'yogurt']",3,36.41122900605975
+3843,"['soda', 'specialty_chocolate']",2,14.252408128060054
+3845,"['tropical_fruit', 'root_vegetables', 'other_vegetables', 'napkins']",4,21.926410371229345
+3849,"['rolls/buns', 'soda']",2,13.416923195989472
+3850,"['rolls/buns', 'soda', 'detergent']",3,23.629226118885875
+3851,"['chicken', 'other_vegetables', 'rolls/buns', 'shopping_bags']",4,25.717561793318282
+3855,"['whole_milk', 'salty_snack']",2,12.224325548983932
+3857,"['whole_milk', 'soda', 'cleaner']",3,21.081738572541287
+3858,"['processed_cheese', 'brown_bread']",2,17.676349539741594
+3859,"['curd', 'dishes']",2,19.882393106337858
+3860,"['chicken', 'other_vegetables']",2,8.349152027224033
+3861,"['finished_products', 'pip_fruit', 'yogurt', 'chocolate']",4,35.880724682839016
+3862,"['rolls/buns', 'soda', 'cleaner']",3,16.739184459843003
+3863,"['fruit/vegetable_juice', 'pot_plants', 'shopping_bags']",3,29.89547972815844
+3864,"['other_vegetables', 'dessert', 'white_bread']",3,20.597194647716012
+3865,"['frozen_vegetables', 'frozen_fish']",2,18.887084761901427
+3866,"['frozen_vegetables', 'seasonal_products', 'hygiene_articles', 'newspapers']",4,27.001657460956366
+3867,"['yogurt', 'rolls/buns']",2,11.813098962080637
+3868,"['other_vegetables', 'yogurt', 'whipped/sour_cream', 'waffles']",4,25.245919019960652
+3869,"['rolls/buns', 'soda']",2,13.416923195989472
+3870,"['chicken', 'long_life_bakery_product', 'chocolate']",3,21.561137646100644
+3873,"['tropical_fruit', 'pip_fruit']",2,16.17003242208442
+3874,"['frozen_dessert', 'soda']",2,20.879824023015672
+3875,"['yogurt', 'frozen_fish', 'rolls/buns']",3,21.953436382665103
+3876,"['ice_cream', 'white_bread', 'candles']",3,35.137030820372786
+3877,"['tropical_fruit', 'dishes']",2,26.9729424348396
+3878,"['pasta', 'soda', 'long_life_bakery_product']",3,17.284076299549568
+3879,"['soda', 'misc._beverages', 'waffles', 'shopping_bags']",4,35.83948295660846
+3881,"['chewing_gum', 'chocolate', 'specialty_chocolate']",3,31.350381163789404
+3883,"['waffles', 'chocolate']",2,22.131667150879423
+3886,"['long_life_bakery_product', 'detergent']",2,11.557692677387857
+3887,"['pastry', 'margarine', 'candy']",3,23.052103124935275
+3889,"['coffee', 'shopping_bags']",2,15.658104754318888
+3892,"['whole_milk', 'condensed_milk']",2,19.194266581468682
+3893,"['tropical_fruit', 'whole_milk', 'chocolate', 'newspapers']",4,38.59361176562112
+3894,"['curd', 'chewing_gum', 'specialty_chocolate', 'newspapers']",4,24.9131441340035
+3895,"['whole_milk', 'frozen_meals', 'ice_cream']",3,29.219131540080124
+3896,"['other_vegetables', 'frozen_vegetables', 'ice_cream']",3,20.0637766614664
+3897,"['frankfurter', 'curd', 'soda']",3,19.676648748622952
+3898,"['cat_food', 'soda', 'specialty_chocolate']",3,26.753060121952494
+3899,"['whole_milk', 'bottled_water']",2,11.147704433248506
+3902,"['yogurt', 'cake_bar']",2,17.201640556495466
+3903,"['butter_milk', 'rolls/buns']",2,18.385594985059534
+3904,"['coffee', 'soda', 'chocolate_marshmallow']",3,25.156874443385973
+3905,"['frozen_meals', 'ice_cream', 'brown_bread']",3,27.459670880112753
+3907,"['tropical_fruit', 'bottled_water']",2,16.756756265796373
+3912,"['other_vegetables', 'uht-milk', 'sugar', 'soda']",4,26.501204877489606
+3913,"['meat', 'yogurt', 'napkins']",3,22.153227686030533
+3914,"['tropical_fruit', 'white_bread', 'spices', 'instant_food_products']",4,31.44379382235033
+3917,"['rolls/buns', 'soda']",2,13.416923195989472
+3918,"['pastry', 'soda', 'waffles']",3,22.550774124786987
+3923,"['whole_milk', 'baking_powder', 'bottled_water', 'newspapers']",4,22.58886591505026
+3924,"['whole_milk', 'dessert']",2,12.580242320690912
+3925,"['margarine', 'candles', 'newspapers']",3,23.35715791640799
+3926,"['chicken', 'root_vegetables', 'uht-milk', 'specialty_chocolate']",4,24.670943863063368
+3927,"['root_vegetables', 'other_vegetables', 'whole_milk', 'flour']",4,18.077008707008314
+3929,"['whipped/sour_cream', 'rolls/buns', 'pastry', 'bottled_water']",4,20.445209517089772
+3930,"['cream_cheese', 'zwieback']",2,10.242812852338055
+3931,"['citrus_fruit', 'root_vegetables', 'butter_milk', 'oil']",4,34.81954183574513
+3934,"['curd', 'yogurt']",2,14.674155578825046
+3936,"['beverages', 'rolls/buns']",2,16.345435073270636
+3937,"['soda', 'fruit/vegetable_juice', 'long_life_bakery_product']",3,12.841866776577156
+3939,"['chicken', 'tropical_fruit', 'other_vegetables', 'shopping_bags']",4,35.66916773856443
+3940,"['rolls/buns', 'canned_fish', 'soda', 'newspapers']",4,18.041209722309713
+3941,"['semi-finished_bread', 'fruit/vegetable_juice', 'newspapers']",3,6.41958688591087
+3943,"['condensed_milk', 'coffee']",2,13.141407456995035
+3945,"['whole_milk', 'pastry']",2,14.814864537852088
+3946,"['citrus_fruit', 'newspapers']",2,12.615885768010525
+3947,"['grapes', 'berries', 'waffles']",3,21.253757542285058
+3949,"['chicken', 'citrus_fruit', 'root_vegetables']",3,19.32485619667838
+3950,"['root_vegetables', 'sugar', 'cat_food']",3,17.37191898890303
+3952,"['tropical_fruit', 'butter_milk']",2,28.337200930305684
+3953,"['spread_cheese', 'rolls/buns']",2,13.46834894333163
+3955,"['pip_fruit', 'semi-finished_bread', 'soups']",3,11.363336514176165
+3957,"['yogurt', 'pet_care']",2,12.23752160797004
+3959,"['other_vegetables', 'butter', 'margarine', 'specialty_fat']",4,21.27848704281103
+3960,"['beverages', 'cake_bar']",2,21.733976667685468
+3961,"['pip_fruit', 'whole_milk', 'domestic_eggs']",3,15.590296889576152
+3962,"['frozen_meals', 'frozen_fish']",2,21.960908370403
+3964,"['butter', 'uht-milk', 'domestic_eggs', 'waffles']",4,30.3120942436945
+3965,"['pip_fruit', 'brown_bread']",2,8.801519929569189
+3966,"['other_vegetables', 'yogurt', 'whipped/sour_cream', 'white_bread']",4,31.787856819944576
+3967,"['beef', 'root_vegetables', 'other_vegetables', 'whole_milk']",4,28.042775298752733
+3969,"['rolls/buns', 'soda', 'waffles', 'newspapers']",4,21.802794053583774
+3971,"['beef', 'rolls/buns']",2,19.094026745487767
+3973,"['soda', 'chocolate']",2,23.544541902960763
+3974,"['whole_milk', 'bottled_water']",2,11.147704433248506
+3975,"['brown_bread', 'pastry', 'long_life_bakery_product']",3,14.400793632376176
+3977,"['chicken', 'citrus_fruit', 'other_vegetables']",3,20.13571273479358
+3979,"['curd', 'yogurt']",2,14.674155578825046
+3980,"['rolls/buns', 'brown_bread']",2,11.47809874624053
+3982,"['beef', 'other_vegetables', 'newspapers']",3,18.18437464851488
+3984,"['chocolate', 'candy']",2,21.5046272367224
+3985,"['uht-milk', 'candy', 'napkins']",3,21.70027401678716
+3987,"['rolls/buns', 'fruit/vegetable_juice', 'specialty_chocolate', 'newspapers']",4,13.086871758872203
+3989,"['grapes', 'root_vegetables', 'other_vegetables', 'domestic_eggs']",4,11.796196806877893
+3991,"['beef', 'yogurt', 'margarine']",3,32.10990987759877
+3992,"['canned_fish', 'fruit/vegetable_juice', 'make_up_remover']",3,10.902084373049249
+3993,"['whole_milk', 'pastry', 'sugar', 'newspapers']",4,18.617787642077914
+3994,"['rolls/buns', 'soda']",2,13.416923195989472
+3995,"['liver_loaf', 'root_vegetables', 'other_vegetables']",3,8.498316985614123
+3999,"['whole_milk', 'curd', 'hard_cheese', 'bottled_water']",4,25.787158685823144
+4000,"['soda', 'chocolate', 'specialty_bar', 'napkins']",4,27.56905476261991
+4003,"['frankfurter', 'chicken', 'citrus_fruit', 'root_vegetables']",4,22.72352513256745
+4006,"['rolls/buns', 'house_keeping_products', 'light_bulbs']",3,27.02526284915178
+4007,"['beef', 'packaged_fruit/vegetables', 'pot_plants']",3,39.69068567332809
+4008,"['semi-finished_bread', 'instant_coffee']",2,7.970481774526737
+4009,"['chicken', 'beef', 'rolls/buns', 'instant_coffee']",4,29.641929705278734
+4010,"['pastry', 'soda', 'shopping_bags']",3,27.915135446973107
+4012,"['beverages', 'popcorn']",2,14.109018007263302
+4013,"['other_vegetables', 'whole_milk', 'rice', 'fruit/vegetable_juice']",4,24.920546464450503
+4014,"['tropical_fruit', 'shopping_bags']",2,27.320015711340403
+4016,"['pastry', 'coffee', 'waffles']",3,16.318551210531766
+4018,"['chicken', 'beef', 'flour', 'salty_snack']",4,28.402176933135433
+4019,"['pip_fruit', 'grapes']",2,3.9316098963550794
+4021,"['citrus_fruit', 'other_vegetables', 'domestic_eggs', 'shopping_bags']",4,32.44530961628953
+4024,"['frozen_meals', 'cat_food', 'hair_spray']",3,34.513065889672816
+4026,"['ice_cream', 'bottled_water', 'soda']",3,19.935572053838577
+4027,"['processed_cheese', 'soda', 'shopping_bags']",3,32.536081108829976
+4029,"['grapes', 'popcorn']",2,4.371771647019087
+4031,"['tropical_fruit', 'yogurt', 'cream_cheese', 'long_life_bakery_product']",4,28.981760399323843
+4032,"['citrus_fruit', 'margarine']",2,21.884350171109524
+4033,"['whipped/sour_cream', 'salt']",2,14.724007620727914
+4034,"['bottled_water', 'napkins']",2,5.278755012457122
+4035,"['grapes', 'misc._beverages', 'fruit/vegetable_juice']",3,11.08035203000367
+4036,"['frankfurter', 'processed_cheese']",2,14.044422376144938
+4038,"['root_vegetables', 'other_vegetables']",2,4.606194440566682
+4041,"['other_vegetables', 'whole_milk', 'napkins']",3,14.419689587455741
+4042,"['beef', 'whipped/sour_cream']",2,22.261775516873513
+4044,"['other_vegetables', 'cream_cheese']",2,8.58019122684654
+4045,"['curd', 'yogurt']",2,14.674155578825046
+4046,"['citrus_fruit', 'domestic_eggs', 'bottled_water', 'soda']",4,28.142945230639224
+4047,"['whole_milk', 'newspapers']",2,9.61938181989407
+4048,"['frozen_dessert', 'semi-finished_bread']",2,14.973608826399866
+4050,"['fruit/vegetable_juice', 'cake_bar', 'newspapers']",3,13.192425774461647
+4053,"['soda', 'salty_snack', 'specialty_chocolate']",3,17.686676917590894
+4055,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+4057,"['other_vegetables', 'butter', 'rolls/buns', 'flower_(seeds)']",4,23.42878429510532
+4059,"['whole_milk', 'waffles']",2,16.346602556606417
+4060,"['salty_snack', 'candy']",2,10.363774672527141
+4061,"['pip_fruit', 'chocolate_marshmallow']",2,15.22118008925533
+4063,"['whole_milk', 'butter', 'domestic_eggs', 'baking_powder']",4,30.30778083222589
+4065,"['pip_fruit', 'specialty_bar']",2,2.874329351080905
+4066,"['root_vegetables', 'yogurt']",2,9.26326526655157
+4073,"['chocolate', 'candy', 'shopping_bags']",3,34.425534356061846
+4074,"['other_vegetables', 'fruit/vegetable_juice', 'chewing_gum']",3,16.727854193429895
+4076,"['frankfurter', 'whole_milk', 'frozen_vegetables', 'fruit/vegetable_juice']",4,23.462529509510155
+4077,"['citrus_fruit', 'other_vegetables', 'spread_cheese']",3,23.515932493487313
+4078,"['whipped/sour_cream', 'cream_cheese']",2,13.486917155646152
+4079,"['butter_milk', 'yogurt', 'salty_snack', 'specialty_chocolate']",4,30.020945021986783
+4080,"['pastry', 'soda']",2,14.994228327633662
+4082,"['whole_milk', 'domestic_eggs', 'brown_bread', 'pastry']",4,26.87477693737741
+4083,"['yogurt', 'cereals', 'specialty_bar']",3,18.128135623593213
+4084,"['cream_cheese', 'chocolate_marshmallow']",2,19.321921996677464
+4087,"['frankfurter', 'whole_milk', 'yogurt', 'napkins']",4,22.4754293493297
+4090,"['cereals', 'salty_snack']",2,13.09340257680078
+4091,"['tropical_fruit', 'yogurt', 'soda']",3,30.734125456561454
+4092,"['whole_milk', 'brown_bread', 'margarine']",3,25.918442322478796
+4094,"['tropical_fruit', 'whole_milk']",2,23.18916535145405
+4097,"['rolls/buns', 'sugar']",2,7.421100690539655
+4099,"['grapes', 'other_vegetables', 'butter', 'newspapers']",4,11.575107967425962
+4102,"['root_vegetables', 'whole_milk', 'brown_bread', 'margarine']",4,27.816111273704536
+4103,"['whole_milk', 'domestic_eggs']",2,13.819373059492687
+4104,"['meat', 'citrus_fruit', 'whole_milk']",3,32.44314149906563
+4105,"['grapes', 'other_vegetables', 'pastry', 'dish_cleaner']",4,17.732722157660348
+4108,"['frozen_vegetables', 'pasta', 'bottled_water', 'soda']",4,27.043081560170485
+4110,"['baking_powder', 'newspapers', 'flower_(seeds)']",3,21.837346289438898
+4111,"['curd', 'bottled_water', 'soda']",3,18.635627486529295
+4113,"['meat', 'dessert', 'uht-milk', 'fruit/vegetable_juice']",4,30.033426861261
+4116,"['pet_care', 'bottled_water', 'misc._beverages', 'shopping_bags']",4,26.54308957666009
+4117,"['rolls/buns', 'photo/film']",2,14.086600246978689
+4121,"['berries', 'root_vegetables', 'whipped/sour_cream', 'soda']",4,30.018866597461077
+4123,"['yogurt', 'abrasive_cleaner']",2,19.0879590193873
+4124,"['rolls/buns', 'pickled_vegetables', 'chewing_gum', 'specialty_chocolate']",4,26.969045309842276
+4126,"['frankfurter', 'other_vegetables', 'whole_milk', 'whipped/sour_cream']",4,22.51250260282366
+4127,"['meat', 'citrus_fruit', 'hard_cheese', 'soda']",4,39.95340027792263
+4128,"['berries', 'other_vegetables', 'semi-finished_bread']",3,17.30825652081992
+4129,"['meat', 'specialty_chocolate']",2,17.149511610868384
+4130,"['pastry', 'fruit/vegetable_juice']",2,8.551864251250029
+4132,"['pip_fruit', 'coffee']",2,4.508121465062908
+4133,"['root_vegetables', 'white_bread', 'chewing_gum']",3,27.488424779600912
+4134,"['yogurt', 'long_life_bakery_product', 'photo/film', 'pot_plants']",4,32.79759980600913
+4135,"['berries', 'herbs', 'pot_plants']",3,34.67996535880532
+4136,"['citrus_fruit', 'cream_cheese']",2,17.658226445075147
+4137,"['frankfurter', 'rolls/buns']",2,7.846171582643876
+4141,"['cleaner', 'female_sanitary_products']",2,15.890028384083946
+4142,"['beef', 'root_vegetables', 'yogurt', 'whipped/sour_cream']",4,31.525040783425084
+4143,"['bottled_water', 'napkins']",2,5.278755012457122
+4146,"['other_vegetables', 'whole_milk', 'soda', 'shopping_bags']",4,33.388909917368146
+4149,"['root_vegetables', 'herbs', 'whipped/sour_cream', 'domestic_eggs']",4,23.238160213383125
+4150,"['butter', 'bottled_water', 'detergent', 'soap']",4,28.04250013824967
+4151,"['root_vegetables', 'whole_milk', 'long_life_bakery_product']",3,12.03311546517029
+4152,"['citrus_fruit', 'whipped/sour_cream', 'pastry']",3,25.426619904109096
+4156,"['pastry', 'oil', 'margarine']",3,23.31981708058409
+4157,"['citrus_fruit', 'domestic_eggs']",2,16.815877007609142
+4158,"['soda', 'specialty_chocolate']",2,14.252408128060054
+4159,"['roll_products', 'newspapers']",2,7.845066841525913
+4160,"['other_vegetables', 'zwieback', 'soda', 'chewing_gum']",4,27.541365384645985
+4161,"['chicken', 'root_vegetables', 'long_life_bakery_product']",3,8.883685243600288
+4162,"['chicken', 'coffee']",2,8.377824172862535
+4164,"['specialty_cheese', 'baking_powder', 'waffles', 'chocolate']",4,40.406370451285724
+4165,"['seasonal_products', 'shopping_bags']",2,21.819590868996936
+4167,"['rolls/buns', 'newspapers']",2,5.276827707195784
+4168,"['whole_milk', 'soda']",2,17.759477308687757
+4169,"['ice_cream', 'bottled_water', 'soda']",3,19.935572053838577
+4171,"['chicken', 'newspapers']",2,6.469951598324068
+4174,"['berries', 'waffles', 'specialty_chocolate']",3,24.37605905483883
+4175,"['yogurt', 'whipped/sour_cream']",2,14.980847733466383
+4180,"['uht-milk', 'pastry', 'margarine']",3,27.972258037068123
+4181,"['other_vegetables', 'yogurt']",2,10.074121804666772
+4182,"['liver_loaf', 'rolls/buns']",2,8.339625191802247
+4183,"['butter_milk', 'hard_cheese', 'instant_coffee']",3,26.176263749288026
+4185,"['rolls/buns', 'pickled_vegetables', 'specialty_bar', 'dental_care']",4,18.69491245105245
+4186,"['frankfurter', 'whole_milk', 'pastry', 'potato_products']",4,31.88795348900146
+4187,"['frankfurter', 'root_vegetables', 'other_vegetables', 'hard_cheese']",4,15.335758365531174
+4188,"['whole_milk', 'zwieback', 'soda']",3,22.130624423520217
+4189,"['frankfurter', 'whole_milk']",2,12.188725695342162
+4190,"['dessert', 'rolls/buns', 'soda']",3,17.207108757227292
+4191,"['other_vegetables', 'whole_milk']",2,11.498582248794033
+4192,"['oil', 'hygiene_articles']",2,15.724121148186057
+4194,"['tropical_fruit', 'curd']",2,21.707667855500173
+4197,"['domestic_eggs', 'rolls/buns', 'margarine']",3,19.57460841033438
+4198,"['tropical_fruit', 'other_vegetables', 'soda']",3,26.077054630576566
+4199,"['root_vegetables', 'butter_milk', 'cream_cheese', 'spread_cheese']",4,30.72827332361289
+4202,"['other_vegetables', 'dessert', 'sugar']",3,9.47230909436361
+4204,"['other_vegetables', 'rolls/buns', 'fruit/vegetable_juice', 'cooking_chocolate']",4,20.98213586961013
+4205,"['citrus_fruit', 'pip_fruit', 'ice_cream', 'bottled_water']",4,24.523636042256925
+4206,"['tropical_fruit', 'rolls/buns', 'bottled_water']",3,21.20425891255118
+4207,"['napkins', 'candles']",2,15.35115073108874
+4208,"['whole_milk', 'yogurt', 'chocolate']",3,30.73077442850502
+4210,"['citrus_fruit', 'whole_milk', 'flour']",3,25.257374974011178
+4213,"['beef', 'other_vegetables', 'pastry']",3,23.379857366472898
+4215,"['meat', 'soda']",2,20.835944581277662
+4216,"['other_vegetables', 'whole_milk', 'white_bread', 'soda']",4,34.56648639516595
+4217,"['pip_fruit', 'frozen_vegetables', 'bottled_water']",3,12.875318845195839
+4218,"['brown_bread', 'oil', 'dishes']",3,26.801649780969484
+4223,"['other_vegetables', 'whipped/sour_cream', 'rolls/buns']",3,14.771279554236301
+4226,"['uht-milk', 'soda']",2,20.819081344363816
+4227,"['citrus_fruit', 'whole_milk', 'pastry']",3,26.601425245421638
+4228,"['uht-milk', 'bottled_water']",2,14.207308468924566
+4229,"['whole_milk', 'domestic_eggs', 'specialty_chocolate']",3,19.102360638318075
+4230,"['beef', 'other_vegetables', 'pasta', 'instant_food_products']",4,25.27117418513247
+4231,"['berries', 'other_vegetables', 'yogurt', 'whipped/sour_cream']",4,29.225898901667442
+4234,"['chicken', 'whole_milk', 'white_bread']",3,28.529166894473434
+4235,"['napkins', 'dishes']",2,15.494941181500348
+4236,"['coffee', 'dish_cleaner']",2,9.57590045862824
+4238,"['soap', 'dishes']",2,22.16981203302407
+4239,"['yogurt', 'soda']",2,16.335016864560497
+4242,"['whole_milk', 'pastry', 'soda', 'specialty_bar']",4,24.887690608084196
+4243,"['detergent', 'flower_(seeds)']",2,20.608487730533547
+4245,"['tropical_fruit', 'curd', 'newspapers']",3,22.53699291594115
+4246,"['meat', 'other_vegetables']",2,14.575049521383939
+4248,"['beverages', 'chocolate']",2,26.473053780241926
+4250,"['whole_milk', 'newspapers']",2,9.61938181989407
+4252,"['liver_loaf', 'whole_milk', 'curd', 'frozen_meals']",4,31.811309517818284
+4256,"['frankfurter', 'light_bulbs']",2,16.27301349827748
+4257,"['yogurt', 'frozen_vegetables']",2,16.11234365664279
+4260,"['other_vegetables', 'uht-milk']",2,14.558186284470093
+4263,"['tropical_fruit', 'root_vegetables', 'rolls/buns']",3,20.744280189981502
+4268,"['whole_milk', 'soda']",2,17.759477308687757
+4269,"['onions', 'whole_milk', 'coffee']",3,14.36569519041976
+4273,"['other_vegetables', 'whole_milk', 'soda', 'specialty_bar']",4,21.57140831902614
+4274,"['cream_cheese', 'white_bread', 'instant_food_products', 'fruit/vegetable_juice']",4,23.444064408729005
+4276,"['curd', 'specialty_chocolate']",2,12.591546842324602
+4277,"['curd', 'yogurt']",2,14.674155578825046
+4278,"['other_vegetables', 'butter_milk', 'yogurt', 'fruit/vegetable_juice']",4,26.53927061582253
+4280,"['soda', 'fruit/vegetable_juice', 'chewing_gum']",3,22.98874925332362
+4281,"['other_vegetables', 'soda', 'specialty_bar']",3,12.781351559573048
+4282,"['root_vegetables', 'herbs', 'whole_milk']",3,19.38364925465607
+4283,"['bottled_water', 'soda', 'fruit/vegetable_juice']",3,13.854124695881115
+4285,"['pastry', 'margarine', 'specialty_bar', 'candy']",4,24.155508645932716
+4286,"['curd', 'soda']",2,16.277979812733882
+4287,"['whole_milk', 'brown_bread']",2,15.820652858938816
+4288,"['root_vegetables', 'butter_milk', 'specialty_cheese', 'specialty_bar']",4,24.60203368957343
+4289,"['whole_milk', 'cream_cheese', 'newspapers']",3,15.491047557399668
+4290,"['hygiene_articles', 'shopping_bags']",2,21.447808428880386
+4291,"['other_vegetables', 'specialty_cheese', 'bottled_water', 'chocolate']",4,27.30416139590798
+4292,"['other_vegetables', 'frozen_meals', 'specialty_chocolate']",3,19.812084017984866
+4294,"['tropical_fruit', 'misc._beverages']",2,20.791718082881978
+4295,"['other_vegetables', 'whole_milk', 'brown_bread', 'napkins']",4,21.450285686941463
+4296,"['whipped/sour_cream', 'canned_fish']",2,11.410212884019817
+4298,"['dessert', 'yogurt', 'soft_cheese', 'soda']",4,30.047978148343205
+4299,"['yogurt', 'artif._sweetener', 'fruit/vegetable_juice', 'shopping_bags']",4,29.677297283921067
+4300,"['tropical_fruit', 'curd', 'bottled_water', 'napkins']",4,26.986422867957295
+4301,"['meat', 'whole_milk', 'rolls/buns']",3,25.104083438250896
+4304,"['fish', 'whole_milk']",2,14.90849325539062
+4306,"['coffee', 'bottled_water', 'chocolate_marshmallow']",3,18.545101567946723
+4307,"['pastry', 'semi-finished_bread', 'sugar']",3,12.061611174802705
+4310,"['citrus_fruit', 'pastry']",2,17.811368485968543
+4312,"['rolls/buns', 'margarine']",2,14.545292110294785
+4313,"['butter', 'salt', 'margarine', 'sugar']",4,26.056715061284617
+4314,"['whole_milk', 'cream_cheese']",2,14.661722496958692
+4319,"['root_vegetables', 'ice_cream']",2,10.506172782034236
+4320,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+4321,"['butter', 'butter_milk', 'domestic_eggs']",3,24.84397998971675
+4322,"['citrus_fruit', 'other_vegetables', 'brown_bread']",3,21.525682296396212
+4325,"['tropical_fruit', 'pip_fruit', 'other_vegetables', 'misc._beverages']",4,25.271167402306386
+4327,"['beef', 'yogurt', 'margarine']",3,32.10990987759877
+4329,"['bottled_water', 'soda', 'napkins']",3,14.248175561691788
+4330,"['citrus_fruit', 'pip_fruit', 'berries', 'house_keeping_products']",4,34.7974258565217
+4331,"['other_vegetables', 'oil']",2,9.90574532798606
+4332,"['dessert', 'soda', 'cake_bar', 'shopping_bags']",4,35.51655747098157
+4333,"['oil', 'ketchup', 'coffee']",3,13.545895229507734
+4335,"['root_vegetables', 'other_vegetables', 'butter', 'chocolate']",4,25.057887145665205
+4338,"['cream_cheese', 'rolls/buns', 'fruit/vegetable_juice']",3,12.846224857111437
+4342,"['whole_milk', 'coffee']",2,11.527254394432536
+4343,"['nuts/prunes', 'yogurt', 'fruit/vegetable_juice', 'specialty_chocolate']",4,26.14985095065078
+4344,"['chicken', 'frozen_meals', 'margarine', 'soda']",4,36.52840750047627
+4345,"['tropical_fruit', 'frozen_vegetables']",2,23.145855933317918
+4346,"['yogurt', 'vinegar']",2,9.06518131420119
+4347,"['waffles', 'candy']",2,14.486051680149627
+4348,"['chicken', 'cream_cheese', 'rice']",3,22.407200018194125
+4350,"['rolls/buns', 'brown_bread']",2,11.47809874624053
+4353,"['whole_milk', 'brown_bread', 'sugar']",3,18.794250902723665
+4354,"['whole_milk', 'rolls/buns']",2,13.237559406207899
+4355,"['whole_milk', 'yogurt']",2,16.15565307477892
+4357,"['soda', 'chewing_gum', 'specialty_bar']",3,21.565098301470027
+4358,"['frankfurter', 'canned_fish', 'napkins', 'newspapers']",4,10.94406280087102
+4359,"['cat_food', 'bottled_water', 'hygiene_articles']",3,23.385200977228795
+4360,"['grapes', 'soft_cheese', 'bottled_water']",3,14.44110946261192
+4361,"['frankfurter', 'herbs']",2,12.094592479866307
+4366,"['oil', 'soda', 'newspapers']",3,16.99596544832076
+4367,"['finished_products', 'onions', 'salty_snack']",3,18.441792769221692
+4368,"['curd', 'cat_food']",2,19.809211257391656
+4370,"['whole_milk', 'specialty_cheese', 'frozen_vegetables']",3,25.199670979815576
+4371,"['frozen_meals', 'shopping_bags']",2,24.741478069157978
+4373,"['jam', 'hygiene_articles']",2,15.359303453410194
+4376,"['chewing_gum', 'chocolate']",2,26.067393584964016
+4378,"['frankfurter', 'yogurt', 'rolls/buns']",3,15.211767897969708
+4379,"['other_vegetables', 'whole_milk', 'curd']",3,18.80714151229325
+4380,"['pastry', 'soda']",2,14.994228327633662
+4381,"['specialty_bar', 'hygiene_articles']",2,9.63030683053838
+4382,"['butter_milk', 'frozen_dessert', 'soda', 'shopping_bags']",4,47.738823480659846
+4383,"['tropical_fruit', 'pip_fruit', 'yogurt']",3,23.535628737410253
+4384,"['chicken', 'pip_fruit', 'soda']",3,16.38097091720122
+4386,"['uht-milk', 'coffee']",2,14.586858430108594
+4389,"['root_vegetables', 'onions', 'shopping_bags']",3,17.65701686655241
+4391,"['whole_milk', 'pastry']",2,14.814864537852088
+4393,"['semi-finished_bread', 'seasonal_products']",2,11.961889102276352
+4394,"['condensed_milk', 'frozen_dessert']",2,22.314613295796597
+4397,"['butter_milk', 'photo/film']",2,23.57718993852861
+4398,"['beef', 'whole_milk', 'yogurt', 'pastry']",4,36.82698495191088
+4399,"['curd', 'brown_bread', 'canned_fruit', 'shopping_bags']",4,35.80154189405399
+4401,"['other_vegetables', 'domestic_eggs']",2,7.737841789380537
+4403,"['waffles', 'shopping_bags']",2,20.47745291649277
+4404,"['pastry', 'house_keeping_products']",2,15.728223418407563
+4405,"['waffles', 'detergent']",2,17.768848720049725
+4406,"['pip_fruit', 'other_vegetables', 'coffee']",3,7.216646954403849
+4408,"['yogurt', 'domestic_eggs', 'pastry']",3,18.419720393764422
+4409,"['cream', 'cake_bar']",2,15.06051193417284
+4410,"['yogurt', 'rolls/buns', 'chewing_gum']",3,23.305371193318557
+4413,"['dessert', 'cream_cheese', 'waffles']",3,17.218397095896744
+4414,"['whole_milk', 'ice_cream', 'shopping_bags']",3,30.319467709601035
+4416,"['brown_bread', 'vinegar']",2,8.730181098361083
+4419,"['other_vegetables', 'rolls/buns']",2,7.156028136095748
+4421,"['whole_milk', 'margarine']",2,18.88784622299307
+4422,"['yogurt', 'brown_bread', 'coffee']",3,17.133390049790997
+4425,"['ice_cream', 'pastry', 'soda', 'salty_snack']",4,27.037000947973
+4426,"['chocolate_marshmallow', 'candy']",2,20.37976214216817
+4429,"['hygiene_articles', 'napkins']",2,11.448008648202645
+4431,"['finished_products', 'yogurt', 'pasta']",3,26.503945494852903
+4432,"['tropical_fruit', 'long_life_bakery_product', 'chocolate']",3,30.31961970021851
+4434,"['coffee', 'photo/film']",2,12.376295235203326
+4435,"['frankfurter', 'rolls/buns', 'fruit/vegetable_juice']",3,10.37322805549491
+4437,"['frankfurter', 'soda']",2,12.368089485123736
+4439,"['citrus_fruit', 'tropical_fruit', 'oil']",3,33.382889138215624
+4440,"['root_vegetables', 'other_vegetables', 'pastry', 'pickled_vegetables']",4,16.37728507198984
+4441,"['other_vegetables', 'rolls/buns', 'soda', 'chocolate']",4,30.70057003905651
+4442,"['meat', 'specialty_chocolate']",2,17.149511610868384
+4443,"['whole_milk', 'brown_bread', 'flower_(seeds)']",3,26.216837666575962
+4444,"['rolls/buns', 'pastry', 'soda']",3,19.44173097438847
+4445,"['soda', 'waffles']",2,16.525966346387992
+4447,"['condensed_milk', 'rolls/buns', 'coffee', 'newspapers']",4,18.41823516419082
+4448,"['whole_milk', 'beverages', 'pastry', 'newspapers']",4,27.542122024808894
+4452,"['chicken', 'citrus_fruit', 'softener']",3,19.151629901981032
+4453,"['frozen_vegetables', 'frozen_meals', 'shopping_bags']",3,33.48822541047494
+4454,"['whole_milk', 'rolls/buns', 'specialty_bar']",3,14.34096492720534
+4456,"['yogurt', 'pastry']",2,13.390404093724825
+4457,"['uht-milk', 'cream_cheese', 'soda', 'waffles']",4,34.24729287902274
+4459,"['oil', 'detergent']",2,17.409522761541517
+4461,"['uht-milk', 'cream_cheese', 'coffee', 'bottled_water']",4,22.816171841409606
+4462,"['citrus_fruit', 'curd_cheese', 'abrasive_cleaner', 'house_keeping_products']",4,36.459673758361724
+4463,"['beverages', 'pastry', 'newspapers']",3,18.752065265355803
+4464,"['pastry', 'newspapers']",2,6.854132838839973
+4465,"['whole_milk', 'curd', 'bottled_water']",3,18.456263696747722
+4467,"['whole_milk', 'yogurt', 'frozen_meals', 'bottled_water']",4,30.333871698392873
+4470,"['yogurt', 'long_life_bakery_product']",2,8.710986069817288
+4471,"['ice_cream', 'long_life_bakery_product', 'specialty_chocolate', 'specialty_bar']",4,16.34028668512278

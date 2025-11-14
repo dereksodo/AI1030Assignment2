@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs and tools
+.idea/
+.vscode/
+
+# pytest cache
+.pytest_cache/
+
+# Temporary Office files
+~$*
+
+# Logs
+*.log
